@@ -1,0 +1,31 @@
+{
+  "verified_images": 4200,
+  "checks_passed": true,
+  "training_ready": false,
+  "scope": "Export decoding, geometry, labels/manifest correspondence, class coverage, split assignment and duplicate fingerprints; not annotation completeness.",
+  "boxes_under_3_pixels_in_either_dimension": {
+    "test/traffic-light": 332,
+    "test/person": 165,
+    "test/post": 1895,
+    "test/vehicle": 175,
+    "test/barrier": 63,
+    "test/traffic-sign": 483,
+    "test/cone": 128,
+    "val/traffic-light": 363,
+    "val/chair": 1,
+    "val/traffic-sign": 607,
+    "val/post": 2113,
+    "val/person": 144,
+    "val/barrier": 99,
+    "val/vehicle": 151,
+    "val/cone": 89,
+    "train/traffic-light": 1445,
+    "train/person": 825,
+    "train/vehicle": 954,
+    "train/post": 10194,
+    "train/traffic-sign": 2463,
+    "train/cone": 649,
+    "train/barrier": 660
+  },
+  "note": "Tiny boxes are retained to avoid silently unlabelling visible targets; review resolution and annotations before training."
+}

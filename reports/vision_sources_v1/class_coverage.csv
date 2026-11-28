@@ -1,0 +1,15 @@
+﻿class,coco_train,mapillary_instances_train,mapillary_semantic_regions_train,bdd_train,coco_val,mapillary_instances_val,mapillary_semantic_regions_val,bdd_val,note
+person,262465,60361,0,95957,11004,6855,0,13914,
+vehicle,80318,160538,0,766186,3509,17522,0,109858,
+sidewalk,0,0,29342,0,0,0,3367,0,"Walkable context, not an obstacle instance."
+post,0,346811,0,0,0,38511,0,0,
+cone,0,5232,0,0,0,625,0,0,
+pothole,0,0,612,0,0,0,86,0,Semantic regions; not guaranteed individual pothole boxes.
+traffic-light,12884,71882,0,186301,637,7626,0,26891,
+traffic-sign,1983,151257,0,239961,75,16714,0,34915,
+barrier,0,4568,34525,0,0,513,3673,0,Use instance annotations for detector; review semantic barriers separately.
+chair,38491,0,0,0,1791,0,0,0,
+table,15714,0,0,0,697,0,0,0,
+sofa,5779,0,0,0,261,0,0,0,
+door,0,0,0,0,0,0,0,0,No mapped door annotation in these sources.
+bed,4192,0,0,0,163,0,0,0,

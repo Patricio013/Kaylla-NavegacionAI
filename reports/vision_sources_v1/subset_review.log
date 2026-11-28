@@ -1,0 +1,8 @@
+Revisando resoluci�n y huellas visuales de 4200 im�genes
+Im�genes revisadas autom�ticamente: 0/4200
+Im�genes revisadas autom�ticamente: 1000/4200
+Im�genes revisadas autom�ticamente: 2000/4200
+Im�genes revisadas autom�ticamente: 3000/4200
+Im�genes revisadas autom�ticamente: 4000/4200
+Buscando im�genes parecidas; no se descartan autom�ticamente
+{"automatically_checked_images": 4200, "visually_reviewed_images": 0, "sample_occurrences": 57, "sample_unique_images": 57, "tiny_object_images": 1628, "tiny_boxes": 23969, "redundant_labels_removed": 1, "similar_candidate_pairs": 0, "similar_cross_split_pairs": 0, "similarity_policy": "pHash Hamming <=6, grayscale thumbnail RMSE <=0.08; candidates, not confirmed duplicates", "test_label_changes": 0, "ready_for_training": false, "review_sheets": ["COCO_1.jpg", "COCO_2.jpg", "COCO_3.jpg", "Mapillary_1.jpg", "Mapillary_2.jpg", "Mapillary_3.jpg", "BDD100K_1.jpg", "BDD100K_2.jpg"], "manifest_sha256": "0b52043e7a848cc88c6fbffd33d2ffe80906f207de81c6c38776e70a1bfe5f47"}

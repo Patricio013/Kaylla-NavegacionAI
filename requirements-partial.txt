@@ -1,0 +1,2 @@
+# Adapter API tested against this installed release. Existing venv already satisfies it.
+ultralytics==8.3.253

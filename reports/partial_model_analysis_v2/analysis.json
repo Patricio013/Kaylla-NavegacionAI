@@ -1,0 +1,1980 @@
+{
+  "weights": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\runs\\partial\\partial_full_v1\\weights\\best.pt",
+  "weights_sha256": "3083331c9a9af2e871ea829e2f3484a7d1de26ee5fa158ed8eb40dfe4045eaf8",
+  "test_used": false,
+  "own_scene_test_completed": false,
+  "app_model_changed": false,
+  "validation_images": 600,
+  "policy": {
+    "version": "kaylla-partial-v1",
+    "classes": [
+      "person",
+      "vehicle",
+      "post",
+      "cone",
+      "traffic-light",
+      "traffic-sign",
+      "barrier",
+      "chair",
+      "table",
+      "sofa",
+      "bed"
+    ],
+    "negative_supervision_classes": {
+      "COCO": [
+        "person",
+        "vehicle",
+        "traffic-light",
+        "chair",
+        "table",
+        "sofa",
+        "bed"
+      ],
+      "Mapillary": [
+        "person",
+        "vehicle",
+        "post",
+        "cone",
+        "traffic-light",
+        "traffic-sign",
+        "barrier"
+      ],
+      "BDD100K": [
+        "person",
+        "vehicle",
+        "traffic-light",
+        "traffic-sign"
+      ]
+    },
+    "positive_rule": "Every explicit assigned positive is supervised, even outside source coverage.",
+    "metric_rule": "Only source-covered classes enter predictions and ground truth for validation.",
+    "coco_sign_rule": "All COCO traffic-sign boxes are positive-only in training and excluded from validation metrics.",
+    "barrier_definition": "Temporary barrier instances only; fences and guardrails are outside this class.",
+    "limitations": [
+      "Not a complete-label benchmark or a commercial-readiness certification.",
+      "Does not repair missing instances or wrong labels within source-covered classes.",
+      "Vehicle type coverage and annotation conventions differ among sources.",
+      "Does not teach metric depth or guarantee a three-meter cutoff."
+    ]
+  },
+  "aggregate": {
+    "metrics/precision(B)": 0.4418378662027692,
+    "metrics/recall(B)": 0.2520277421741548,
+    "metrics/mAP50(B)": 0.2478458047286118,
+    "metrics/mAP50-95(B)": 0.1318288472574622,
+    "fitness": 0.1318288472574622
+  },
+  "batch": 4,
+  "imgsz": 640,
+  "per_class": [
+    {
+      "Class": "person",
+      "Images": 388,
+      "Instances": 1618,
+      "Box-P": 0.513197,
+      "Box-R": 0.331273,
+      "Box-F1": 0.402639,
+      "mAP50": 0.346589,
+      "mAP50-95": 0.162177
+    },
+    {
+      "Class": "vehicle",
+      "Images": 455,
+      "Instances": 4386,
+      "Box-P": 0.573629,
+      "Box-R": 0.562016,
+      "Box-F1": 0.567763,
+      "mAP50": 0.576213,
+      "mAP50-95": 0.357147
+    },
+    {
+      "Class": "post",
+      "Images": 199,
+      "Instances": 4585,
+      "Box-P": 0.342315,
+      "Box-R": 0.086369,
+      "Box-F1": 0.137935,
+      "mAP50": 0.096845,
+      "mAP50-95": 0.039654
+    },
+    {
+      "Class": "cone",
+      "Images": 85,
+      "Instances": 247,
+      "Box-P": 0.578594,
+      "Box-R": 0.214575,
+      "Box-F1": 0.313053,
+      "mAP50": 0.246941,
+      "mAP50-95": 0.122525
+    },
+    {
+      "Class": "traffic-light",
+      "Images": 344,
+      "Instances": 2146,
+      "Box-P": 0.569471,
+      "Box-R": 0.273066,
+      "Box-F1": 0.369131,
+      "mAP50": 0.29156,
+      "mAP50-95": 0.124749
+    },
+    {
+      "Class": "traffic-sign",
+      "Images": 363,
+      "Instances": 2986,
+      "Box-P": 0.455149,
+      "Box-R": 0.196584,
+      "Box-F1": 0.274576,
+      "mAP50": 0.203487,
+      "mAP50-95": 0.108885
+    },
+    {
+      "Class": "barrier",
+      "Images": 63,
+      "Instances": 292,
+      "Box-P": 0.520076,
+      "Box-R": 0.150685,
+      "Box-F1": 0.233668,
+      "mAP50": 0.160738,
+      "mAP50-95": 0.067581
+    },
+    {
+      "Class": "chair",
+      "Images": 50,
+      "Instances": 115,
+      "Box-P": 0.32936,
+      "Box-R": 0.121739,
+      "Box-F1": 0.17777,
+      "mAP50": 0.10602,
+      "mAP50-95": 0.053572
+    },
+    {
+      "Class": "table",
+      "Images": 46,
+      "Instances": 61,
+      "Box-P": 0.223756,
+      "Box-R": 0.196721,
+      "Box-F1": 0.20937,
+      "mAP50": 0.110961,
+      "mAP50-95": 0.079874
+    },
+    {
+      "Class": "sofa",
+      "Images": 47,
+      "Instances": 66,
+      "Box-P": 0.448343,
+      "Box-R": 0.19697,
+      "Box-F1": 0.273697,
+      "mAP50": 0.262872,
+      "mAP50-95": 0.171628
+    },
+    {
+      "Class": "bed",
+      "Images": 47,
+      "Instances": 52,
+      "Box-P": 0.306326,
+      "Box-R": 0.442308,
+      "Box-F1": 0.361967,
+      "mAP50": 0.324076,
+      "mAP50-95": 0.162325
+    }
+  ],
+  "fixed_thresholds": [
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "person",
+      "precision": 0.7355371900826446,
+      "recall": 0.30584192439862545,
+      "f1": 0.43203883495145634,
+      "tp": 178,
+      "fp": 64,
+      "fn": 404
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "vehicle",
+      "precision": 0.7534827377347062,
+      "recall": 0.5451358457493427,
+      "f1": 0.6325959827103992,
+      "tp": 1244,
+      "fp": 407,
+      "fn": 1038
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "traffic-light",
+      "precision": 0.6711409395973155,
+      "recall": 0.2418379685610641,
+      "f1": 0.35555555555555557,
+      "tp": 200,
+      "fp": 98,
+      "fn": 627
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "traffic-sign",
+      "precision": 0.5769230769230769,
+      "recall": 0.25523560209424084,
+      "f1": 0.35390199637023595,
+      "tp": 195,
+      "fp": 143,
+      "fn": 569
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "person",
+      "precision": 0.6193548387096774,
+      "recall": 0.35555555555555557,
+      "f1": 0.45176470588235296,
+      "tp": 96,
+      "fp": 59,
+      "fn": 174
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "vehicle",
+      "precision": 0.7654320987654321,
+      "recall": 0.5585585585585585,
+      "f1": 0.6458333333333333,
+      "tp": 124,
+      "fp": 38,
+      "fn": 98
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "traffic-light",
+      "precision": 0.5333333333333333,
+      "recall": 0.32,
+      "f1": 0.4,
+      "tp": 48,
+      "fp": 42,
+      "fn": 102
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "traffic-sign",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "chair",
+      "precision": 0.3333333333333333,
+      "recall": 0.043478260869565216,
+      "f1": 0.07692307692307691,
+      "tp": 5,
+      "fp": 10,
+      "fn": 110
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "table",
+      "precision": 0.2903225806451613,
+      "recall": 0.14754098360655737,
+      "f1": 0.1956521739130435,
+      "tp": 9,
+      "fp": 22,
+      "fn": 52
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "sofa",
+      "precision": 0.625,
+      "recall": 0.15151515151515152,
+      "f1": 0.24390243902439024,
+      "tp": 10,
+      "fp": 6,
+      "fn": 56
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "bed",
+      "precision": 0.42857142857142855,
+      "recall": 0.34615384615384615,
+      "f1": 0.3829787234042554,
+      "tp": 18,
+      "fp": 24,
+      "fn": 34
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "person",
+      "precision": 0.6869565217391305,
+      "recall": 0.206266318537859,
+      "f1": 0.3172690763052209,
+      "tp": 158,
+      "fp": 72,
+      "fn": 608
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "vehicle",
+      "precision": 0.7203098106712564,
+      "recall": 0.4447396386822529,
+      "f1": 0.549934296977661,
+      "tp": 837,
+      "fp": 325,
+      "fn": 1045
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "post",
+      "precision": 0.5586854460093896,
+      "recall": 0.051908396946564885,
+      "f1": 0.09499101975653562,
+      "tp": 238,
+      "fp": 188,
+      "fn": 4347
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "cone",
+      "precision": 0.7068965517241379,
+      "recall": 0.1659919028340081,
+      "f1": 0.26885245901639343,
+      "tp": 41,
+      "fp": 17,
+      "fn": 206
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "traffic-light",
+      "precision": 0.7526132404181185,
+      "recall": 0.1847733105218135,
+      "f1": 0.2967032967032967,
+      "tp": 216,
+      "fp": 71,
+      "fn": 953
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "traffic-sign",
+      "precision": 0.5945945945945946,
+      "recall": 0.12871287128712872,
+      "f1": 0.21161672216056235,
+      "tp": 286,
+      "fp": 195,
+      "fn": 1936
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "barrier",
+      "precision": 0.7037037037037037,
+      "recall": 0.13013698630136986,
+      "f1": 0.21965317919075145,
+      "tp": 38,
+      "fp": 16,
+      "fn": 254
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "person",
+      "precision": 0.6889952153110048,
+      "recall": 0.2669962917181706,
+      "f1": 0.3848552338530067,
+      "tp": 432,
+      "fp": 195,
+      "fn": 1186
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "vehicle",
+      "precision": 0.7411764705882353,
+      "recall": 0.5027359781121751,
+      "f1": 0.5991033826925689,
+      "tp": 2205,
+      "fp": 770,
+      "fn": 2181
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "post",
+      "precision": 0.5586854460093896,
+      "recall": 0.051908396946564885,
+      "f1": 0.09499101975653562,
+      "tp": 238,
+      "fp": 188,
+      "fn": 4347
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "cone",
+      "precision": 0.7068965517241379,
+      "recall": 0.1659919028340081,
+      "f1": 0.26885245901639343,
+      "tp": 41,
+      "fp": 17,
+      "fn": 206
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "traffic-light",
+      "precision": 0.6874074074074074,
+      "recall": 0.21621621621621623,
+      "f1": 0.32896136121942576,
+      "tp": 464,
+      "fp": 211,
+      "fn": 1682
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "traffic-sign",
+      "precision": 0.5873015873015873,
+      "recall": 0.1610850636302746,
+      "f1": 0.25282522996057816,
+      "tp": 481,
+      "fp": 338,
+      "fn": 2505
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "barrier",
+      "precision": 0.7037037037037037,
+      "recall": 0.13013698630136986,
+      "f1": 0.21965317919075145,
+      "tp": 38,
+      "fp": 16,
+      "fn": 254
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "chair",
+      "precision": 0.3333333333333333,
+      "recall": 0.043478260869565216,
+      "f1": 0.07692307692307691,
+      "tp": 5,
+      "fp": 10,
+      "fn": 110
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "table",
+      "precision": 0.2903225806451613,
+      "recall": 0.14754098360655737,
+      "f1": 0.1956521739130435,
+      "tp": 9,
+      "fp": 22,
+      "fn": 52
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "sofa",
+      "precision": 0.625,
+      "recall": 0.15151515151515152,
+      "f1": 0.24390243902439024,
+      "tp": 10,
+      "fp": 6,
+      "fn": 56
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "bed",
+      "precision": 0.42857142857142855,
+      "recall": 0.34615384615384615,
+      "f1": 0.3829787234042554,
+      "tp": 18,
+      "fp": 24,
+      "fn": 34
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "person",
+      "precision": 0.923728813559322,
+      "recall": 0.1872852233676976,
+      "f1": 0.31142857142857144,
+      "tp": 109,
+      "fp": 9,
+      "fn": 473
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "vehicle",
+      "precision": 0.9339250493096647,
+      "recall": 0.41498685363716037,
+      "f1": 0.5746359223300971,
+      "tp": 947,
+      "fp": 67,
+      "fn": 1335
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "traffic-light",
+      "precision": 0.8979591836734694,
+      "recall": 0.10640870616686819,
+      "f1": 0.19027027027027027,
+      "tp": 88,
+      "fp": 10,
+      "fn": 739
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "traffic-sign",
+      "precision": 0.7914110429447853,
+      "recall": 0.168848167539267,
+      "f1": 0.27831715210355984,
+      "tp": 129,
+      "fp": 34,
+      "fn": 635
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "person",
+      "precision": 0.8205128205128205,
+      "recall": 0.23703703703703705,
+      "f1": 0.36781609195402293,
+      "tp": 64,
+      "fp": 14,
+      "fn": 206
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "vehicle",
+      "precision": 0.8898305084745762,
+      "recall": 0.47297297297297297,
+      "f1": 0.6176470588235294,
+      "tp": 105,
+      "fp": 13,
+      "fn": 117
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "traffic-light",
+      "precision": 0.64,
+      "recall": 0.21333333333333335,
+      "f1": 0.32,
+      "tp": 32,
+      "fp": 18,
+      "fn": 118
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "traffic-sign",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "chair",
+      "precision": 0.5,
+      "recall": 0.008695652173913044,
+      "f1": 0.017094017094017096,
+      "tp": 1,
+      "fp": 1,
+      "fn": 114
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "table",
+      "precision": 0.4375,
+      "recall": 0.11475409836065574,
+      "f1": 0.18181818181818182,
+      "tp": 7,
+      "fp": 9,
+      "fn": 54
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "sofa",
+      "precision": 0.8571428571428571,
+      "recall": 0.09090909090909091,
+      "f1": 0.1643835616438356,
+      "tp": 6,
+      "fp": 1,
+      "fn": 60
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "bed",
+      "precision": 0.5294117647058824,
+      "recall": 0.17307692307692307,
+      "f1": 0.2608695652173913,
+      "tp": 9,
+      "fp": 8,
+      "fn": 43
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "person",
+      "precision": 0.8848920863309353,
+      "recall": 0.16057441253263707,
+      "f1": 0.27182320441988944,
+      "tp": 123,
+      "fp": 16,
+      "fn": 643
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "vehicle",
+      "precision": 0.8857142857142857,
+      "recall": 0.36238044633368754,
+      "f1": 0.5143288084464556,
+      "tp": 682,
+      "fp": 88,
+      "fn": 1200
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "post",
+      "precision": 0.7412587412587412,
+      "recall": 0.02311886586695747,
+      "f1": 0.04483925549915398,
+      "tp": 106,
+      "fp": 37,
+      "fn": 4479
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "cone",
+      "precision": 0.8108108108108109,
+      "recall": 0.1214574898785425,
+      "f1": 0.2112676056338028,
+      "tp": 30,
+      "fp": 7,
+      "fn": 217
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "traffic-light",
+      "precision": 0.9036144578313253,
+      "recall": 0.1283147989734816,
+      "f1": 0.22471910112359553,
+      "tp": 150,
+      "fp": 16,
+      "fn": 1019
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "traffic-sign",
+      "precision": 0.7865612648221344,
+      "recall": 0.08955895589558956,
+      "f1": 0.1608080808080808,
+      "tp": 199,
+      "fp": 54,
+      "fn": 2023
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "barrier",
+      "precision": 0.7307692307692307,
+      "recall": 0.06506849315068493,
+      "f1": 0.11949685534591194,
+      "tp": 19,
+      "fp": 7,
+      "fn": 273
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "person",
+      "precision": 0.8835820895522388,
+      "recall": 0.18294190358467244,
+      "f1": 0.30312339989759346,
+      "tp": 296,
+      "fp": 39,
+      "fn": 1322
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "vehicle",
+      "precision": 0.9116719242902208,
+      "recall": 0.3953488372093023,
+      "f1": 0.5515267175572519,
+      "tp": 1734,
+      "fp": 168,
+      "fn": 2652
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "post",
+      "precision": 0.7412587412587412,
+      "recall": 0.02311886586695747,
+      "f1": 0.04483925549915398,
+      "tp": 106,
+      "fp": 37,
+      "fn": 4479
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "cone",
+      "precision": 0.8108108108108109,
+      "recall": 0.1214574898785425,
+      "f1": 0.2112676056338028,
+      "tp": 30,
+      "fp": 7,
+      "fn": 217
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "traffic-light",
+      "precision": 0.8598726114649682,
+      "recall": 0.12581547064305684,
+      "f1": 0.2195121951219512,
+      "tp": 270,
+      "fp": 44,
+      "fn": 1876
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "traffic-sign",
+      "precision": 0.7884615384615384,
+      "recall": 0.10984594775619558,
+      "f1": 0.19282774838330394,
+      "tp": 328,
+      "fp": 88,
+      "fn": 2658
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "barrier",
+      "precision": 0.7307692307692307,
+      "recall": 0.06506849315068493,
+      "f1": 0.11949685534591194,
+      "tp": 19,
+      "fp": 7,
+      "fn": 273
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "chair",
+      "precision": 0.5,
+      "recall": 0.008695652173913044,
+      "f1": 0.017094017094017096,
+      "tp": 1,
+      "fp": 1,
+      "fn": 114
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "table",
+      "precision": 0.4375,
+      "recall": 0.11475409836065574,
+      "f1": 0.18181818181818182,
+      "tp": 7,
+      "fp": 9,
+      "fn": 54
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "sofa",
+      "precision": 0.8571428571428571,
+      "recall": 0.09090909090909091,
+      "f1": 0.1643835616438356,
+      "tp": 6,
+      "fp": 1,
+      "fn": 60
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "bed",
+      "precision": 0.5294117647058824,
+      "recall": 0.17307692307692307,
+      "f1": 0.2608695652173913,
+      "tp": 9,
+      "fp": 8,
+      "fn": 43
+    }
+  ],
+  "size_recall": [
+    {
+      "confidence": 0.25,
+      "size": "3_to_16px",
+      "targets": 8789,
+      "matched": 1448,
+      "recall": 0.16475139378768916
+    },
+    {
+      "confidence": 0.25,
+      "size": "at_least_16px",
+      "targets": 4198,
+      "matched": 2493,
+      "recall": 0.5938542162934731
+    },
+    {
+      "confidence": 0.25,
+      "size": "under_3px",
+      "targets": 3567,
+      "matched": 0,
+      "recall": 0.0
+    },
+    {
+      "confidence": 0.45,
+      "size": "3_to_16px",
+      "targets": 8789,
+      "matched": 725,
+      "recall": 0.08248947548071453
+    },
+    {
+      "confidence": 0.45,
+      "size": "at_least_16px",
+      "targets": 4198,
+      "matched": 2081,
+      "recall": 0.4957122439256789
+    },
+    {
+      "confidence": 0.45,
+      "size": "under_3px",
+      "targets": 3567,
+      "matched": 0,
+      "recall": 0.0
+    }
+  ],
+  "gallery": [
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\coco_67616.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\coco_306139.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\coco_88462.jpg",
+      "kind": "detections"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\mapillary_Ik5C23HH5aeFdc311WYdeg.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\mapillary_k9UCSxm_NtkoQRVNp4Mn2A.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\mapillary_Ik5C23HH5aeFdc311WYdeg.jpg",
+      "kind": "detections"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\bdd100k_c7aa5575-7db02116.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\bdd100k_b792daf1-e95167d2.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\bdd100k_c3f1aefa-b66cbd5d.jpg",
+      "kind": "detections"
+    }
+  ],
+  "ordinary_inference_probe": [
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\coco_67616.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        5,
+        0,
+        0,
+        5,
+        0,
+        5,
+        1,
+        0
+      ],
+      "confidence": [
+        0.8804161548614502,
+        0.8429498076438904,
+        0.8217422366142273,
+        0.8006347417831421,
+        0.7204365134239197,
+        0.7193910479545593,
+        0.7087666392326355,
+        0.6711556911468506,
+        0.6666390895843506,
+        0.6283283233642578,
+        0.5963402986526489
+      ],
+      "boxes": [
+        [
+          390.25445556640625,
+          340.22857666015625,
+          538.6217041015625,
+          443.112060546875
+        ],
+        [
+          520.35302734375,
+          360.47027587890625,
+          587.559814453125,
+          425.68646240234375
+        ],
+        [
+          548.398681640625,
+          347.80023193359375,
+          634.894775390625,
+          413.96063232421875
+        ],
+        [
+          385.00335693359375,
+          298.98175048828125,
+          407.24993896484375,
+          324.7418212890625
+        ],
+        [
+          1.0189208984375,
+          347.01055908203125,
+          44.022361755371094,
+          476.47747802734375
+        ],
+        [
+          113.7475357055664,
+          365.3184814453125,
+          151.29037475585938,
+          444.20660400390625
+        ],
+        [
+          191.157470703125,
+          187.28021240234375,
+          218.97076416015625,
+          222.26409912109375
+        ],
+        [
+          78.19349670410156,
+          362.68524169921875,
+          114.92185974121094,
+          441.99346923828125
+        ],
+        [
+          189.93356323242188,
+          99.2880859375,
+          222.12698364257812,
+          143.26144409179688
+        ],
+        [
+          611.69140625,
+          355.5047607421875,
+          639.788330078125,
+          410.94219970703125
+        ],
+        [
+          157.05970764160156,
+          362.69500732421875,
+          199.5381622314453,
+          440.38525390625
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\coco_306139.jpg",
+      "classes": [
+        0,
+        0
+      ],
+      "confidence": [
+        0.6228709816932678,
+        0.6092223525047302
+      ],
+      "boxes": [
+        [
+          110.1311264038086,
+          172.20037841796875,
+          317.0876159667969,
+          423.3792724609375
+        ],
+        [
+          464.1954345703125,
+          122.31158447265625,
+          610.255859375,
+          386.78240966796875
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\coco_88462.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.8669081330299377,
+        0.8553920388221741,
+        0.8007948398590088,
+        0.7094734907150269,
+        0.6837241649627686,
+        0.6628256440162659,
+        0.6561343669891357,
+        0.5552353858947754
+      ],
+      "boxes": [
+        [
+          174.47470092773438,
+          183.06747436523438,
+          233.61001586914062,
+          219.62142944335938
+        ],
+        [
+          26.045021057128906,
+          189.74224853515625,
+          82.16316986083984,
+          231.42529296875
+        ],
+        [
+          308.8482666015625,
+          62.059051513671875,
+          640.0,
+          271.99658203125
+        ],
+        [
+          95.08320617675781,
+          182.0313262939453,
+          120.30101013183594,
+          203.9046173095703
+        ],
+        [
+          144.49746704101562,
+          183.9057159423828,
+          185.46456909179688,
+          212.1436309814453
+        ],
+        [
+          114.54473876953125,
+          185.75900268554688,
+          138.59010314941406,
+          205.79910278320312
+        ],
+        [
+          82.79989624023438,
+          182.6667938232422,
+          99.48196411132812,
+          197.6291046142578
+        ],
+        [
+          130.34849548339844,
+          184.54428100585938,
+          158.7735137939453,
+          208.19729614257812
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\mapillary_Ik5C23HH5aeFdc311WYdeg.jpg",
+      "classes": [
+        0,
+        4,
+        4,
+        4,
+        2,
+        0,
+        0,
+        1,
+        4,
+        2,
+        4,
+        0,
+        1,
+        4,
+        1,
+        1,
+        0,
+        4
+      ],
+      "confidence": [
+        0.7675386667251587,
+        0.7298681735992432,
+        0.7237542271614075,
+        0.7127509713172913,
+        0.7075225114822388,
+        0.7028273940086365,
+        0.6997649073600769,
+        0.6977969408035278,
+        0.6422134637832642,
+        0.6407092809677124,
+        0.6310220956802368,
+        0.6202186346054077,
+        0.5841065645217896,
+        0.5456797480583191,
+        0.5372093915939331,
+        0.5038824677467346,
+        0.4976430833339691,
+        0.4555235803127289
+      ],
+      "boxes": [
+        [
+          91.71165466308594,
+          211.70166015625,
+          142.716552734375,
+          319.32080078125
+        ],
+        [
+          283.0374755859375,
+          173.07901000976562,
+          300.12860107421875,
+          222.31768798828125
+        ],
+        [
+          295.45916748046875,
+          173.55459594726562,
+          317.62591552734375,
+          221.98486328125
+        ],
+        [
+          604.6099853515625,
+          198.67120361328125,
+          623.6007080078125,
+          249.3748779296875
+        ],
+        [
+          518.21044921875,
+          86.29052734375,
+          589.1513671875,
+          332.0546569824219
+        ],
+        [
+          581.3206787109375,
+          281.1808776855469,
+          602.8406982421875,
+          334.4410705566406
+        ],
+        [
+          548.5740966796875,
+          278.13177490234375,
+          573.1058349609375,
+          331.99029541015625
+        ],
+        [
+          501.912109375,
+          280.83673095703125,
+          552.258056640625,
+          319.5020751953125
+        ],
+        [
+          555.47607421875,
+          214.86260986328125,
+          572.1611328125,
+          256.4798889160156
+        ],
+        [
+          438.5625,
+          171.345947265625,
+          498.4671630859375,
+          304.99676513671875
+        ],
+        [
+          199.91160583496094,
+          165.86082458496094,
+          224.8384552001953,
+          214.02174377441406
+        ],
+        [
+          361.04278564453125,
+          212.05503845214844,
+          418.90045166015625,
+          382.818359375
+        ],
+        [
+          472.05694580078125,
+          291.8663330078125,
+          496.0753173828125,
+          312.1885986328125
+        ],
+        [
+          188.13177490234375,
+          180.88958740234375,
+          199.7926025390625,
+          205.5113525390625
+        ],
+        [
+          361.59661865234375,
+          287.08135986328125,
+          403.5684814453125,
+          381.12835693359375
+        ],
+        [
+          342.78729248046875,
+          286.5890197753906,
+          354.68463134765625,
+          295.8498840332031
+        ],
+        [
+          554.578857421875,
+          278.36053466796875,
+          575.28369140625,
+          333.1270751953125
+        ],
+        [
+          286.5381774902344,
+          172.6345977783203,
+          318.8553771972656,
+          221.9755096435547
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\mapillary_k9UCSxm_NtkoQRVNp4Mn2A.jpg",
+      "classes": [
+        1,
+        0,
+        1,
+        1,
+        1,
+        5
+      ],
+      "confidence": [
+        0.8776753544807434,
+        0.6496995091438293,
+        0.6373778581619263,
+        0.5209606289863586,
+        0.49302178621292114,
+        0.45394188165664673
+      ],
+      "boxes": [
+        [
+          403.5544128417969,
+          163.7846221923828,
+          494.5595397949219,
+          230.2418975830078
+        ],
+        [
+          509.8179626464844,
+          124.8917007446289,
+          530.6390380859375,
+          181.56307983398438
+        ],
+        [
+          278.94970703125,
+          131.3511962890625,
+          375.02880859375,
+          261.2253723144531
+        ],
+        [
+          278.6859130859375,
+          176.8533935546875,
+          374.76031494140625,
+          258.37432861328125
+        ],
+        [
+          291.54217529296875,
+          134.66729736328125,
+          357.27099609375,
+          195.86431884765625
+        ],
+        [
+          402.31231689453125,
+          127.6412582397461,
+          417.95013427734375,
+          145.89059448242188
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\bdd100k_c7aa5575-7db02116.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        5,
+        0,
+        0,
+        4
+      ],
+      "confidence": [
+        0.9045194387435913,
+        0.8567774891853333,
+        0.7839080095291138,
+        0.7529987692832947,
+        0.6302488446235657,
+        0.5439146757125854,
+        0.5400581955909729,
+        0.49255236983299255
+      ],
+      "boxes": [
+        [
+          79.67311096191406,
+          177.75570678710938,
+          214.6849822998047,
+          271.2867126464844
+        ],
+        [
+          248.65406799316406,
+          190.46534729003906,
+          298.3909912109375,
+          233.9890899658203
+        ],
+        [
+          378.64520263671875,
+          189.85548400878906,
+          478.7667236328125,
+          229.40269470214844
+        ],
+        [
+          303.9912109375,
+          192.44801330566406,
+          326.99114990234375,
+          210.09510803222656
+        ],
+        [
+          44.63086700439453,
+          177.8094482421875,
+          68.2712631225586,
+          199.73468017578125
+        ],
+        [
+          428.909912109375,
+          183.7078857421875,
+          446.2012939453125,
+          231.3211669921875
+        ],
+        [
+          503.70782470703125,
+          185.40042114257812,
+          517.8837280273438,
+          224.16812133789062
+        ],
+        [
+          185.54144287109375,
+          10.306514739990234,
+          200.90203857421875,
+          34.56806564331055
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\bdd100k_b792daf1-e95167d2.jpg",
+      "classes": [
+        1,
+        1,
+        0,
+        1,
+        0,
+        5,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.8878441452980042,
+        0.8239379525184631,
+        0.7896987199783325,
+        0.7778059244155884,
+        0.6941311359405518,
+        0.6645093560218811,
+        0.6633713245391846,
+        0.6089746952056885,
+        0.5316762924194336,
+        0.5169260501861572,
+        0.4885011911392212,
+        0.48264846205711365,
+        0.4568277895450592
+      ],
+      "boxes": [
+        [
+          255.36618041992188,
+          185.7032470703125,
+          330.0485534667969,
+          241.14886474609375
+        ],
+        [
+          359.2353515625,
+          184.99954223632812,
+          428.9493408203125,
+          239.45370483398438
+        ],
+        [
+          543.023193359375,
+          198.7352294921875,
+          569.408203125,
+          257.80975341796875
+        ],
+        [
+          10.115562438964844,
+          175.2329864501953,
+          76.122802734375,
+          215.2423858642578
+        ],
+        [
+          576.44287109375,
+          201.02999877929688,
+          599.541259765625,
+          262.1178894042969
+        ],
+        [
+          491.7464599609375,
+          116.61128234863281,
+          507.65966796875,
+          129.78175354003906
+        ],
+        [
+          92.70916748046875,
+          108.1703109741211,
+          114.338134765625,
+          185.07962036132812
+        ],
+        [
+          85.50529479980469,
+          185.85894775390625,
+          114.30122375488281,
+          207.20111083984375
+        ],
+        [
+          109.33299255371094,
+          181.53414916992188,
+          128.7509002685547,
+          200.54135131835938
+        ],
+        [
+          441.92547607421875,
+          178.99557495117188,
+          484.20770263671875,
+          194.07131958007812
+        ],
+        [
+          328.9776611328125,
+          195.80120849609375,
+          358.6434326171875,
+          224.80712890625
+        ],
+        [
+          235.63833618164062,
+          189.5714874267578,
+          255.0062255859375,
+          203.4085235595703
+        ],
+        [
+          213.8675537109375,
+          187.05642700195312,
+          229.2547607421875,
+          199.11764526367188
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1\\images\\val\\bdd100k_c3f1aefa-b66cbd5d.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        5,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        4,
+        5
+      ],
+      "confidence": [
+        0.9067505598068237,
+        0.9022250771522522,
+        0.813123881816864,
+        0.8100675344467163,
+        0.8073734045028687,
+        0.747427225112915,
+        0.7452409267425537,
+        0.6976099014282227,
+        0.6773685812950134,
+        0.6258538365364075,
+        0.6001237034797668,
+        0.5963868498802185,
+        0.588479220867157,
+        0.5874294638633728,
+        0.5411845445632935,
+        0.522214949131012,
+        0.4614119827747345
+      ],
+      "boxes": [
+        [
+          235.15794372558594,
+          157.99478149414062,
+          294.4801025390625,
+          213.18801879882812
+        ],
+        [
+          441.27099609375,
+          184.724365234375,
+          583.1956787109375,
+          255.4046630859375
+        ],
+        [
+          419.4803466796875,
+          171.6927490234375,
+          487.8421630859375,
+          212.53781127929688
+        ],
+        [
+          27.277313232421875,
+          147.5586395263672,
+          102.81735229492188,
+          211.41014099121094
+        ],
+        [
+          305.0827941894531,
+          164.70034790039062,
+          348.3143005371094,
+          199.22927856445312
+        ],
+        [
+          0.07711029052734375,
+          121.03170776367188,
+          96.88373565673828,
+          322.1251525878906
+        ],
+        [
+          102.32859802246094,
+          156.4193115234375,
+          156.1853485107422,
+          193.08331298828125
+        ],
+        [
+          101.01060485839844,
+          156.695556640625,
+          178.7189178466797,
+          193.195068359375
+        ],
+        [
+          173.10165405273438,
+          100.96012878417969,
+          206.93026733398438,
+          111.24777221679688
+        ],
+        [
+          345.17291259765625,
+          166.11505126953125,
+          370.48492431640625,
+          188.4952392578125
+        ],
+        [
+          142.5818634033203,
+          157.29806518554688,
+          178.5211639404297,
+          189.61691284179688
+        ],
+        [
+          389.37042236328125,
+          152.61013793945312,
+          454.23455810546875,
+          197.65396118164062
+        ],
+        [
+          175.43572998046875,
+          157.7872314453125,
+          206.8736572265625,
+          182.75784301757812
+        ],
+        [
+          202.8949737548828,
+          158.66116333007812,
+          224.4547576904297,
+          175.18911743164062
+        ],
+        [
+          287.319091796875,
+          158.27456665039062,
+          313.364013671875,
+          179.27816772460938
+        ],
+        [
+          399.9813232421875,
+          117.04766845703125,
+          406.9547119140625,
+          128.66314697265625
+        ],
+        [
+          429.4006042480469,
+          124.04702758789062,
+          456.7480163574219,
+          132.93667602539062
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    }
+  ],
+  "scope": "Dataset validation with source annotation coverage. Not own-camera validation or a depth/distance test."
+}

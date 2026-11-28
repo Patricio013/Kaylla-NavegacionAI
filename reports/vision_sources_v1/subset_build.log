@@ -1,0 +1,39 @@
+Leyendo COCO train
+Leyendo COCO val
+Leyendo Mapillary train
+Leyendo Mapillary val
+Leyendo BDD100K train
+BDD train: 0/70000
+BDD train: 10000/70000
+BDD train: 20000/70000
+BDD train: 30000/70000
+BDD train: 40000/70000
+BDD train: 50000/70000
+BDD train: 60000/70000
+Leyendo BDD100K val
+BDD val: 0/10000
+Exportando im�genes seleccionadas y etiquetas
+C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\dataset_tools\build_subset.py:142: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  pixels = list(small.getdata())
+COCO test: 200/200
+Mapillary test: 200/200
+BDD100K test: 200/200
+COCO val: 200/200
+Mapillary val: 200/200
+BDD100K val: 200/200
+COCO train: 200/1000
+COCO train: 400/1000
+COCO train: 600/1000
+COCO train: 800/1000
+COCO train: 1000/1000
+Mapillary train: 200/1000
+Mapillary train: 400/1000
+Mapillary train: 600/1000
+Mapillary train: 800/1000
+Mapillary train: 1000/1000
+BDD100K train: 200/1000
+BDD100K train: 400/1000
+BDD100K train: 600/1000
+BDD100K train: 800/1000
+BDD100K train: 1000/1000
+{"total_images": 4200, "output": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1"}

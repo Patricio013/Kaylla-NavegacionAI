@@ -1,0 +1,336 @@
+Ultralytics 8.3.253  Python-3.13.5 torch-2.13.0+cpu CPU (Intel Core i5-14600KF)
+Model summary (fused): 72 layers, 3,007,793 parameters, 0 gradients, 8.1 GFLOPs
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 394.2123.2 MB/s, size: 68.6 KB)
+
+[K[34m[1mval: [0mScanning C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\datasets\navigation_candidate_v1\labels\val.cache... 600 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 600/600 179.8Mit/s 0.0s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 0% ──────────── 1/300 2.8it/s 0.1s<1:48
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 1% ──────────── 3/300 6.2it/s 0.2s<47.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 5/300 8.4it/s 0.4s<35.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 2% ──────────── 7/300 10.2it/s 0.5s<28.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 3% ──────────── 9/300 11.2it/s 0.7s<25.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ──────────── 11/300 11.9it/s 0.8s<24.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 4% ╸─────────── 13/300 12.8it/s 1.0s<22.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 5% ╸─────────── 15/300 13.2it/s 1.1s<21.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 17/300 13.3it/s 1.3s<21.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 6% ╸─────────── 19/300 13.5it/s 1.4s<20.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 7% ╸─────────── 21/300 13.6it/s 1.5s<20.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 8% ╸─────────── 23/300 14.1it/s 1.7s<19.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 8% ━─────────── 25/300 14.6it/s 1.8s<18.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 9% ━─────────── 27/300 14.8it/s 1.9s<18.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 29/300 15.1it/s 2.1s<17.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 10% ━─────────── 31/300 15.1it/s 2.2s<17.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 11% ━─────────── 33/300 15.0it/s 2.3s<17.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 12% ━─────────── 35/300 15.3it/s 2.5s<17.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 12% ━─────────── 37/300 15.4it/s 2.6s<17.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 13% ━╸────────── 39/300 15.2it/s 2.7s<17.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 14% ━╸────────── 41/300 15.0it/s 2.9s<17.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 14% ━╸────────── 43/300 14.9it/s 3.0s<17.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 15% ━╸────────── 45/300 14.3it/s 3.1s<17.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━╸────────── 47/300 14.2it/s 3.3s<17.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 16% ━╸────────── 49/300 14.4it/s 3.4s<17.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 51/300 14.2it/s 3.6s<17.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 53/300 14.2it/s 3.7s<17.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 18% ━━────────── 55/300 14.3it/s 3.8s<17.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 19% ━━────────── 57/300 14.5it/s 4.0s<16.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 59/300 15.2it/s 4.1s<15.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 20% ━━────────── 61/300 15.3it/s 4.2s<15.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 21% ━━╸───────── 63/300 15.0it/s 4.4s<15.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 65/300 14.4it/s 4.5s<16.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 22% ━━╸───────── 67/300 14.2it/s 4.7s<16.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 23% ━━╸───────── 69/300 14.1it/s 4.8s<16.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 71/300 14.5it/s 4.9s<15.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 24% ━━╸───────── 73/300 14.7it/s 5.1s<15.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 25% ━━━───────── 75/300 14.8it/s 5.2s<15.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 77/300 15.0it/s 5.3s<14.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 26% ━━━───────── 79/300 15.0it/s 5.5s<14.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 27% ━━━───────── 81/300 15.3it/s 5.6s<14.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 83/300 14.8it/s 5.7s<14.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 28% ━━━───────── 85/300 14.7it/s 5.9s<14.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 29% ━━━───────── 87/300 14.7it/s 6.0s<14.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 89/300 14.8it/s 6.1s<14.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 30% ━━━╸──────── 91/300 14.0it/s 6.3s<14.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 31% ━━━╸──────── 93/300 14.2it/s 6.4s<14.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 32% ━━━╸──────── 95/300 13.8it/s 6.6s<14.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 32% ━━━╸──────── 97/300 13.6it/s 6.8s<14.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━╸──────── 99/300 13.7it/s 6.9s<14.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 101/300 14.0it/s 7.0s<14.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 34% ━━━━──────── 103/300 14.4it/s 7.2s<13.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 35% ━━━━──────── 105/300 14.3it/s 7.3s<13.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 107/300 13.9it/s 7.5s<13.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 36% ━━━━──────── 109/300 13.9it/s 7.6s<13.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 37% ━━━━──────── 111/300 14.0it/s 7.7s<13.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 38% ━━━━╸─────── 113/300 14.0it/s 7.9s<13.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 38% ━━━━╸─────── 115/300 14.0it/s 8.0s<13.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 39% ━━━━╸─────── 117/300 13.9it/s 8.2s<13.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 119/300 13.7it/s 8.3s<13.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 40% ━━━━╸─────── 121/300 14.3it/s 8.5s<12.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 41% ━━━━╸─────── 123/300 14.4it/s 8.6s<12.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 125/300 14.5it/s 8.7s<12.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 42% ━━━━━─────── 127/300 14.7it/s 8.9s<11.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 43% ━━━━━─────── 129/300 14.7it/s 9.0s<11.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 44% ━━━━━─────── 131/300 14.4it/s 9.1s<11.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 44% ━━━━━─────── 133/300 14.6it/s 9.3s<11.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 45% ━━━━━─────── 135/300 14.9it/s 9.4s<11.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━─────── 137/300 14.5it/s 9.5s<11.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 46% ━━━━━╸────── 139/300 15.0it/s 9.7s<10.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 47% ━━━━━╸────── 141/300 14.8it/s 9.8s<10.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 143/300 14.7it/s 10.0s<10.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 48% ━━━━━╸────── 145/300 14.5it/s 10.1s<10.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 49% ━━━━━╸────── 147/300 14.7it/s 10.2s<10.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━╸────── 149/300 14.4it/s 10.4s<10.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 151/300 14.4it/s 10.5s<10.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 51% ━━━━━━────── 153/300 14.3it/s 10.7s<10.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 155/300 14.7it/s 10.8s<9.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 52% ━━━━━━────── 157/300 14.6it/s 10.9s<9.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 53% ━━━━━━────── 159/300 14.5it/s 11.1s<9.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━────── 161/300 14.5it/s 11.2s<9.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 54% ━━━━━━╸───── 163/300 14.6it/s 11.3s<9.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 55% ━━━━━━╸───── 165/300 14.8it/s 11.5s<9.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 167/300 14.3it/s 11.6s<9.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 56% ━━━━━━╸───── 169/300 14.3it/s 11.8s<9.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 57% ━━━━━━╸───── 171/300 14.8it/s 11.9s<8.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━╸───── 173/300 14.8it/s 12.0s<8.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 58% ━━━━━━━───── 175/300 14.5it/s 12.2s<8.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 59% ━━━━━━━───── 177/300 14.2it/s 12.3s<8.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 179/300 14.3it/s 12.4s<8.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 60% ━━━━━━━───── 181/300 14.2it/s 12.6s<8.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 61% ━━━━━━━───── 183/300 14.1it/s 12.7s<8.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 185/300 14.1it/s 12.9s<8.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 62% ━━━━━━━───── 187/300 14.4it/s 13.0s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 63% ━━━━━━━╸──── 189/300 14.3it/s 13.1s<7.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 191/300 14.5it/s 13.3s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 64% ━━━━━━━╸──── 193/300 14.0it/s 13.4s<7.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 65% ━━━━━━━╸──── 195/300 14.0it/s 13.6s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━╸──── 197/300 13.7it/s 13.7s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 66% ━━━━━━━╸──── 199/300 13.9it/s 13.9s<7.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 201/300 14.0it/s 14.0s<7.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 203/300 12.9it/s 14.2s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 68% ━━━━━━━━──── 205/300 12.6it/s 14.4s<7.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 69% ━━━━━━━━──── 207/300 12.2it/s 14.6s<7.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 209/300 12.5it/s 14.7s<7.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 70% ━━━━━━━━──── 211/300 12.6it/s 14.9s<7.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 71% ━━━━━━━━╸─── 213/300 12.9it/s 15.0s<6.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 215/300 12.9it/s 15.2s<6.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 72% ━━━━━━━━╸─── 217/300 12.9it/s 15.3s<6.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 73% ━━━━━━━━╸─── 219/300 12.7it/s 15.5s<6.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 221/300 13.0it/s 15.6s<6.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 74% ━━━━━━━━╸─── 223/300 13.2it/s 15.8s<5.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 75% ━━━━━━━━━─── 225/300 12.6it/s 16.0s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 227/300 12.5it/s 16.1s<5.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 76% ━━━━━━━━━─── 229/300 12.4it/s 16.3s<5.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 77% ━━━━━━━━━─── 231/300 12.4it/s 16.4s<5.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 78% ━━━━━━━━━─── 233/300 12.5it/s 16.6s<5.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 78% ━━━━━━━━━─── 235/300 13.2it/s 16.7s<4.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 79% ━━━━━━━━━─── 237/300 13.2it/s 16.9s<4.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 239/300 13.0it/s 17.0s<4.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 80% ━━━━━━━━━╸── 241/300 12.8it/s 17.2s<4.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 81% ━━━━━━━━━╸── 243/300 12.9it/s 17.4s<4.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 245/300 12.9it/s 17.5s<4.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 82% ━━━━━━━━━╸── 247/300 12.9it/s 17.7s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━╸── 249/300 12.6it/s 17.8s<4.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 251/300 12.7it/s 18.0s<3.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 84% ━━━━━━━━━━── 253/300 12.7it/s 18.2s<3.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 85% ━━━━━━━━━━── 255/300 12.7it/s 18.3s<3.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 257/300 13.1it/s 18.5s<3.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 86% ━━━━━━━━━━── 259/300 13.2it/s 18.6s<3.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 87% ━━━━━━━━━━── 261/300 13.1it/s 18.8s<3.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 263/300 13.0it/s 18.9s<2.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 88% ━━━━━━━━━━╸─ 265/300 12.9it/s 19.1s<2.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 89% ━━━━━━━━━━╸─ 267/300 12.5it/s 19.2s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 269/300 12.3it/s 19.4s<2.5s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 90% ━━━━━━━━━━╸─ 271/300 12.6it/s 19.6s<2.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 91% ━━━━━━━━━━╸─ 273/300 12.9it/s 19.7s<2.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 275/300 12.5it/s 19.9s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 92% ━━━━━━━━━━━─ 277/300 12.9it/s 20.0s<1.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 93% ━━━━━━━━━━━─ 279/300 13.0it/s 20.2s<1.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 281/300 13.2it/s 20.3s<1.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 94% ━━━━━━━━━━━─ 283/300 12.8it/s 20.5s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 95% ━━━━━━━━━━━─ 285/300 13.0it/s 20.6s<1.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━─ 287/300 13.1it/s 20.8s<1.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 96% ━━━━━━━━━━━╸ 289/300 12.9it/s 21.0s<0.9s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 97% ━━━━━━━━━━━╸ 291/300 12.6it/s 21.1s<0.7s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 293/300 12.4it/s 21.3s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 98% ━━━━━━━━━━━╸ 295/300 12.4it/s 21.4s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 99% ━━━━━━━━━━━╸ 297/300 12.4it/s 21.6s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━╸ 299/300 12.5it/s 21.8s<0.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 300/300 13.7it/s 21.8s
+                   all        600      16554      0.442      0.252      0.248      0.132
+                person        388       1618      0.513      0.331      0.347      0.162
+               vehicle        455       4386      0.574      0.562      0.576      0.357
+                  post        199       4585      0.342     0.0864     0.0968     0.0397
+                  cone         85        247      0.579      0.215      0.247      0.123
+         traffic-light        344       2146      0.569      0.273      0.292      0.125
+          traffic-sign        363       2986      0.455      0.197      0.203      0.109
+               barrier         63        292       0.52      0.151      0.161     0.0676
+                 chair         50        115      0.329      0.122      0.106     0.0536
+                 table         46         61      0.224      0.197      0.111     0.0799
+                  sofa         47         66      0.448      0.197      0.263      0.172
+                   bed         47         52      0.306      0.442      0.324      0.162
+Speed: 0.5ms preprocess, 28.7ms inference, 0.0ms loss, 1.1ms postprocess per image
+{
+  "validation_images": 600,
+  "per_class": [
+    {
+      "Class": "person",
+      "Images": 388,
+      "Instances": 1618,
+      "Box-P": 0.513197,
+      "Box-R": 0.331273,
+      "Box-F1": 0.402639,
+      "mAP50": 0.346589,
+      "mAP50-95": 0.162177
+    },
+    {
+      "Class": "vehicle",
+      "Images": 455,
+      "Instances": 4386,
+      "Box-P": 0.573629,
+      "Box-R": 0.562016,
+      "Box-F1": 0.567763,
+      "mAP50": 0.576214,
+      "mAP50-95": 0.357147
+    },
+    {
+      "Class": "post",
+      "Images": 199,
+      "Instances": 4585,
+      "Box-P": 0.342317,
+      "Box-R": 0.086369,
+      "Box-F1": 0.137935,
+      "mAP50": 0.096845,
+      "mAP50-95": 0.039653
+    },
+    {
+      "Class": "cone",
+      "Images": 85,
+      "Instances": 247,
+      "Box-P": 0.578594,
+      "Box-R": 0.214575,
+      "Box-F1": 0.313053,
+      "mAP50": 0.246941,
+      "mAP50-95": 0.122525
+    },
+    {
+      "Class": "traffic-light",
+      "Images": 344,
+      "Instances": 2146,
+      "Box-P": 0.569471,
+      "Box-R": 0.273066,
+      "Box-F1": 0.369131,
+      "mAP50": 0.29156,
+      "mAP50-95": 0.124749
+    },
+    {
+      "Class": "traffic-sign",
+      "Images": 363,
+      "Instances": 2986,
+      "Box-P": 0.455148,
+      "Box-R": 0.196584,
+      "Box-F1": 0.274576,
+      "mAP50": 0.203487,
+      "mAP50-95": 0.108885
+    },
+    {
+      "Class": "barrier",
+      "Images": 63,
+      "Instances": 292,
+      "Box-P": 0.520076,
+      "Box-R": 0.150685,
+      "Box-F1": 0.233668,
+      "mAP50": 0.160738,
+      "mAP50-95": 0.067581
+    },
+    {
+      "Class": "chair",
+      "Images": 50,
+      "Instances": 115,
+      "Box-P": 0.329359,
+      "Box-R": 0.121739,
+      "Box-F1": 0.17777,
+      "mAP50": 0.10602,
+      "mAP50-95": 0.053572
+    },
+    {
+      "Class": "table",
+      "Images": 46,
+      "Instances": 61,
+      "Box-P": 0.223756,
+      "Box-R": 0.196721,
+      "Box-F1": 0.20937,
+      "mAP50": 0.110961,
+      "mAP50-95": 0.079874
+    },
+    {
+      "Class": "sofa",
+      "Images": 47,
+      "Instances": 66,
+      "Box-P": 0.448343,
+      "Box-R": 0.19697,
+      "Box-F1": 0.273697,
+      "mAP50": 0.262872,
+      "mAP50-95": 0.171628
+    },
+    {
+      "Class": "bed",
+      "Images": 47,
+      "Instances": 52,
+      "Box-P": 0.306326,
+      "Box-R": 0.442308,
+      "Box-F1": 0.361967,
+      "mAP50": 0.324076,
+      "mAP50-95": 0.162325
+    }
+  ],
+  "size_recall": [
+    {
+      "confidence": 0.25,
+      "size": "3_to_16px",
+      "targets": 8789,
+      "matched": 1448,
+      "recall": 0.16475139378768916
+    },
+    {
+      "confidence": 0.25,
+      "size": "at_least_16px",
+      "targets": 4198,
+      "matched": 2493,
+      "recall": 0.5938542162934731
+    },
+    {
+      "confidence": 0.25,
+      "size": "under_3px",
+      "targets": 3567,
+      "matched": 0,
+      "recall": 0.0
+    },
+    {
+      "confidence": 0.45,
+      "size": "3_to_16px",
+      "targets": 8789,
+      "matched": 725,
+      "recall": 0.08248947548071453
+    },
+    {
+      "confidence": 0.45,
+      "size": "at_least_16px",
+      "targets": 4198,
+      "matched": 2081,
+      "recall": 0.4957122439256789
+    },
+    {
+      "confidence": 0.45,
+      "size": "under_3px",
+      "targets": 3567,
+      "matched": 0,
+      "recall": 0.0
+    }
+  ],
+  "aggregate": {
+    "metrics/precision(B)": 0.44183788769329,
+    "metrics/recall(B)": 0.2520277421741548,
+    "metrics/mAP50(B)": 0.24784584482289843,
+    "metrics/mAP50-95(B)": 0.13182887729849466,
+    "fitness": 0.13182887729849466
+  }
+}

@@ -1,0 +1,5 @@
+# Runtime used to verify the metric-distance integration.
+torch==2.13.0
+transformers==5.15.0
+Pillow
+numpy

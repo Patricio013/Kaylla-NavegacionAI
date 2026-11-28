@@ -1,0 +1,2268 @@
+{
+  "weights": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\runs\\partial\\balanced_v2_pilot_640_v1\\weights\\best.pt",
+  "weights_sha256": "46ae9bce0d9943a3468393b0b92ab114f3c2effe12a63a899b7a14b6d1e6e370",
+  "test_used": false,
+  "own_scene_test_completed": false,
+  "app_model_changed": false,
+  "validation_images": 24,
+  "policy": {
+    "version": "kaylla-partial-v2",
+    "classes": [
+      "person",
+      "vehicle",
+      "post",
+      "cone",
+      "traffic-light",
+      "traffic-sign",
+      "barrier",
+      "chair",
+      "table",
+      "sofa",
+      "bed",
+      "dog",
+      "potted-plant"
+    ],
+    "negative_supervision_classes": {
+      "COCO": [
+        "person",
+        "vehicle",
+        "traffic-light",
+        "chair",
+        "table",
+        "sofa",
+        "bed",
+        "dog",
+        "potted-plant"
+      ],
+      "Mapillary": [
+        "person",
+        "vehicle",
+        "post",
+        "cone",
+        "traffic-light",
+        "traffic-sign",
+        "barrier"
+      ],
+      "BDD100K": [
+        "person",
+        "vehicle",
+        "traffic-light",
+        "traffic-sign"
+      ]
+    },
+    "positive_rule": "Every explicit assigned positive is supervised, even outside source coverage.",
+    "metric_rule": "Only source-covered classes enter predictions and ground truth for validation.",
+    "coco_sign_rule": "All COCO traffic-sign boxes are positive-only in training and excluded from validation metrics.",
+    "barrier_definition": "Temporary barrier instances only; fences and guardrails are outside this class.",
+    "limitations": [
+      "Not a complete-label benchmark or a commercial-readiness certification.",
+      "Does not repair missing instances or wrong labels within source-covered classes.",
+      "Vehicle type coverage and annotation conventions differ among sources.",
+      "Does not teach metric depth or guarantee a three-meter cutoff."
+    ]
+  },
+  "aggregate": {
+    "metrics/precision(B)": 0.05047848996866305,
+    "metrics/recall(B)": 0.06609340193429813,
+    "metrics/mAP50(B)": 0.018415252370359864,
+    "metrics/mAP50-95(B)": 0.00654176575163616,
+    "fitness": 0.00654176575163616
+  },
+  "common_classes_only": true,
+  "batch": 4,
+  "imgsz": 640,
+  "rect": true,
+  "per_class": [
+    {
+      "Class": "person",
+      "Images": 14,
+      "Instances": 63,
+      "Box-P": 0.010544,
+      "Box-R": 0.031746,
+      "Box-F1": 0.01583,
+      "mAP50": 0.003774,
+      "mAP50-95": 0.001223
+    },
+    {
+      "Class": "vehicle",
+      "Images": 19,
+      "Instances": 205,
+      "Box-P": 0.011674,
+      "Box-R": 0.043902,
+      "Box-F1": 0.018444,
+      "mAP50": 0.007791,
+      "mAP50-95": 0.004271
+    },
+    {
+      "Class": "post",
+      "Images": 8,
+      "Instances": 240,
+      "Box-P": 0.0122,
+      "Box-R": 0.004167,
+      "Box-F1": 0.006212,
+      "mAP50": 0.005945,
+      "mAP50-95": 0.001955
+    },
+    {
+      "Class": "cone",
+      "Images": 4,
+      "Instances": 8,
+      "Box-P": 0.0,
+      "Box-R": 0.0,
+      "Box-F1": 0.0,
+      "mAP50": 0.0,
+      "mAP50-95": 0.0
+    },
+    {
+      "Class": "traffic-light",
+      "Images": 14,
+      "Instances": 104,
+      "Box-P": 0.352043,
+      "Box-R": 0.009615,
+      "Box-F1": 0.018719,
+      "mAP50": 0.05051,
+      "mAP50-95": 0.019749
+    },
+    {
+      "Class": "traffic-sign",
+      "Images": 16,
+      "Instances": 129,
+      "Box-P": 0.031,
+      "Box-R": 0.054264,
+      "Box-F1": 0.039458,
+      "mAP50": 0.005182,
+      "mAP50-95": 0.001998
+    },
+    {
+      "Class": "barrier",
+      "Images": 5,
+      "Instances": 48,
+      "Box-P": 0.106825,
+      "Box-R": 0.083333,
+      "Box-F1": 0.093628,
+      "mAP50": 0.055722,
+      "mAP50-95": 0.015151
+    },
+    {
+      "Class": "chair",
+      "Images": 1,
+      "Instances": 1,
+      "Box-P": 0.0,
+      "Box-R": 0.0,
+      "Box-F1": 0.0,
+      "mAP50": 0.01363,
+      "mAP50-95": 0.009541
+    },
+    {
+      "Class": "table",
+      "Images": 1,
+      "Instances": 2,
+      "Box-P": 0.0,
+      "Box-R": 0.0,
+      "Box-F1": 0.0,
+      "mAP50": 0.013179,
+      "mAP50-95": 0.001775
+    },
+    {
+      "Class": "sofa",
+      "Images": 1,
+      "Instances": 2,
+      "Box-P": 0.0,
+      "Box-R": 0.0,
+      "Box-F1": 0.0,
+      "mAP50": 0.0,
+      "mAP50-95": 0.0
+    },
+    {
+      "Class": "bed",
+      "Images": 2,
+      "Instances": 2,
+      "Box-P": 0.030978,
+      "Box-R": 0.5,
+      "Box-F1": 0.058341,
+      "mAP50": 0.046835,
+      "mAP50-95": 0.016296
+    }
+  ],
+  "fixed_thresholds": [
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "person",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 27
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "vehicle",
+      "precision": 0.011235955056179775,
+      "recall": 0.009523809523809525,
+      "f1": 0.010309278350515464,
+      "tp": 1,
+      "fp": 88,
+      "fn": 104
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 44
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "traffic-sign",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 8,
+      "fn": 38
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "BDD100K",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "person",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 4
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "vehicle",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 153,
+      "fn": 14
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 11
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "traffic-sign",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "table",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "sofa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 23,
+      "fn": 2
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "COCO",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "person",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 32
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "vehicle",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 121,
+      "fn": 86
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "post",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 240
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "cone",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 8
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 49
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "traffic-sign",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 14,
+      "fn": 91
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "barrier",
+      "precision": 0.2857142857142857,
+      "recall": 0.041666666666666664,
+      "f1": 0.07272727272727272,
+      "tp": 2,
+      "fp": 5,
+      "fn": 46
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "Mapillary",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "person",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 63
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "vehicle",
+      "precision": 0.0027548209366391185,
+      "recall": 0.004878048780487805,
+      "f1": 0.0035211267605633804,
+      "tp": 1,
+      "fp": 362,
+      "fn": 204
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "post",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 240
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "cone",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 8
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 104
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "traffic-sign",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 22,
+      "fn": 129
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "barrier",
+      "precision": 0.2857142857142857,
+      "recall": 0.041666666666666664,
+      "f1": 0.07272727272727272,
+      "tp": 2,
+      "fp": 5,
+      "fn": 46
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "table",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "sofa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 23,
+      "fn": 2
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.25,
+      "source": "all",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "person",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 27
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "vehicle",
+      "precision": 0.015873015873015872,
+      "recall": 0.009523809523809525,
+      "f1": 0.011904761904761904,
+      "tp": 1,
+      "fp": 62,
+      "fn": 104
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 44
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "traffic-sign",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 1,
+      "fn": 38
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "BDD100K",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "person",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 4
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "vehicle",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 109,
+      "fn": 14
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "post",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 11
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "traffic-sign",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "barrier",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "table",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "sofa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 9,
+      "fn": 2
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "COCO",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "person",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 32
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "vehicle",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 86,
+      "fn": 86
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "post",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 240
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 8
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 49
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "traffic-sign",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 4,
+      "fn": 91
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "barrier",
+      "precision": 1.0,
+      "recall": 0.020833333333333332,
+      "f1": 0.04081632653061225,
+      "tp": 1,
+      "fp": 0,
+      "fn": 47
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "table",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "sofa",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "Mapillary",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "person",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 63
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "vehicle",
+      "precision": 0.003875968992248062,
+      "recall": 0.004878048780487805,
+      "f1": 0.004319654427645788,
+      "tp": 1,
+      "fp": 257,
+      "fn": 204
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "post",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 240
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "cone",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 8
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "traffic-light",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 104
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "traffic-sign",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 5,
+      "fn": 129
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "barrier",
+      "precision": 1.0,
+      "recall": 0.020833333333333332,
+      "f1": 0.04081632653061225,
+      "tp": 1,
+      "fp": 0,
+      "fn": 47
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "chair",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 1
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "table",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "sofa",
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 9,
+      "fn": 2
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "bed",
+      "precision": 0,
+      "recall": 0.0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 2
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "dog",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    {
+      "confidence": 0.45,
+      "source": "all",
+      "class": "potted-plant",
+      "precision": 0,
+      "recall": 0,
+      "f1": 0,
+      "tp": 0,
+      "fp": 0,
+      "fn": 0
+    }
+  ],
+  "size_recall": [
+    {
+      "confidence": 0.25,
+      "size": "3_to_16px",
+      "targets": 450,
+      "matched": 1,
+      "recall": 0.0022222222222222222
+    },
+    {
+      "confidence": 0.25,
+      "size": "at_least_16px",
+      "targets": 167,
+      "matched": 2,
+      "recall": 0.011976047904191617
+    },
+    {
+      "confidence": 0.25,
+      "size": "under_3px",
+      "targets": 187,
+      "matched": 0,
+      "recall": 0.0
+    },
+    {
+      "confidence": 0.45,
+      "size": "3_to_16px",
+      "targets": 450,
+      "matched": 0,
+      "recall": 0.0
+    },
+    {
+      "confidence": 0.45,
+      "size": "at_least_16px",
+      "targets": 167,
+      "matched": 2,
+      "recall": 0.011976047904191617
+    },
+    {
+      "confidence": 0.45,
+      "size": "under_3px",
+      "targets": 187,
+      "matched": 0,
+      "recall": 0.0
+    }
+  ],
+  "gallery": [
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\coco_474167.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\coco_558558.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\coco_522940.jpg",
+      "kind": "detections"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\mapillary_ehtFt5gDZQ5xfe4CRwOGKw.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\mapillary_XGHvbPqeWY49EsxQqyR-TA.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\mapillary_a67XXcNj1rWsU9nrehexaw.jpg",
+      "kind": "detections"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\bdd100k_c2d051a0-31c90f75.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\bdd100k_b818033e-1407617c.jpg",
+      "kind": "failure"
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\bdd100k_b7df0c5f-293b7be6.jpg",
+      "kind": "detections"
+    }
+  ],
+  "ordinary_inference_probe": [
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\coco_474167.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.961311936378479,
+        0.9576297998428345,
+        0.9424866437911987,
+        0.9276792407035828,
+        0.9090564250946045,
+        0.8997671008110046,
+        0.8639574646949768,
+        0.8569290041923523,
+        0.85270756483078,
+        0.8436059951782227,
+        0.7939678430557251,
+        0.7713832855224609,
+        0.6923702359199524,
+        0.6855080127716064,
+        0.6664528846740723,
+        0.6510228514671326,
+        0.6032509803771973,
+        0.5797527432441711,
+        0.502776563167572,
+        0.49554443359375,
+        0.47686442732810974,
+        0.46518322825431824
+      ],
+      "boxes": [
+        [
+          182.86688232421875,
+          376.09539794921875,
+          427.0,
+          635.982421875
+        ],
+        [
+          159.26235961914062,
+          0.0,
+          427.0,
+          243.54371643066406
+        ],
+        [
+          72.1624755859375,
+          161.25767517089844,
+          426.8804931640625,
+          500.2598876953125
+        ],
+        [
+          8.605865478515625,
+          103.93052673339844,
+          427.0,
+          440.74169921875
+        ],
+        [
+          188.86105346679688,
+          0.0,
+          427.0,
+          278.6499938964844
+        ],
+        [
+          164.17620849609375,
+          0.724273681640625,
+          427.0,
+          196.18792724609375
+        ],
+        [
+          155.95126342773438,
+          149.4815673828125,
+          427.0,
+          473.38232421875
+        ],
+        [
+          269.3450622558594,
+          0.1240386962890625,
+          427.0,
+          191.98089599609375
+        ],
+        [
+          0.0,
+          11.88909912109375,
+          183.08740234375,
+          267.3085632324219
+        ],
+        [
+          9.12408447265625,
+          2.71759033203125,
+          427.0,
+          389.212890625
+        ],
+        [
+          140.06427001953125,
+          0.0,
+          427.0,
+          354.7414245605469
+        ],
+        [
+          184.13768005371094,
+          270.65380859375,
+          427.0,
+          618.1609497070312
+        ],
+        [
+          30.65423583984375,
+          224.836181640625,
+          427.0,
+          542.6360473632812
+        ],
+        [
+          102.08317565917969,
+          78.69085693359375,
+          427.0,
+          412.01947021484375
+        ],
+        [
+          101.50325012207031,
+          367.0791015625,
+          421.59490966796875,
+          634.1021118164062
+        ],
+        [
+          96.779296875,
+          146.4718475341797,
+          380.4248046875,
+          441.74884033203125
+        ],
+        [
+          60.34979248046875,
+          371.1534423828125,
+          427.0,
+          633.335693359375
+        ],
+        [
+          49.242095947265625,
+          0.0,
+          348.0878601074219,
+          175.90248107910156
+        ],
+        [
+          177.2566375732422,
+          186.70330810546875,
+          427.0,
+          545.5558471679688
+        ],
+        [
+          13.118148803710938,
+          0.0,
+          179.78587341308594,
+          200.27688598632812
+        ],
+        [
+          153.1044158935547,
+          0.0,
+          358.54718017578125,
+          173.67901611328125
+        ],
+        [
+          164.66867065429688,
+          64.23428344726562,
+          402.7271423339844,
+          320.391357421875
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\coco_558558.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.8849765062332153,
+        0.6521788835525513,
+        0.5938512682914734,
+        0.5721514821052551,
+        0.5674490332603455,
+        0.4787589907646179,
+        0.45578905940055847
+      ],
+      "boxes": [
+        [
+          428.3647155761719,
+          0.0,
+          638.664306640625,
+          261.818115234375
+        ],
+        [
+          89.78865051269531,
+          28.305419921875,
+          500.93634033203125,
+          380.4993896484375
+        ],
+        [
+          63.948486328125,
+          79.33499145507812,
+          604.9713134765625,
+          416.2255859375
+        ],
+        [
+          430.1815490722656,
+          39.34649658203125,
+          640.0,
+          334.02886962890625
+        ],
+        [
+          453.89984130859375,
+          0.0,
+          639.2927856445312,
+          197.12152099609375
+        ],
+        [
+          411.1976318359375,
+          183.2640838623047,
+          638.6873779296875,
+          472.33172607421875
+        ],
+        [
+          433.3470458984375,
+          102.78646850585938,
+          639.8553466796875,
+          427.1781921386719
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\coco_522940.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.9764152765274048,
+        0.9684829711914062,
+        0.9657905101776123,
+        0.9542473554611206,
+        0.9452179670333862,
+        0.9248701930046082,
+        0.8883980512619019,
+        0.8655932545661926,
+        0.7987514138221741,
+        0.7983074188232422,
+        0.7819982767105103,
+        0.7679139971733093,
+        0.7470194697380066,
+        0.7421178221702576,
+        0.7164456248283386,
+        0.6957231163978577,
+        0.5993545055389404,
+        0.5183970928192139
+      ],
+      "boxes": [
+        [
+          234.03582763671875,
+          353.076416015625,
+          510.56134033203125,
+          640.0
+        ],
+        [
+          308.33135986328125,
+          0.0,
+          511.0,
+          240.74810791015625
+        ],
+        [
+          74.24819946289062,
+          0.0,
+          357.3425598144531,
+          245.086669921875
+        ],
+        [
+          280.2115173339844,
+          292.60394287109375,
+          510.9833679199219,
+          566.5631713867188
+        ],
+        [
+          37.8353271484375,
+          0.0,
+          356.99603271484375,
+          289.5521240234375
+        ],
+        [
+          305.21435546875,
+          209.26112365722656,
+          511.0,
+          505.8922119140625
+        ],
+        [
+          133.64291381835938,
+          0.0,
+          355.6495666503906,
+          296.1538391113281
+        ],
+        [
+          116.37945556640625,
+          0.0,
+          356.3223876953125,
+          202.47305297851562
+        ],
+        [
+          326.08001708984375,
+          0.0,
+          510.56884765625,
+          169.78558349609375
+        ],
+        [
+          207.70355224609375,
+          302.38970947265625,
+          511.0,
+          616.4797973632812
+        ],
+        [
+          101.61563110351562,
+          0.0,
+          359.64105224609375,
+          187.0120849609375
+        ],
+        [
+          307.79803466796875,
+          128.18014526367188,
+          510.70074462890625,
+          444.5496520996094
+        ],
+        [
+          236.5577850341797,
+          253.918701171875,
+          510.24908447265625,
+          529.2647094726562
+        ],
+        [
+          134.59036254882812,
+          69.62930297851562,
+          357.6824035644531,
+          361.1516418457031
+        ],
+        [
+          46.219970703125,
+          84.1103515625,
+          352.90020751953125,
+          363.99481201171875
+        ],
+        [
+          302.04168701171875,
+          85.64031982421875,
+          510.6263427734375,
+          346.83502197265625
+        ],
+        [
+          207.45733642578125,
+          441.40228271484375,
+          511.0,
+          640.0
+        ],
+        [
+          254.51617431640625,
+          0.0,
+          507.15606689453125,
+          193.0749969482422
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\mapillary_ehtFt5gDZQ5xfe4CRwOGKw.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.9723204374313354,
+        0.8296930193901062,
+        0.8272987008094788,
+        0.5667290091514587,
+        0.5333132743835449
+      ],
+      "boxes": [
+        [
+          420.15777587890625,
+          159.60040283203125,
+          639.5769653320312,
+          467.35601806640625
+        ],
+        [
+          291.510009765625,
+          182.73690795898438,
+          637.0067138671875,
+          473.2048645019531
+        ],
+        [
+          362.703125,
+          249.54495239257812,
+          640.0,
+          480.0
+        ],
+        [
+          455.42987060546875,
+          110.38623046875,
+          639.0519409179688,
+          416.123046875
+        ],
+        [
+          455.6273193359375,
+          0.0,
+          640.0,
+          237.57083129882812
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\mapillary_XGHvbPqeWY49EsxQqyR-TA.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.9119957685470581,
+        0.9031320214271545,
+        0.8734567761421204,
+        0.8670778274536133,
+        0.8344568014144897,
+        0.8119171857833862,
+        0.6729931831359863,
+        0.6409923434257507,
+        0.49514734745025635
+      ],
+      "boxes": [
+        [
+          103.2088623046875,
+          0.0,
+          639.1351318359375,
+          243.64022827148438
+        ],
+        [
+          320.34429931640625,
+          159.32220458984375,
+          640.0,
+          360.0
+        ],
+        [
+          240.6355743408203,
+          0.0,
+          640.0,
+          273.2649841308594
+        ],
+        [
+          0.0,
+          49.81610107421875,
+          132.4495849609375,
+          354.62451171875
+        ],
+        [
+          379.76177978515625,
+          46.472747802734375,
+          640.0,
+          358.96929931640625
+        ],
+        [
+          422.653564453125,
+          0.0,
+          640.0,
+          283.53521728515625
+        ],
+        [
+          426.4713439941406,
+          0.0,
+          638.4486083984375,
+          176.84884643554688
+        ],
+        [
+          301.1993408203125,
+          100.39447021484375,
+          628.69482421875,
+          360.0
+        ],
+        [
+          98.8551025390625,
+          38.970184326171875,
+          328.2713623046875,
+          355.0003662109375
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\mapillary_a67XXcNj1rWsU9nrehexaw.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        6,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.9693533182144165,
+        0.9480027556419373,
+        0.9109349846839905,
+        0.880755603313446,
+        0.8773185610771179,
+        0.841910719871521,
+        0.7088020443916321,
+        0.6658125519752502,
+        0.5119886994361877,
+        0.4572339653968811
+      ],
+      "boxes": [
+        [
+          219.05055236816406,
+          0.0,
+          639.2542724609375,
+          310.9258728027344
+        ],
+        [
+          412.5028076171875,
+          0.0,
+          638.448486328125,
+          267.054443359375
+        ],
+        [
+          315.25360107421875,
+          0.0,
+          638.62841796875,
+          229.90478515625
+        ],
+        [
+          84.64878845214844,
+          198.64295959472656,
+          103.02873229980469,
+          235.99656677246094
+        ],
+        [
+          366.01922607421875,
+          0.0,
+          638.2422485351562,
+          185.516357421875
+        ],
+        [
+          333.955322265625,
+          4.698577880859375,
+          639.0660400390625,
+          338.5332946777344
+        ],
+        [
+          98.29534912109375,
+          18.107818603515625,
+          635.786376953125,
+          336.2850646972656
+        ],
+        [
+          127.691650390625,
+          0.0,
+          634.4979248046875,
+          260.95867919921875
+        ],
+        [
+          370.28375244140625,
+          86.14398193359375,
+          639.1534423828125,
+          360.0
+        ],
+        [
+          448.53839111328125,
+          0.0,
+          638.9938354492188,
+          156.61122131347656
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\bdd100k_c2d051a0-31c90f75.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        5,
+        1
+      ],
+      "confidence": [
+        0.9865488409996033,
+        0.9083681106567383,
+        0.7797484397888184,
+        0.6629769802093506,
+        0.5176402926445007,
+        0.48638421297073364
+      ],
+      "boxes": [
+        [
+          361.771484375,
+          0.0,
+          638.1776733398438,
+          346.8181457519531
+        ],
+        [
+          336.36285400390625,
+          0.0,
+          629.077880859375,
+          274.03851318359375
+        ],
+        [
+          329.421142578125,
+          77.91195678710938,
+          634.861328125,
+          360.0
+        ],
+        [
+          314.9991455078125,
+          0.0,
+          574.837890625,
+          235.5734100341797
+        ],
+        [
+          158.28329467773438,
+          104.73578643798828,
+          210.75204467773438,
+          146.4298095703125
+        ],
+        [
+          102.36737060546875,
+          0.0,
+          640.0,
+          188.2012939453125
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\bdd100k_b818033e-1407617c.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.9823190569877625,
+        0.972666323184967,
+        0.9665778279304504,
+        0.9313874244689941,
+        0.9313734769821167,
+        0.8327462673187256,
+        0.7626145482063293,
+        0.74294114112854,
+        0.724671483039856,
+        0.5799111723899841
+      ],
+      "boxes": [
+        [
+          321.927490234375,
+          19.04827880859375,
+          639.87939453125,
+          356.5533142089844
+        ],
+        [
+          364.32183837890625,
+          0.0,
+          638.567626953125,
+          219.07379150390625
+        ],
+        [
+          368.99542236328125,
+          80.13104248046875,
+          638.7084350585938,
+          360.0
+        ],
+        [
+          165.8663787841797,
+          4.84185791015625,
+          638.8705444335938,
+          322.18170166015625
+        ],
+        [
+          414.3980712890625,
+          0.0,
+          638.4154052734375,
+          184.5198211669922
+        ],
+        [
+          379.9298095703125,
+          0.0,
+          639.2725830078125,
+          148.3075408935547
+        ],
+        [
+          280.53265380859375,
+          0.0,
+          640.0,
+          300.87835693359375
+        ],
+        [
+          341.5367431640625,
+          133.42364501953125,
+          640.0,
+          360.0
+        ],
+        [
+          444.988037109375,
+          13.298797607421875,
+          639.54248046875,
+          358.8730773925781
+        ],
+        [
+          186.52696228027344,
+          0.0,
+          634.8740234375,
+          224.57760620117188
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    },
+    {
+      "image": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_balanced_v2\\images\\val\\bdd100k_b7df0c5f-293b7be6.jpg",
+      "classes": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "confidence": [
+        0.9464824795722961,
+        0.9403234720230103,
+        0.902256965637207,
+        0.8097102642059326,
+        0.7926619052886963,
+        0.7331433892250061,
+        0.709755003452301,
+        0.6423268914222717
+      ],
+      "boxes": [
+        [
+          427.5750732421875,
+          0.0,
+          638.552734375,
+          302.6793212890625
+        ],
+        [
+          358.30682373046875,
+          58.131317138671875,
+          638.8915405273438,
+          360.0
+        ],
+        [
+          374.35198974609375,
+          0.0,
+          639.9258422851562,
+          264.14080810546875
+        ],
+        [
+          277.08978271484375,
+          0.0,
+          521.00537109375,
+          207.8052520751953
+        ],
+        [
+          339.1075439453125,
+          125.31076049804688,
+          640.0,
+          360.0
+        ],
+        [
+          335.15399169921875,
+          0.0,
+          640.0,
+          191.71365356445312
+        ],
+        [
+          99.95140838623047,
+          0.0,
+          343.30706787109375,
+          274.0199890136719
+        ],
+        [
+          397.4840087890625,
+          0.0,
+          638.8956298828125,
+          189.81549072265625
+        ]
+      ],
+      "note": "Source-unmasked inference; unsupported source classes cannot be judged as false positives from these annotations."
+    }
+  ],
+  "scope": "Dataset validation with source annotation coverage. Not own-camera validation or a depth/distance test."
+}

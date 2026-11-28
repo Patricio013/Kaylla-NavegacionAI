@@ -1,0 +1,65 @@
+{
+  "policy": {
+    "version": "kaylla-partial-v2",
+    "classes": [
+      "person",
+      "vehicle",
+      "post",
+      "cone",
+      "traffic-light",
+      "traffic-sign",
+      "barrier",
+      "chair",
+      "table",
+      "sofa",
+      "bed",
+      "dog",
+      "potted-plant"
+    ],
+    "negative_supervision_classes": {
+      "COCO": [
+        "person",
+        "vehicle",
+        "traffic-light",
+        "chair",
+        "table",
+        "sofa",
+        "bed",
+        "dog",
+        "potted-plant"
+      ],
+      "Mapillary": [
+        "person",
+        "vehicle",
+        "post",
+        "cone",
+        "traffic-light",
+        "traffic-sign",
+        "barrier"
+      ],
+      "BDD100K": [
+        "person",
+        "vehicle",
+        "traffic-light",
+        "traffic-sign"
+      ]
+    },
+    "positive_rule": "Every explicit assigned positive is supervised, even outside source coverage.",
+    "metric_rule": "Only source-covered classes enter predictions and ground truth for validation.",
+    "coco_sign_rule": "All COCO traffic-sign boxes are positive-only in training and excluded from validation metrics.",
+    "barrier_definition": "Temporary barrier instances only; fences and guardrails are outside this class.",
+    "limitations": [
+      "Not a complete-label benchmark or a commercial-readiness certification.",
+      "Does not repair missing instances or wrong labels within source-covered classes.",
+      "Vehicle type coverage and annotation conventions differ among sources.",
+      "Does not teach metric depth or guarantee a three-meter cutoff."
+    ]
+  },
+  "images_per_source": {
+    "COCO": 8,
+    "Mapillary": 8,
+    "BDD100K": 8
+  },
+  "metric_class_ids": null,
+  "interpretation": "mAP pooled over source-covered classes/images, NOT fully annotated scene performance."
+}

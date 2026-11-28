@@ -1,0 +1,150 @@
+{
+  "source_folder": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas",
+  "weights_sha256": "3083331c9a9af2e871ea829e2f3484a7d1de26ee5fa158ed8eb40dfe4045eaf8",
+  "input_files": [
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.41.56.jpeg",
+      "sha256": "1a96e10ccaf4c97c281fae7770c454372b8208b880accdf17e1c182c281e0d2d"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.06.jpeg",
+      "sha256": "5849a0c984c3a316a43927ac9e3a555c7ab0116b1bfdf3ce498d549144fe05a2"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07 (1).jpeg",
+      "sha256": "3c773b3f62170e0d9058dce8954a00d173bab7f60512fcf5e25c4e903f6e162c"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07 (2).jpeg",
+      "sha256": "af41e2f5eeef7828a4c1295707685b315550bfbce03f1994ae581ac1f147e7cf"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07 (3).jpeg",
+      "sha256": "ce4b81d24cb69a0d41f25d3f296402f19efcbf6481cbfbec47c371b906c8367f"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07.jpeg",
+      "sha256": "2eb427b61213b8abc8e15054714fa39777271d2ecee371fb809848ba35ceac56"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.08 (1).jpeg",
+      "sha256": "181b2adfa885a5ace3876afc8fca04d01f47daee0a1f886cf3c2de4905436a5d"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.08 (2).jpeg",
+      "sha256": "a18cdc6574b5c4435255bca8acb9f2f85efbc659308566d10c54ccb24f758a27"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.08.jpeg",
+      "sha256": "e7c8fc16887cf2f82c8c1d8170f8406d64bb617ac0983332020fa9e909fd32c7"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sha256": "87f6cabe1a8f0183aafe995a0e6f9901f9db9f781ec49d01ae8cf0934a0a8e4d"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sha256": "72d8ce90163fcc58bbfb5701e652c387d591e75c9c96b262e79d4b7496ec397f"
+    },
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sha256": "d8acd6d4ab3316c76923e7c56930449c2c893025bf57ab7a2ddae410a350957b"
+    }
+  ],
+  "own_scene_inference_completed": true,
+  "evaluation_type": "Qualitative sampled inference only; no complete manual GT, no accuracy or recall estimate on own media.",
+  "sampling": "9 photos plus 58 unique in-range video frames spanning the three videos; approximate timing from average FPS.",
+  "comparisons": [
+    {
+      "confidence": 0.45,
+      "files": 12,
+      "samples": 67,
+      "photos": 9,
+      "video_samples": 58,
+      "prediction_boxes": 69,
+      "classes": {
+        "bed": 1,
+        "chair": 1,
+        "person": 60,
+        "traffic-sign": 3,
+        "vehicle": 4
+      },
+      "median_inference_ms_cpu": 18.403900030534714
+    },
+    {
+      "confidence": 0.25,
+      "files": 12,
+      "samples": 67,
+      "photos": 9,
+      "video_samples": 58,
+      "prediction_boxes": 131,
+      "classes": {
+        "traffic-sign": 14,
+        "bed": 2,
+        "chair": 1,
+        "person": 98,
+        "post": 4,
+        "vehicle": 10,
+        "sofa": 1,
+        "cone": 1
+      },
+      "median_inference_ms_cpu": 19.82980000320822
+    }
+  ],
+  "visual_findings": [
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.06.jpeg",
+      "finding": "Una silla se detecta; la mesa cercana recibe clase bed con confianza aproximada 0,55. Otras sillas/mesas visibles quedan omitidas."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.07 (2).jpeg",
+      "finding": "Reconoce una persona; asigna traffic-sign a un expositor publicitario de cafetería. Omite varios muebles próximos."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.07 (3).jpeg",
+      "finding": "Reconoce algunas personas. Al bajar a 0,25 aparecen personas adicionales y también una predicción de señal en interior; no basta contar cajas para afirmar mejora."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.07.jpeg",
+      "finding": "Detecta vehículos en la calle; esto es coherente con la clase que mejor rindió en validación."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.08 (1).jpeg",
+      "finding": "A confianza 0,45 detecta un vehículo y señal, pero no el poste cercano. A 0,25 aparece una predicción post de confianza aproximada 0,27."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.08 (2).jpeg",
+      "finding": "La persona de espaldas queda omitida a 0,45 y aparece a 0,25 con confianza aproximada 0,30."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.08.jpeg",
+      "finding": "No hay detecciones a 0,45. A 0,25 aparecen señales sobre una escena interior con planta; las plantas/macetas no están entre las once clases."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.41.56.jpeg",
+      "finding": "Los perros no forman parte de las clases entrenadas; su ausencia no permite medir recall de una clase inexistente."
+    },
+    {
+      "file": "WhatsApp Image 2026-10-19 at 09.42.07 (1).jpeg",
+      "finding": "Escena nocturna con portón/cerco: no se detectan clases a ninguno de los dos umbrales. El cerco no equivale a la clase temporal barrier seleccionada."
+    },
+    {
+      "file": "WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "finding": "En las muestras revisadas del partido reconoce varias personas, pero también aparece vehicle sobre un jugador y traffic-sign sobre una camiseta. Son falsos positivos observados visualmente."
+    },
+    {
+      "file": "WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "finding": "Las muestras de pasillo muestran pocos resultados; se observa una mesa sin detección y el final muy oscuro. No todas las superficies/puertas/bolsas corresponden a clases entrenadas."
+    },
+    {
+      "file": "WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "finding": "Las muestras de baño incluyen bacha, superficies, puerta e iluminación cambiante, categorías no cubiertas en su mayoría; aportan ejemplos de dominio, no una tasa de error cuantificada."
+    }
+  ],
+  "video_visual_review": "Start/middle/end contact sheet for each video plus all nine photos; not every original video frame.",
+  "app_model_changed": false,
+  "threshold_changed_in_app": false,
+  "test_used": false,
+  "distance_tested": false,
+  "cold_start_or_network_latency_measured": false
+}

@@ -1,0 +1,4664 @@
+{
+  "phase": "source_audit",
+  "created_at_utc": "2026-10-18T21:12:30.924754+00:00",
+  "training_started": false,
+  "sources": {
+    "COCO": {
+      "train": {
+        "annotation_file": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\COCO\\annotations_trainval2017\\annotations\\instances_train2017.json",
+        "sha256": "610fce4944abdeb15354cc765333805529359d12d88f2f711393ca586901d01d",
+        "image_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\COCO\\train2017\\train2017",
+        "declared_images": 118287,
+        "image_files": 118287,
+        "missing_images": 0,
+        "missing_examples": [],
+        "annotations_or_segments": 860001,
+        "invalid_boxes": 2,
+        "boxes_requiring_clipping": 0,
+        "crowd_annotations": 10052,
+        "unknown_references": 0,
+        "nonconvertible_boxes_by_category": {
+          "hot dog": 1,
+          "person": 1
+        },
+        "geometry_note": "Degenerate regions, including one-pixel mask extents, cannot be exported as positive-size YOLO boxes; this alone does not mean the original segmentation is corrupt.",
+        "categories": [
+          {
+            "supercategory": "person",
+            "id": 1,
+            "name": "person"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 2,
+            "name": "bicycle"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 3,
+            "name": "car"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 4,
+            "name": "motorcycle"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 5,
+            "name": "airplane"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 6,
+            "name": "bus"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 7,
+            "name": "train"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 8,
+            "name": "truck"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 9,
+            "name": "boat"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 10,
+            "name": "traffic light"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 11,
+            "name": "fire hydrant"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 13,
+            "name": "stop sign"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 14,
+            "name": "parking meter"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 15,
+            "name": "bench"
+          },
+          {
+            "supercategory": "animal",
+            "id": 16,
+            "name": "bird"
+          },
+          {
+            "supercategory": "animal",
+            "id": 17,
+            "name": "cat"
+          },
+          {
+            "supercategory": "animal",
+            "id": 18,
+            "name": "dog"
+          },
+          {
+            "supercategory": "animal",
+            "id": 19,
+            "name": "horse"
+          },
+          {
+            "supercategory": "animal",
+            "id": 20,
+            "name": "sheep"
+          },
+          {
+            "supercategory": "animal",
+            "id": 21,
+            "name": "cow"
+          },
+          {
+            "supercategory": "animal",
+            "id": 22,
+            "name": "elephant"
+          },
+          {
+            "supercategory": "animal",
+            "id": 23,
+            "name": "bear"
+          },
+          {
+            "supercategory": "animal",
+            "id": 24,
+            "name": "zebra"
+          },
+          {
+            "supercategory": "animal",
+            "id": 25,
+            "name": "giraffe"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 27,
+            "name": "backpack"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 28,
+            "name": "umbrella"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 31,
+            "name": "handbag"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 32,
+            "name": "tie"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 33,
+            "name": "suitcase"
+          },
+          {
+            "supercategory": "sports",
+            "id": 34,
+            "name": "frisbee"
+          },
+          {
+            "supercategory": "sports",
+            "id": 35,
+            "name": "skis"
+          },
+          {
+            "supercategory": "sports",
+            "id": 36,
+            "name": "snowboard"
+          },
+          {
+            "supercategory": "sports",
+            "id": 37,
+            "name": "sports ball"
+          },
+          {
+            "supercategory": "sports",
+            "id": 38,
+            "name": "kite"
+          },
+          {
+            "supercategory": "sports",
+            "id": 39,
+            "name": "baseball bat"
+          },
+          {
+            "supercategory": "sports",
+            "id": 40,
+            "name": "baseball glove"
+          },
+          {
+            "supercategory": "sports",
+            "id": 41,
+            "name": "skateboard"
+          },
+          {
+            "supercategory": "sports",
+            "id": 42,
+            "name": "surfboard"
+          },
+          {
+            "supercategory": "sports",
+            "id": 43,
+            "name": "tennis racket"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 44,
+            "name": "bottle"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 46,
+            "name": "wine glass"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 47,
+            "name": "cup"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 48,
+            "name": "fork"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 49,
+            "name": "knife"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 50,
+            "name": "spoon"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 51,
+            "name": "bowl"
+          },
+          {
+            "supercategory": "food",
+            "id": 52,
+            "name": "banana"
+          },
+          {
+            "supercategory": "food",
+            "id": 53,
+            "name": "apple"
+          },
+          {
+            "supercategory": "food",
+            "id": 54,
+            "name": "sandwich"
+          },
+          {
+            "supercategory": "food",
+            "id": 55,
+            "name": "orange"
+          },
+          {
+            "supercategory": "food",
+            "id": 56,
+            "name": "broccoli"
+          },
+          {
+            "supercategory": "food",
+            "id": 57,
+            "name": "carrot"
+          },
+          {
+            "supercategory": "food",
+            "id": 58,
+            "name": "hot dog"
+          },
+          {
+            "supercategory": "food",
+            "id": 59,
+            "name": "pizza"
+          },
+          {
+            "supercategory": "food",
+            "id": 60,
+            "name": "donut"
+          },
+          {
+            "supercategory": "food",
+            "id": 61,
+            "name": "cake"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 62,
+            "name": "chair"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 63,
+            "name": "couch"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 64,
+            "name": "potted plant"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 65,
+            "name": "bed"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 67,
+            "name": "dining table"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 70,
+            "name": "toilet"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 72,
+            "name": "tv"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 73,
+            "name": "laptop"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 74,
+            "name": "mouse"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 75,
+            "name": "remote"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 76,
+            "name": "keyboard"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 77,
+            "name": "cell phone"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 78,
+            "name": "microwave"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 79,
+            "name": "oven"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 80,
+            "name": "toaster"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 81,
+            "name": "sink"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 82,
+            "name": "refrigerator"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 84,
+            "name": "book"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 85,
+            "name": "clock"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 86,
+            "name": "vase"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 87,
+            "name": "scissors"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 88,
+            "name": "teddy bear"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 89,
+            "name": "hair drier"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 90,
+            "name": "toothbrush"
+          }
+        ],
+        "counts_by_category": {
+          "airplane": 5135,
+          "apple": 5851,
+          "backpack": 8720,
+          "banana": 9458,
+          "baseball bat": 3276,
+          "baseball glove": 3747,
+          "bear": 1294,
+          "bed": 4192,
+          "bench": 9838,
+          "bicycle": 7113,
+          "bird": 10806,
+          "boat": 10759,
+          "book": 24715,
+          "bottle": 24342,
+          "bowl": 14358,
+          "broccoli": 7308,
+          "bus": 6069,
+          "cake": 6353,
+          "car": 43867,
+          "carrot": 7852,
+          "cat": 4768,
+          "cell phone": 6434,
+          "chair": 38491,
+          "clock": 6334,
+          "couch": 5779,
+          "cow": 8147,
+          "cup": 20650,
+          "dining table": 15714,
+          "dog": 5508,
+          "donut": 7179,
+          "elephant": 5513,
+          "fire hydrant": 1865,
+          "fork": 5479,
+          "frisbee": 2682,
+          "giraffe": 5131,
+          "hair drier": 198,
+          "handbag": 12354,
+          "horse": 6587,
+          "hot dog": 2918,
+          "keyboard": 2855,
+          "kite": 9076,
+          "knife": 7770,
+          "laptop": 4970,
+          "microwave": 1673,
+          "motorcycle": 8725,
+          "mouse": 2262,
+          "orange": 6399,
+          "oven": 3334,
+          "parking meter": 1285,
+          "person": 262465,
+          "pizza": 5821,
+          "potted plant": 8652,
+          "refrigerator": 2637,
+          "remote": 5703,
+          "sandwich": 4373,
+          "scissors": 1481,
+          "sheep": 9509,
+          "sink": 5610,
+          "skateboard": 5543,
+          "skis": 6646,
+          "snowboard": 2685,
+          "spoon": 6165,
+          "sports ball": 6347,
+          "stop sign": 1983,
+          "suitcase": 6192,
+          "surfboard": 6126,
+          "teddy bear": 4793,
+          "tennis racket": 4812,
+          "tie": 6496,
+          "toaster": 225,
+          "toilet": 4157,
+          "toothbrush": 1954,
+          "traffic light": 12884,
+          "train": 4571,
+          "truck": 9973,
+          "tv": 5805,
+          "umbrella": 11431,
+          "vase": 6613,
+          "wine glass": 7913,
+          "zebra": 5303
+        },
+        "instance_counts": {
+          "airplane": 5135,
+          "apple": 5851,
+          "backpack": 8720,
+          "banana": 9458,
+          "baseball bat": 3276,
+          "baseball glove": 3747,
+          "bear": 1294,
+          "bed": 4192,
+          "bench": 9838,
+          "bicycle": 7113,
+          "bird": 10806,
+          "boat": 10759,
+          "book": 24715,
+          "bottle": 24342,
+          "bowl": 14358,
+          "broccoli": 7308,
+          "bus": 6069,
+          "cake": 6353,
+          "car": 43867,
+          "carrot": 7852,
+          "cat": 4768,
+          "cell phone": 6434,
+          "chair": 38491,
+          "clock": 6334,
+          "couch": 5779,
+          "cow": 8147,
+          "cup": 20650,
+          "dining table": 15714,
+          "dog": 5508,
+          "donut": 7179,
+          "elephant": 5513,
+          "fire hydrant": 1865,
+          "fork": 5479,
+          "frisbee": 2682,
+          "giraffe": 5131,
+          "hair drier": 198,
+          "handbag": 12354,
+          "horse": 6587,
+          "hot dog": 2918,
+          "keyboard": 2855,
+          "kite": 9076,
+          "knife": 7770,
+          "laptop": 4970,
+          "microwave": 1673,
+          "motorcycle": 8725,
+          "mouse": 2262,
+          "orange": 6399,
+          "oven": 3334,
+          "parking meter": 1285,
+          "person": 262465,
+          "pizza": 5821,
+          "potted plant": 8652,
+          "refrigerator": 2637,
+          "remote": 5703,
+          "sandwich": 4373,
+          "scissors": 1481,
+          "sheep": 9509,
+          "sink": 5610,
+          "skateboard": 5543,
+          "skis": 6646,
+          "snowboard": 2685,
+          "spoon": 6165,
+          "sports ball": 6347,
+          "stop sign": 1983,
+          "suitcase": 6192,
+          "surfboard": 6126,
+          "teddy bear": 4793,
+          "tennis racket": 4812,
+          "tie": 6496,
+          "toaster": 225,
+          "toilet": 4157,
+          "toothbrush": 1954,
+          "traffic light": 12884,
+          "train": 4571,
+          "truck": 9973,
+          "tv": 5805,
+          "umbrella": 11431,
+          "vase": 6613,
+          "wine glass": 7913,
+          "zebra": 5303
+        },
+        "semantic_region_counts": {},
+        "integrity_scope": "File names and annotation geometry; no full image decoding or all-image duplicate audit."
+      },
+      "val": {
+        "annotation_file": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\COCO\\annotations_trainval2017\\annotations\\instances_val2017.json",
+        "sha256": "e8c7f7908f1d7278341fae127d0da654f102f11bd7b21d8aeefa635b8c810b6f",
+        "image_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\COCO\\val2017\\val2017",
+        "declared_images": 5000,
+        "image_files": 5000,
+        "missing_images": 0,
+        "missing_examples": [],
+        "annotations_or_segments": 36781,
+        "invalid_boxes": 0,
+        "boxes_requiring_clipping": 0,
+        "crowd_annotations": 446,
+        "unknown_references": 0,
+        "nonconvertible_boxes_by_category": {},
+        "geometry_note": "Degenerate regions, including one-pixel mask extents, cannot be exported as positive-size YOLO boxes; this alone does not mean the original segmentation is corrupt.",
+        "categories": [
+          {
+            "supercategory": "person",
+            "id": 1,
+            "name": "person"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 2,
+            "name": "bicycle"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 3,
+            "name": "car"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 4,
+            "name": "motorcycle"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 5,
+            "name": "airplane"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 6,
+            "name": "bus"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 7,
+            "name": "train"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 8,
+            "name": "truck"
+          },
+          {
+            "supercategory": "vehicle",
+            "id": 9,
+            "name": "boat"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 10,
+            "name": "traffic light"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 11,
+            "name": "fire hydrant"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 13,
+            "name": "stop sign"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 14,
+            "name": "parking meter"
+          },
+          {
+            "supercategory": "outdoor",
+            "id": 15,
+            "name": "bench"
+          },
+          {
+            "supercategory": "animal",
+            "id": 16,
+            "name": "bird"
+          },
+          {
+            "supercategory": "animal",
+            "id": 17,
+            "name": "cat"
+          },
+          {
+            "supercategory": "animal",
+            "id": 18,
+            "name": "dog"
+          },
+          {
+            "supercategory": "animal",
+            "id": 19,
+            "name": "horse"
+          },
+          {
+            "supercategory": "animal",
+            "id": 20,
+            "name": "sheep"
+          },
+          {
+            "supercategory": "animal",
+            "id": 21,
+            "name": "cow"
+          },
+          {
+            "supercategory": "animal",
+            "id": 22,
+            "name": "elephant"
+          },
+          {
+            "supercategory": "animal",
+            "id": 23,
+            "name": "bear"
+          },
+          {
+            "supercategory": "animal",
+            "id": 24,
+            "name": "zebra"
+          },
+          {
+            "supercategory": "animal",
+            "id": 25,
+            "name": "giraffe"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 27,
+            "name": "backpack"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 28,
+            "name": "umbrella"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 31,
+            "name": "handbag"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 32,
+            "name": "tie"
+          },
+          {
+            "supercategory": "accessory",
+            "id": 33,
+            "name": "suitcase"
+          },
+          {
+            "supercategory": "sports",
+            "id": 34,
+            "name": "frisbee"
+          },
+          {
+            "supercategory": "sports",
+            "id": 35,
+            "name": "skis"
+          },
+          {
+            "supercategory": "sports",
+            "id": 36,
+            "name": "snowboard"
+          },
+          {
+            "supercategory": "sports",
+            "id": 37,
+            "name": "sports ball"
+          },
+          {
+            "supercategory": "sports",
+            "id": 38,
+            "name": "kite"
+          },
+          {
+            "supercategory": "sports",
+            "id": 39,
+            "name": "baseball bat"
+          },
+          {
+            "supercategory": "sports",
+            "id": 40,
+            "name": "baseball glove"
+          },
+          {
+            "supercategory": "sports",
+            "id": 41,
+            "name": "skateboard"
+          },
+          {
+            "supercategory": "sports",
+            "id": 42,
+            "name": "surfboard"
+          },
+          {
+            "supercategory": "sports",
+            "id": 43,
+            "name": "tennis racket"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 44,
+            "name": "bottle"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 46,
+            "name": "wine glass"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 47,
+            "name": "cup"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 48,
+            "name": "fork"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 49,
+            "name": "knife"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 50,
+            "name": "spoon"
+          },
+          {
+            "supercategory": "kitchen",
+            "id": 51,
+            "name": "bowl"
+          },
+          {
+            "supercategory": "food",
+            "id": 52,
+            "name": "banana"
+          },
+          {
+            "supercategory": "food",
+            "id": 53,
+            "name": "apple"
+          },
+          {
+            "supercategory": "food",
+            "id": 54,
+            "name": "sandwich"
+          },
+          {
+            "supercategory": "food",
+            "id": 55,
+            "name": "orange"
+          },
+          {
+            "supercategory": "food",
+            "id": 56,
+            "name": "broccoli"
+          },
+          {
+            "supercategory": "food",
+            "id": 57,
+            "name": "carrot"
+          },
+          {
+            "supercategory": "food",
+            "id": 58,
+            "name": "hot dog"
+          },
+          {
+            "supercategory": "food",
+            "id": 59,
+            "name": "pizza"
+          },
+          {
+            "supercategory": "food",
+            "id": 60,
+            "name": "donut"
+          },
+          {
+            "supercategory": "food",
+            "id": 61,
+            "name": "cake"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 62,
+            "name": "chair"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 63,
+            "name": "couch"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 64,
+            "name": "potted plant"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 65,
+            "name": "bed"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 67,
+            "name": "dining table"
+          },
+          {
+            "supercategory": "furniture",
+            "id": 70,
+            "name": "toilet"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 72,
+            "name": "tv"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 73,
+            "name": "laptop"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 74,
+            "name": "mouse"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 75,
+            "name": "remote"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 76,
+            "name": "keyboard"
+          },
+          {
+            "supercategory": "electronic",
+            "id": 77,
+            "name": "cell phone"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 78,
+            "name": "microwave"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 79,
+            "name": "oven"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 80,
+            "name": "toaster"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 81,
+            "name": "sink"
+          },
+          {
+            "supercategory": "appliance",
+            "id": 82,
+            "name": "refrigerator"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 84,
+            "name": "book"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 85,
+            "name": "clock"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 86,
+            "name": "vase"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 87,
+            "name": "scissors"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 88,
+            "name": "teddy bear"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 89,
+            "name": "hair drier"
+          },
+          {
+            "supercategory": "indoor",
+            "id": 90,
+            "name": "toothbrush"
+          }
+        ],
+        "counts_by_category": {
+          "airplane": 143,
+          "apple": 239,
+          "backpack": 371,
+          "banana": 379,
+          "baseball bat": 146,
+          "baseball glove": 148,
+          "bear": 71,
+          "bed": 163,
+          "bench": 413,
+          "bicycle": 316,
+          "bird": 440,
+          "boat": 430,
+          "book": 1161,
+          "bottle": 1025,
+          "bowl": 626,
+          "broccoli": 316,
+          "bus": 285,
+          "cake": 316,
+          "car": 1932,
+          "carrot": 371,
+          "cat": 202,
+          "cell phone": 262,
+          "chair": 1791,
+          "clock": 267,
+          "couch": 261,
+          "cow": 380,
+          "cup": 899,
+          "dining table": 697,
+          "dog": 218,
+          "donut": 338,
+          "elephant": 255,
+          "fire hydrant": 101,
+          "fork": 215,
+          "frisbee": 115,
+          "giraffe": 232,
+          "hair drier": 11,
+          "handbag": 540,
+          "horse": 273,
+          "hot dog": 127,
+          "keyboard": 153,
+          "kite": 336,
+          "knife": 326,
+          "laptop": 231,
+          "microwave": 55,
+          "motorcycle": 371,
+          "mouse": 106,
+          "orange": 287,
+          "oven": 143,
+          "parking meter": 60,
+          "person": 11004,
+          "pizza": 285,
+          "potted plant": 343,
+          "refrigerator": 126,
+          "remote": 283,
+          "sandwich": 177,
+          "scissors": 36,
+          "sheep": 361,
+          "sink": 225,
+          "skateboard": 179,
+          "skis": 241,
+          "snowboard": 69,
+          "spoon": 253,
+          "sports ball": 263,
+          "stop sign": 75,
+          "suitcase": 303,
+          "surfboard": 269,
+          "teddy bear": 191,
+          "tennis racket": 225,
+          "tie": 254,
+          "toaster": 9,
+          "toilet": 179,
+          "toothbrush": 57,
+          "traffic light": 637,
+          "train": 190,
+          "truck": 415,
+          "tv": 288,
+          "umbrella": 413,
+          "vase": 277,
+          "wine glass": 343,
+          "zebra": 268
+        },
+        "instance_counts": {
+          "airplane": 143,
+          "apple": 239,
+          "backpack": 371,
+          "banana": 379,
+          "baseball bat": 146,
+          "baseball glove": 148,
+          "bear": 71,
+          "bed": 163,
+          "bench": 413,
+          "bicycle": 316,
+          "bird": 440,
+          "boat": 430,
+          "book": 1161,
+          "bottle": 1025,
+          "bowl": 626,
+          "broccoli": 316,
+          "bus": 285,
+          "cake": 316,
+          "car": 1932,
+          "carrot": 371,
+          "cat": 202,
+          "cell phone": 262,
+          "chair": 1791,
+          "clock": 267,
+          "couch": 261,
+          "cow": 380,
+          "cup": 899,
+          "dining table": 697,
+          "dog": 218,
+          "donut": 338,
+          "elephant": 255,
+          "fire hydrant": 101,
+          "fork": 215,
+          "frisbee": 115,
+          "giraffe": 232,
+          "hair drier": 11,
+          "handbag": 540,
+          "horse": 273,
+          "hot dog": 127,
+          "keyboard": 153,
+          "kite": 336,
+          "knife": 326,
+          "laptop": 231,
+          "microwave": 55,
+          "motorcycle": 371,
+          "mouse": 106,
+          "orange": 287,
+          "oven": 143,
+          "parking meter": 60,
+          "person": 11004,
+          "pizza": 285,
+          "potted plant": 343,
+          "refrigerator": 126,
+          "remote": 283,
+          "sandwich": 177,
+          "scissors": 36,
+          "sheep": 361,
+          "sink": 225,
+          "skateboard": 179,
+          "skis": 241,
+          "snowboard": 69,
+          "spoon": 253,
+          "sports ball": 263,
+          "stop sign": 75,
+          "suitcase": 303,
+          "surfboard": 269,
+          "teddy bear": 191,
+          "tennis racket": 225,
+          "tie": 254,
+          "toaster": 9,
+          "toilet": 179,
+          "toothbrush": 57,
+          "traffic light": 637,
+          "train": 190,
+          "truck": 415,
+          "tv": 288,
+          "umbrella": 413,
+          "vase": 277,
+          "wine glass": 343,
+          "zebra": 268
+        },
+        "semantic_region_counts": {},
+        "integrity_scope": "File names and annotation geometry; no full image decoding or all-image duplicate audit."
+      }
+    },
+    "Mapillary": {
+      "train": {
+        "annotation_file": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\Mapillary\\mapillarydataset\\training\\v2.0\\panoptic\\panoptic_2020.json",
+        "sha256": "b3b0e1080b2e45e7a637924b8520faa0a242a6eb19d9c192430a04f1430ac4d2",
+        "image_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\Mapillary\\mapillarydataset\\training\\images",
+        "declared_images": 18000,
+        "image_files": 18000,
+        "missing_images": 0,
+        "missing_examples": [],
+        "annotations_or_segments": 1652149,
+        "invalid_boxes": 945,
+        "boxes_requiring_clipping": 0,
+        "crowd_annotations": 0,
+        "unknown_references": 0,
+        "nonconvertible_boxes_by_category": {
+          "animal--ground-animal": 1,
+          "construction--barrier--curb": 30,
+          "construction--barrier--fence": 2,
+          "construction--barrier--guard-rail": 1,
+          "construction--barrier--other-barrier": 2,
+          "construction--barrier--separator": 1,
+          "construction--barrier--temporary": 2,
+          "construction--barrier--wall": 4,
+          "construction--flat--bike-lane": 1,
+          "construction--flat--crosswalk-plain": 1,
+          "construction--flat--curb-cut": 22,
+          "construction--flat--parking": 2,
+          "construction--flat--road": 6,
+          "construction--flat--road-shoulder": 2,
+          "construction--flat--sidewalk": 16,
+          "construction--flat--traffic-island": 12,
+          "construction--structure--bridge": 1,
+          "construction--structure--building": 9,
+          "construction--structure--tunnel": 1,
+          "human--person--individual": 8,
+          "human--rider--motorcyclist": 1,
+          "marking--continuous--dashed": 5,
+          "marking--continuous--solid": 12,
+          "marking--discrete--arrow--other": 3,
+          "marking--discrete--arrow--straight": 2,
+          "marking--discrete--crosswalk-zebra": 1,
+          "marking--discrete--other-marking": 11,
+          "marking--discrete--stop-line": 2,
+          "marking--discrete--text": 2,
+          "nature--sky": 1,
+          "nature--snow": 1,
+          "nature--terrain": 8,
+          "nature--vegetation": 11,
+          "object--banner": 1,
+          "object--bike-rack": 1,
+          "object--catch-basin": 2,
+          "object--junction-box": 2,
+          "object--manhole": 1,
+          "object--sign--advertisement": 9,
+          "object--sign--back": 1,
+          "object--sign--store": 13,
+          "object--street-light": 66,
+          "object--support--pole": 466,
+          "object--support--utility-pole": 21,
+          "object--traffic-cone": 2,
+          "object--traffic-light--general-upright": 3,
+          "object--traffic-light--other": 7,
+          "object--traffic-light--pedestrians": 1,
+          "object--traffic-sign--back": 15,
+          "object--traffic-sign--direction-back": 4,
+          "object--traffic-sign--direction-front": 5,
+          "object--traffic-sign--front": 28,
+          "object--traffic-sign--information-parking": 1,
+          "object--trash-can": 1,
+          "object--vehicle--bicycle": 6,
+          "object--vehicle--bus": 1,
+          "object--vehicle--car": 39,
+          "object--vehicle--motorcycle": 1,
+          "object--vehicle--truck": 1,
+          "void--dynamic": 3,
+          "void--ground": 22,
+          "void--static": 38
+        },
+        "geometry_note": "Degenerate regions, including one-pixel mask extents, cannot be exported as positive-size YOLO boxes; this alone does not mean the original segmentation is corrupt.",
+        "categories": [
+          {
+            "id": 1,
+            "name": "animal--bird",
+            "supercategory": "animal",
+            "isthing": 1,
+            "color": [
+              165,
+              42,
+              42
+            ]
+          },
+          {
+            "id": 2,
+            "name": "animal--ground-animal",
+            "supercategory": "animal",
+            "isthing": 1,
+            "color": [
+              0,
+              192,
+              0
+            ]
+          },
+          {
+            "id": 3,
+            "name": "construction--barrier--concrete-block",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              32
+            ]
+          },
+          {
+            "id": 4,
+            "name": "construction--barrier--curb",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              196,
+              196,
+              196
+            ]
+          },
+          {
+            "id": 5,
+            "name": "construction--barrier--fence",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              190,
+              153,
+              153
+            ]
+          },
+          {
+            "id": 6,
+            "name": "construction--barrier--guard-rail",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              180,
+              165,
+              180
+            ]
+          },
+          {
+            "id": 7,
+            "name": "construction--barrier--other-barrier",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              90,
+              120,
+              150
+            ]
+          },
+          {
+            "id": 8,
+            "name": "construction--barrier--road-median",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              33
+            ]
+          },
+          {
+            "id": 9,
+            "name": "construction--barrier--road-side",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              34
+            ]
+          },
+          {
+            "id": 10,
+            "name": "construction--barrier--separator",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              128,
+              128
+            ]
+          },
+          {
+            "id": 11,
+            "name": "construction--barrier--temporary",
+            "supercategory": "construction",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              35
+            ]
+          },
+          {
+            "id": 12,
+            "name": "construction--barrier--wall",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              102,
+              102,
+              156
+            ]
+          },
+          {
+            "id": 13,
+            "name": "construction--flat--bike-lane",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              64,
+              255
+            ]
+          },
+          {
+            "id": 14,
+            "name": "construction--flat--crosswalk-plain",
+            "supercategory": "construction",
+            "isthing": 1,
+            "color": [
+              140,
+              140,
+              200
+            ]
+          },
+          {
+            "id": 15,
+            "name": "construction--flat--curb-cut",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              170,
+              170,
+              170
+            ]
+          },
+          {
+            "id": 16,
+            "name": "construction--flat--driveway",
+            "supercategory": "construction",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              36
+            ]
+          },
+          {
+            "id": 17,
+            "name": "construction--flat--parking",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              160
+            ]
+          },
+          {
+            "id": 18,
+            "name": "construction--flat--parking-aisle",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              37
+            ]
+          },
+          {
+            "id": 19,
+            "name": "construction--flat--pedestrian-area",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              96,
+              96,
+              96
+            ]
+          },
+          {
+            "id": 20,
+            "name": "construction--flat--rail-track",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              230,
+              150,
+              140
+            ]
+          },
+          {
+            "id": 21,
+            "name": "construction--flat--road",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              64,
+              128
+            ]
+          },
+          {
+            "id": 22,
+            "name": "construction--flat--road-shoulder",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              110,
+              110,
+              110
+            ]
+          },
+          {
+            "id": 23,
+            "name": "construction--flat--service-lane",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              110,
+              110,
+              110
+            ]
+          },
+          {
+            "id": 24,
+            "name": "construction--flat--sidewalk",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              244,
+              35,
+              232
+            ]
+          },
+          {
+            "id": 25,
+            "name": "construction--flat--traffic-island",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              196,
+              128
+            ]
+          },
+          {
+            "id": 26,
+            "name": "construction--structure--bridge",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              150,
+              100,
+              100
+            ]
+          },
+          {
+            "id": 27,
+            "name": "construction--structure--building",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              70,
+              70,
+              70
+            ]
+          },
+          {
+            "id": 28,
+            "name": "construction--structure--garage",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              150,
+              150,
+              150
+            ]
+          },
+          {
+            "id": 29,
+            "name": "construction--structure--tunnel",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              150,
+              120,
+              90
+            ]
+          },
+          {
+            "id": 30,
+            "name": "human--person--individual",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              220,
+              20,
+              60
+            ]
+          },
+          {
+            "id": 31,
+            "name": "human--rider--bicyclist",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "id": 32,
+            "name": "human--rider--motorcyclist",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              255,
+              0,
+              100
+            ]
+          },
+          {
+            "id": 33,
+            "name": "human--rider--other-rider",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              255,
+              0,
+              200
+            ]
+          },
+          {
+            "id": 34,
+            "name": "marking--continuous--dashed",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 35,
+            "name": "marking--continuous--solid",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 36,
+            "name": "marking--continuous--zigzag",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              29
+            ]
+          },
+          {
+            "id": 37,
+            "name": "marking--discrete--arrow--left",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              26
+            ]
+          },
+          {
+            "id": 38,
+            "name": "marking--discrete--arrow--other",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              25
+            ]
+          },
+          {
+            "id": 39,
+            "name": "marking--discrete--arrow--right",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              24
+            ]
+          },
+          {
+            "id": 40,
+            "name": "marking--discrete--arrow--split-left-or-straight",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              22
+            ]
+          },
+          {
+            "id": 41,
+            "name": "marking--discrete--arrow--split-right-or-straight",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              21
+            ]
+          },
+          {
+            "id": 42,
+            "name": "marking--discrete--arrow--straight",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              20
+            ]
+          },
+          {
+            "id": 43,
+            "name": "marking--discrete--crosswalk-zebra",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 44,
+            "name": "marking--discrete--give-way-row",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              19
+            ]
+          },
+          {
+            "id": 45,
+            "name": "marking--discrete--give-way-single",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              18
+            ]
+          },
+          {
+            "id": 46,
+            "name": "marking--discrete--hatched--chevron",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              12
+            ]
+          },
+          {
+            "id": 47,
+            "name": "marking--discrete--hatched--diagonal",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              11
+            ]
+          },
+          {
+            "id": 48,
+            "name": "marking--discrete--other-marking",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 49,
+            "name": "marking--discrete--stop-line",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 50,
+            "name": "marking--discrete--symbol--bicycle",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              16
+            ]
+          },
+          {
+            "id": 51,
+            "name": "marking--discrete--symbol--other",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              15
+            ]
+          },
+          {
+            "id": 52,
+            "name": "marking--discrete--text",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              15
+            ]
+          },
+          {
+            "id": 53,
+            "name": "marking-only--continuous--dashed",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 54,
+            "name": "marking-only--discrete--crosswalk-zebra",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 55,
+            "name": "marking-only--discrete--other-marking",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 56,
+            "name": "marking-only--discrete--text",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 57,
+            "name": "nature--mountain",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              64,
+              170,
+              64
+            ]
+          },
+          {
+            "id": 58,
+            "name": "nature--sand",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              230,
+              160,
+              50
+            ]
+          },
+          {
+            "id": 59,
+            "name": "nature--sky",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              70,
+              130,
+              180
+            ]
+          },
+          {
+            "id": 60,
+            "name": "nature--snow",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              190,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 61,
+            "name": "nature--terrain",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              152,
+              251,
+              152
+            ]
+          },
+          {
+            "id": 62,
+            "name": "nature--vegetation",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              107,
+              142,
+              35
+            ]
+          },
+          {
+            "id": 63,
+            "name": "nature--water",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              0,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 64,
+            "name": "object--banner",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              128
+            ]
+          },
+          {
+            "id": 65,
+            "name": "object--bench",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              0,
+              30
+            ]
+          },
+          {
+            "id": 66,
+            "name": "object--bike-rack",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              100,
+              140,
+              180
+            ]
+          },
+          {
+            "id": 67,
+            "name": "object--catch-basin",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              128,
+              128
+            ]
+          },
+          {
+            "id": 68,
+            "name": "object--cctv-camera",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              222,
+              40,
+              40
+            ]
+          },
+          {
+            "id": 69,
+            "name": "object--fire-hydrant",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              100,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 70,
+            "name": "object--junction-box",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              40,
+              40,
+              40
+            ]
+          },
+          {
+            "id": 71,
+            "name": "object--mailbox",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              33,
+              33,
+              33
+            ]
+          },
+          {
+            "id": 72,
+            "name": "object--manhole",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              100,
+              128,
+              160
+            ]
+          },
+          {
+            "id": 73,
+            "name": "object--parking-meter",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              20,
+              20,
+              255
+            ]
+          },
+          {
+            "id": 74,
+            "name": "object--phone-booth",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              142,
+              0,
+              0
+            ]
+          },
+          {
+            "id": 75,
+            "name": "object--pothole",
+            "supercategory": "object",
+            "isthing": 0,
+            "color": [
+              70,
+              100,
+              150
+            ]
+          },
+          {
+            "id": 76,
+            "name": "object--sign--advertisement",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              171,
+              30
+            ]
+          },
+          {
+            "id": 77,
+            "name": "object--sign--back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              173,
+              30
+            ]
+          },
+          {
+            "id": 78,
+            "name": "object--sign--information",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              174,
+              30
+            ]
+          },
+          {
+            "id": 79,
+            "name": "object--sign--other",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              175,
+              30
+            ]
+          },
+          {
+            "id": 80,
+            "name": "object--sign--store",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              176,
+              30
+            ]
+          },
+          {
+            "id": 81,
+            "name": "object--street-light",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              210,
+              170,
+              100
+            ]
+          },
+          {
+            "id": 82,
+            "name": "object--support--pole",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              153,
+              153,
+              153
+            ]
+          },
+          {
+            "id": 83,
+            "name": "object--support--traffic-sign-frame",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              128,
+              128,
+              128
+            ]
+          },
+          {
+            "id": 84,
+            "name": "object--support--utility-pole",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              80
+            ]
+          },
+          {
+            "id": 85,
+            "name": "object--traffic-cone",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              210,
+              60,
+              60
+            ]
+          },
+          {
+            "id": 86,
+            "name": "object--traffic-light--general-single",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 87,
+            "name": "object--traffic-light--pedestrians",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 88,
+            "name": "object--traffic-light--general-upright",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 89,
+            "name": "object--traffic-light--general-horizontal",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 90,
+            "name": "object--traffic-light--cyclists",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 91,
+            "name": "object--traffic-light--other",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 92,
+            "name": "object--traffic-sign--back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              192,
+              192,
+              192
+            ]
+          },
+          {
+            "id": 93,
+            "name": "object--traffic-sign--direction-back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              192,
+              192,
+              192
+            ]
+          },
+          {
+            "id": 94,
+            "name": "object--traffic-sign--direction-front",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              220,
+              0
+            ]
+          },
+          {
+            "id": 95,
+            "name": "object--traffic-sign--front",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              220,
+              0
+            ]
+          },
+          {
+            "id": 96,
+            "name": "object--traffic-sign--information-parking",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              196
+            ]
+          },
+          {
+            "id": 97,
+            "name": "object--traffic-sign--temporary-back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              192,
+              192,
+              192
+            ]
+          },
+          {
+            "id": 98,
+            "name": "object--traffic-sign--temporary-front",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              220,
+              0
+            ]
+          },
+          {
+            "id": 99,
+            "name": "object--trash-can",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              140,
+              140,
+              20
+            ]
+          },
+          {
+            "id": 100,
+            "name": "object--vehicle--bicycle",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              119,
+              11,
+              32
+            ]
+          },
+          {
+            "id": 101,
+            "name": "object--vehicle--boat",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              150,
+              0,
+              255
+            ]
+          },
+          {
+            "id": 102,
+            "name": "object--vehicle--bus",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              60,
+              100
+            ]
+          },
+          {
+            "id": 103,
+            "name": "object--vehicle--car",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              142
+            ]
+          },
+          {
+            "id": 104,
+            "name": "object--vehicle--caravan",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "id": 105,
+            "name": "object--vehicle--motorcycle",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              230
+            ]
+          },
+          {
+            "id": 106,
+            "name": "object--vehicle--on-rails",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              80,
+              100
+            ]
+          },
+          {
+            "id": 107,
+            "name": "object--vehicle--other-vehicle",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              128,
+              64,
+              64
+            ]
+          },
+          {
+            "id": 108,
+            "name": "object--vehicle--trailer",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              110
+            ]
+          },
+          {
+            "id": 109,
+            "name": "object--vehicle--truck",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              70
+            ]
+          },
+          {
+            "id": 110,
+            "name": "object--vehicle--wheeled-slow",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              192
+            ]
+          },
+          {
+            "id": 111,
+            "name": "object--water-valve",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              170,
+              170,
+              170
+            ]
+          },
+          {
+            "id": 112,
+            "name": "void--car-mount",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              32,
+              32,
+              32
+            ]
+          },
+          {
+            "id": 113,
+            "name": "void--dynamic",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              111,
+              74,
+              0
+            ]
+          },
+          {
+            "id": 114,
+            "name": "void--ego-vehicle",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              120,
+              10,
+              10
+            ]
+          },
+          {
+            "id": 115,
+            "name": "void--ground",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              81,
+              0,
+              81
+            ]
+          },
+          {
+            "id": 116,
+            "name": "void--static",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              111,
+              111,
+              0
+            ]
+          }
+        ],
+        "counts_by_category": {
+          "animal--bird": 1366,
+          "animal--ground-animal": 367,
+          "construction--barrier--concrete-block": 3808,
+          "construction--barrier--curb": 59767,
+          "construction--barrier--fence": 24932,
+          "construction--barrier--guard-rail": 5785,
+          "construction--barrier--other-barrier": 40,
+          "construction--barrier--road-median": 391,
+          "construction--barrier--road-side": 720,
+          "construction--barrier--separator": 2849,
+          "construction--barrier--temporary": 4568,
+          "construction--barrier--wall": 15505,
+          "construction--flat--bike-lane": 1784,
+          "construction--flat--crosswalk-plain": 3825,
+          "construction--flat--curb-cut": 17582,
+          "construction--flat--driveway": 3513,
+          "construction--flat--parking": 3355,
+          "construction--flat--parking-aisle": 247,
+          "construction--flat--pedestrian-area": 564,
+          "construction--flat--rail-track": 906,
+          "construction--flat--road": 18378,
+          "construction--flat--road-shoulder": 2046,
+          "construction--flat--service-lane": 1403,
+          "construction--flat--sidewalk": 29342,
+          "construction--flat--traffic-island": 9353,
+          "construction--structure--bridge": 3302,
+          "construction--structure--building": 29169,
+          "construction--structure--garage": 159,
+          "construction--structure--tunnel": 234,
+          "human--person--individual": 52852,
+          "human--rider--bicyclist": 3456,
+          "human--rider--motorcyclist": 3768,
+          "human--rider--other-rider": 285,
+          "marking--continuous--dashed": 30911,
+          "marking--continuous--solid": 41126,
+          "marking--continuous--zigzag": 406,
+          "marking--discrete--arrow--left": 1834,
+          "marking--discrete--arrow--other": 1218,
+          "marking--discrete--arrow--right": 1492,
+          "marking--discrete--arrow--split-left-or-straight": 478,
+          "marking--discrete--arrow--split-right-or-straight": 474,
+          "marking--discrete--arrow--straight": 3437,
+          "marking--discrete--crosswalk-zebra": 10578,
+          "marking--discrete--give-way-row": 373,
+          "marking--discrete--give-way-single": 215,
+          "marking--discrete--hatched--chevron": 620,
+          "marking--discrete--hatched--diagonal": 2017,
+          "marking--discrete--other-marking": 11540,
+          "marking--discrete--stop-line": 8324,
+          "marking--discrete--symbol--bicycle": 1881,
+          "marking--discrete--symbol--other": 442,
+          "marking--discrete--text": 3165,
+          "marking-only--continuous--dashed": 1591,
+          "marking-only--discrete--crosswalk-zebra": 1221,
+          "marking-only--discrete--other-marking": 505,
+          "marking-only--discrete--text": 166,
+          "nature--mountain": 2404,
+          "nature--sand": 238,
+          "nature--sky": 18083,
+          "nature--snow": 2788,
+          "nature--terrain": 19545,
+          "nature--vegetation": 65564,
+          "nature--water": 529,
+          "object--banner": 9652,
+          "object--bench": 1836,
+          "object--bike-rack": 1567,
+          "object--catch-basin": 6447,
+          "object--cctv-camera": 5268,
+          "object--fire-hydrant": 2041,
+          "object--junction-box": 5284,
+          "object--mailbox": 820,
+          "object--manhole": 9593,
+          "object--parking-meter": 839,
+          "object--phone-booth": 298,
+          "object--pothole": 612,
+          "object--sign--advertisement": 35692,
+          "object--sign--back": 1619,
+          "object--sign--information": 2157,
+          "object--sign--other": 1125,
+          "object--sign--store": 28353,
+          "object--street-light": 125779,
+          "object--support--pole": 288373,
+          "object--support--traffic-sign-frame": 3419,
+          "object--support--utility-pole": 58438,
+          "object--traffic-cone": 5232,
+          "object--traffic-light--cyclists": 659,
+          "object--traffic-light--general-horizontal": 4395,
+          "object--traffic-light--general-single": 940,
+          "object--traffic-light--general-upright": 44649,
+          "object--traffic-light--other": 3796,
+          "object--traffic-light--pedestrians": 17443,
+          "object--traffic-sign--back": 32143,
+          "object--traffic-sign--direction-back": 5608,
+          "object--traffic-sign--direction-front": 25050,
+          "object--traffic-sign--front": 84007,
+          "object--traffic-sign--information-parking": 3418,
+          "object--traffic-sign--temporary-back": 147,
+          "object--traffic-sign--temporary-front": 884,
+          "object--trash-can": 6762,
+          "object--vehicle--bicycle": 6462,
+          "object--vehicle--boat": 488,
+          "object--vehicle--bus": 4452,
+          "object--vehicle--car": 134239,
+          "object--vehicle--caravan": 116,
+          "object--vehicle--motorcycle": 5643,
+          "object--vehicle--on-rails": 272,
+          "object--vehicle--other-vehicle": 1393,
+          "object--vehicle--trailer": 228,
+          "object--vehicle--truck": 6887,
+          "object--vehicle--wheeled-slow": 846,
+          "object--water-valve": 964,
+          "void--car-mount": 1259,
+          "void--dynamic": 17535,
+          "void--ego-vehicle": 5528,
+          "void--ground": 10761,
+          "void--static": 91945
+        },
+        "instance_counts": {
+          "animal--bird": 1366,
+          "animal--ground-animal": 367,
+          "construction--barrier--temporary": 4568,
+          "construction--flat--crosswalk-plain": 3825,
+          "construction--flat--driveway": 3513,
+          "human--person--individual": 52852,
+          "human--rider--bicyclist": 3456,
+          "human--rider--motorcyclist": 3768,
+          "human--rider--other-rider": 285,
+          "marking--discrete--arrow--left": 1834,
+          "marking--discrete--arrow--other": 1218,
+          "marking--discrete--arrow--right": 1492,
+          "marking--discrete--arrow--split-left-or-straight": 478,
+          "marking--discrete--arrow--split-right-or-straight": 474,
+          "marking--discrete--arrow--straight": 3437,
+          "marking--discrete--crosswalk-zebra": 10578,
+          "marking--discrete--give-way-row": 373,
+          "marking--discrete--give-way-single": 215,
+          "marking--discrete--other-marking": 11540,
+          "marking--discrete--stop-line": 8324,
+          "marking--discrete--symbol--bicycle": 1881,
+          "marking--discrete--symbol--other": 442,
+          "marking--discrete--text": 3165,
+          "object--banner": 9652,
+          "object--bench": 1836,
+          "object--bike-rack": 1567,
+          "object--catch-basin": 6447,
+          "object--cctv-camera": 5268,
+          "object--fire-hydrant": 2041,
+          "object--junction-box": 5284,
+          "object--mailbox": 820,
+          "object--manhole": 9593,
+          "object--parking-meter": 839,
+          "object--phone-booth": 298,
+          "object--sign--advertisement": 35692,
+          "object--sign--back": 1619,
+          "object--sign--information": 2157,
+          "object--sign--other": 1125,
+          "object--sign--store": 28353,
+          "object--street-light": 125779,
+          "object--support--pole": 288373,
+          "object--support--traffic-sign-frame": 3419,
+          "object--support--utility-pole": 58438,
+          "object--traffic-cone": 5232,
+          "object--traffic-light--cyclists": 659,
+          "object--traffic-light--general-horizontal": 4395,
+          "object--traffic-light--general-single": 940,
+          "object--traffic-light--general-upright": 44649,
+          "object--traffic-light--other": 3796,
+          "object--traffic-light--pedestrians": 17443,
+          "object--traffic-sign--back": 32143,
+          "object--traffic-sign--direction-back": 5608,
+          "object--traffic-sign--direction-front": 25050,
+          "object--traffic-sign--front": 84007,
+          "object--traffic-sign--information-parking": 3418,
+          "object--traffic-sign--temporary-back": 147,
+          "object--traffic-sign--temporary-front": 884,
+          "object--trash-can": 6762,
+          "object--vehicle--bicycle": 6462,
+          "object--vehicle--boat": 488,
+          "object--vehicle--bus": 4452,
+          "object--vehicle--car": 134239,
+          "object--vehicle--caravan": 116,
+          "object--vehicle--motorcycle": 5643,
+          "object--vehicle--on-rails": 272,
+          "object--vehicle--other-vehicle": 1393,
+          "object--vehicle--trailer": 228,
+          "object--vehicle--truck": 6887,
+          "object--vehicle--wheeled-slow": 846,
+          "object--water-valve": 964
+        },
+        "semantic_region_counts": {
+          "construction--barrier--concrete-block": 3808,
+          "construction--barrier--curb": 59767,
+          "construction--barrier--fence": 24932,
+          "construction--barrier--guard-rail": 5785,
+          "construction--barrier--other-barrier": 40,
+          "construction--barrier--road-median": 391,
+          "construction--barrier--road-side": 720,
+          "construction--barrier--separator": 2849,
+          "construction--barrier--wall": 15505,
+          "construction--flat--bike-lane": 1784,
+          "construction--flat--curb-cut": 17582,
+          "construction--flat--parking": 3355,
+          "construction--flat--parking-aisle": 247,
+          "construction--flat--pedestrian-area": 564,
+          "construction--flat--rail-track": 906,
+          "construction--flat--road": 18378,
+          "construction--flat--road-shoulder": 2046,
+          "construction--flat--service-lane": 1403,
+          "construction--flat--sidewalk": 29342,
+          "construction--flat--traffic-island": 9353,
+          "construction--structure--bridge": 3302,
+          "construction--structure--building": 29169,
+          "construction--structure--garage": 159,
+          "construction--structure--tunnel": 234,
+          "marking--continuous--dashed": 30911,
+          "marking--continuous--solid": 41126,
+          "marking--continuous--zigzag": 406,
+          "marking--discrete--hatched--chevron": 620,
+          "marking--discrete--hatched--diagonal": 2017,
+          "marking-only--continuous--dashed": 1591,
+          "marking-only--discrete--crosswalk-zebra": 1221,
+          "marking-only--discrete--other-marking": 505,
+          "marking-only--discrete--text": 166,
+          "nature--mountain": 2404,
+          "nature--sand": 238,
+          "nature--sky": 18083,
+          "nature--snow": 2788,
+          "nature--terrain": 19545,
+          "nature--vegetation": 65564,
+          "nature--water": 529,
+          "object--pothole": 612,
+          "void--car-mount": 1259,
+          "void--dynamic": 17535,
+          "void--ego-vehicle": 5528,
+          "void--ground": 10761,
+          "void--static": 91945
+        },
+        "integrity_scope": "File names and annotation geometry; no full image decoding or all-image duplicate audit.",
+        "missing_panoptic_masks": 0
+      },
+      "val": {
+        "annotation_file": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\Mapillary\\mapillarydataset\\validation\\v2.0\\panoptic\\panoptic_2020.json",
+        "sha256": "ee04fce2888ab74cf7f7b5258b3106339f74ec363c0cbb4c7a75792a3c783011",
+        "image_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\Mapillary\\mapillarydataset\\validation\\images",
+        "declared_images": 2000,
+        "image_files": 2000,
+        "missing_images": 0,
+        "missing_examples": [],
+        "annotations_or_segments": 182565,
+        "invalid_boxes": 111,
+        "boxes_requiring_clipping": 0,
+        "crowd_annotations": 0,
+        "unknown_references": 0,
+        "nonconvertible_boxes_by_category": {
+          "construction--barrier--curb": 3,
+          "construction--flat--driveway": 1,
+          "construction--flat--parking": 1,
+          "construction--flat--road": 2,
+          "construction--flat--road-shoulder": 1,
+          "construction--flat--sidewalk": 1,
+          "construction--flat--traffic-island": 1,
+          "construction--structure--building": 1,
+          "human--person--individual": 3,
+          "human--rider--bicyclist": 1,
+          "marking--continuous--dashed": 1,
+          "marking--continuous--solid": 4,
+          "marking--discrete--crosswalk-zebra": 1,
+          "nature--terrain": 2,
+          "object--banner": 1,
+          "object--catch-basin": 1,
+          "object--street-light": 5,
+          "object--support--pole": 51,
+          "object--support--utility-pole": 3,
+          "object--traffic-cone": 1,
+          "object--traffic-light--general-upright": 1,
+          "object--traffic-light--other": 1,
+          "object--traffic-sign--direction-back": 1,
+          "object--traffic-sign--front": 3,
+          "object--trash-can": 1,
+          "object--vehicle--bicycle": 1,
+          "object--vehicle--bus": 1,
+          "object--vehicle--car": 7,
+          "void--dynamic": 1,
+          "void--ground": 1,
+          "void--static": 8
+        },
+        "geometry_note": "Degenerate regions, including one-pixel mask extents, cannot be exported as positive-size YOLO boxes; this alone does not mean the original segmentation is corrupt.",
+        "categories": [
+          {
+            "id": 1,
+            "name": "animal--bird",
+            "supercategory": "animal",
+            "isthing": 1,
+            "color": [
+              165,
+              42,
+              42
+            ]
+          },
+          {
+            "id": 2,
+            "name": "animal--ground-animal",
+            "supercategory": "animal",
+            "isthing": 1,
+            "color": [
+              0,
+              192,
+              0
+            ]
+          },
+          {
+            "id": 3,
+            "name": "construction--barrier--concrete-block",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              32
+            ]
+          },
+          {
+            "id": 4,
+            "name": "construction--barrier--curb",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              196,
+              196,
+              196
+            ]
+          },
+          {
+            "id": 5,
+            "name": "construction--barrier--fence",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              190,
+              153,
+              153
+            ]
+          },
+          {
+            "id": 6,
+            "name": "construction--barrier--guard-rail",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              180,
+              165,
+              180
+            ]
+          },
+          {
+            "id": 7,
+            "name": "construction--barrier--other-barrier",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              90,
+              120,
+              150
+            ]
+          },
+          {
+            "id": 8,
+            "name": "construction--barrier--road-median",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              33
+            ]
+          },
+          {
+            "id": 9,
+            "name": "construction--barrier--road-side",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              34
+            ]
+          },
+          {
+            "id": 10,
+            "name": "construction--barrier--separator",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              128,
+              128
+            ]
+          },
+          {
+            "id": 11,
+            "name": "construction--barrier--temporary",
+            "supercategory": "construction",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              35
+            ]
+          },
+          {
+            "id": 12,
+            "name": "construction--barrier--wall",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              102,
+              102,
+              156
+            ]
+          },
+          {
+            "id": 13,
+            "name": "construction--flat--bike-lane",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              64,
+              255
+            ]
+          },
+          {
+            "id": 14,
+            "name": "construction--flat--crosswalk-plain",
+            "supercategory": "construction",
+            "isthing": 1,
+            "color": [
+              140,
+              140,
+              200
+            ]
+          },
+          {
+            "id": 15,
+            "name": "construction--flat--curb-cut",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              170,
+              170,
+              170
+            ]
+          },
+          {
+            "id": 16,
+            "name": "construction--flat--driveway",
+            "supercategory": "construction",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              36
+            ]
+          },
+          {
+            "id": 17,
+            "name": "construction--flat--parking",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              160
+            ]
+          },
+          {
+            "id": 18,
+            "name": "construction--flat--parking-aisle",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              37
+            ]
+          },
+          {
+            "id": 19,
+            "name": "construction--flat--pedestrian-area",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              96,
+              96,
+              96
+            ]
+          },
+          {
+            "id": 20,
+            "name": "construction--flat--rail-track",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              230,
+              150,
+              140
+            ]
+          },
+          {
+            "id": 21,
+            "name": "construction--flat--road",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              64,
+              128
+            ]
+          },
+          {
+            "id": 22,
+            "name": "construction--flat--road-shoulder",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              110,
+              110,
+              110
+            ]
+          },
+          {
+            "id": 23,
+            "name": "construction--flat--service-lane",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              110,
+              110,
+              110
+            ]
+          },
+          {
+            "id": 24,
+            "name": "construction--flat--sidewalk",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              244,
+              35,
+              232
+            ]
+          },
+          {
+            "id": 25,
+            "name": "construction--flat--traffic-island",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              128,
+              196,
+              128
+            ]
+          },
+          {
+            "id": 26,
+            "name": "construction--structure--bridge",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              150,
+              100,
+              100
+            ]
+          },
+          {
+            "id": 27,
+            "name": "construction--structure--building",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              70,
+              70,
+              70
+            ]
+          },
+          {
+            "id": 28,
+            "name": "construction--structure--garage",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              150,
+              150,
+              150
+            ]
+          },
+          {
+            "id": 29,
+            "name": "construction--structure--tunnel",
+            "supercategory": "construction",
+            "isthing": 0,
+            "color": [
+              150,
+              120,
+              90
+            ]
+          },
+          {
+            "id": 30,
+            "name": "human--person--individual",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              220,
+              20,
+              60
+            ]
+          },
+          {
+            "id": 31,
+            "name": "human--rider--bicyclist",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              255,
+              0,
+              0
+            ]
+          },
+          {
+            "id": 32,
+            "name": "human--rider--motorcyclist",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              255,
+              0,
+              100
+            ]
+          },
+          {
+            "id": 33,
+            "name": "human--rider--other-rider",
+            "supercategory": "human",
+            "isthing": 1,
+            "color": [
+              255,
+              0,
+              200
+            ]
+          },
+          {
+            "id": 34,
+            "name": "marking--continuous--dashed",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 35,
+            "name": "marking--continuous--solid",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 36,
+            "name": "marking--continuous--zigzag",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              29
+            ]
+          },
+          {
+            "id": 37,
+            "name": "marking--discrete--arrow--left",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              26
+            ]
+          },
+          {
+            "id": 38,
+            "name": "marking--discrete--arrow--other",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              25
+            ]
+          },
+          {
+            "id": 39,
+            "name": "marking--discrete--arrow--right",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              24
+            ]
+          },
+          {
+            "id": 40,
+            "name": "marking--discrete--arrow--split-left-or-straight",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              22
+            ]
+          },
+          {
+            "id": 41,
+            "name": "marking--discrete--arrow--split-right-or-straight",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              21
+            ]
+          },
+          {
+            "id": 42,
+            "name": "marking--discrete--arrow--straight",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              20
+            ]
+          },
+          {
+            "id": 43,
+            "name": "marking--discrete--crosswalk-zebra",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 44,
+            "name": "marking--discrete--give-way-row",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              19
+            ]
+          },
+          {
+            "id": 45,
+            "name": "marking--discrete--give-way-single",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              18
+            ]
+          },
+          {
+            "id": 46,
+            "name": "marking--discrete--hatched--chevron",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              12
+            ]
+          },
+          {
+            "id": 47,
+            "name": "marking--discrete--hatched--diagonal",
+            "supercategory": "marking",
+            "isthing": 0,
+            "color": [
+              250,
+              170,
+              11
+            ]
+          },
+          {
+            "id": 48,
+            "name": "marking--discrete--other-marking",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 49,
+            "name": "marking--discrete--stop-line",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 50,
+            "name": "marking--discrete--symbol--bicycle",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              16
+            ]
+          },
+          {
+            "id": 51,
+            "name": "marking--discrete--symbol--other",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              15
+            ]
+          },
+          {
+            "id": 52,
+            "name": "marking--discrete--text",
+            "supercategory": "marking",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              15
+            ]
+          },
+          {
+            "id": 53,
+            "name": "marking-only--continuous--dashed",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 54,
+            "name": "marking-only--discrete--crosswalk-zebra",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 55,
+            "name": "marking-only--discrete--other-marking",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 56,
+            "name": "marking-only--discrete--text",
+            "supercategory": "marking-only",
+            "isthing": 0,
+            "color": [
+              255,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 57,
+            "name": "nature--mountain",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              64,
+              170,
+              64
+            ]
+          },
+          {
+            "id": 58,
+            "name": "nature--sand",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              230,
+              160,
+              50
+            ]
+          },
+          {
+            "id": 59,
+            "name": "nature--sky",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              70,
+              130,
+              180
+            ]
+          },
+          {
+            "id": 60,
+            "name": "nature--snow",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              190,
+              255,
+              255
+            ]
+          },
+          {
+            "id": 61,
+            "name": "nature--terrain",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              152,
+              251,
+              152
+            ]
+          },
+          {
+            "id": 62,
+            "name": "nature--vegetation",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              107,
+              142,
+              35
+            ]
+          },
+          {
+            "id": 63,
+            "name": "nature--water",
+            "supercategory": "nature",
+            "isthing": 0,
+            "color": [
+              0,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 64,
+            "name": "object--banner",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              255,
+              255,
+              128
+            ]
+          },
+          {
+            "id": 65,
+            "name": "object--bench",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              0,
+              30
+            ]
+          },
+          {
+            "id": 66,
+            "name": "object--bike-rack",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              100,
+              140,
+              180
+            ]
+          },
+          {
+            "id": 67,
+            "name": "object--catch-basin",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              128,
+              128
+            ]
+          },
+          {
+            "id": 68,
+            "name": "object--cctv-camera",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              222,
+              40,
+              40
+            ]
+          },
+          {
+            "id": 69,
+            "name": "object--fire-hydrant",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              100,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 70,
+            "name": "object--junction-box",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              40,
+              40,
+              40
+            ]
+          },
+          {
+            "id": 71,
+            "name": "object--mailbox",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              33,
+              33,
+              33
+            ]
+          },
+          {
+            "id": 72,
+            "name": "object--manhole",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              100,
+              128,
+              160
+            ]
+          },
+          {
+            "id": 73,
+            "name": "object--parking-meter",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              20,
+              20,
+              255
+            ]
+          },
+          {
+            "id": 74,
+            "name": "object--phone-booth",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              142,
+              0,
+              0
+            ]
+          },
+          {
+            "id": 75,
+            "name": "object--pothole",
+            "supercategory": "object",
+            "isthing": 0,
+            "color": [
+              70,
+              100,
+              150
+            ]
+          },
+          {
+            "id": 76,
+            "name": "object--sign--advertisement",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              171,
+              30
+            ]
+          },
+          {
+            "id": 77,
+            "name": "object--sign--back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              173,
+              30
+            ]
+          },
+          {
+            "id": 78,
+            "name": "object--sign--information",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              174,
+              30
+            ]
+          },
+          {
+            "id": 79,
+            "name": "object--sign--other",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              175,
+              30
+            ]
+          },
+          {
+            "id": 80,
+            "name": "object--sign--store",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              176,
+              30
+            ]
+          },
+          {
+            "id": 81,
+            "name": "object--street-light",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              210,
+              170,
+              100
+            ]
+          },
+          {
+            "id": 82,
+            "name": "object--support--pole",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              153,
+              153,
+              153
+            ]
+          },
+          {
+            "id": 83,
+            "name": "object--support--traffic-sign-frame",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              128,
+              128,
+              128
+            ]
+          },
+          {
+            "id": 84,
+            "name": "object--support--utility-pole",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              80
+            ]
+          },
+          {
+            "id": 85,
+            "name": "object--traffic-cone",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              210,
+              60,
+              60
+            ]
+          },
+          {
+            "id": 86,
+            "name": "object--traffic-light--general-single",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 87,
+            "name": "object--traffic-light--pedestrians",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 88,
+            "name": "object--traffic-light--general-upright",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 89,
+            "name": "object--traffic-light--general-horizontal",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 90,
+            "name": "object--traffic-light--cyclists",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 91,
+            "name": "object--traffic-light--other",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              250,
+              170,
+              30
+            ]
+          },
+          {
+            "id": 92,
+            "name": "object--traffic-sign--back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              192,
+              192,
+              192
+            ]
+          },
+          {
+            "id": 93,
+            "name": "object--traffic-sign--direction-back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              192,
+              192,
+              192
+            ]
+          },
+          {
+            "id": 94,
+            "name": "object--traffic-sign--direction-front",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              220,
+              0
+            ]
+          },
+          {
+            "id": 95,
+            "name": "object--traffic-sign--front",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              220,
+              0
+            ]
+          },
+          {
+            "id": 96,
+            "name": "object--traffic-sign--information-parking",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              196
+            ]
+          },
+          {
+            "id": 97,
+            "name": "object--traffic-sign--temporary-back",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              192,
+              192,
+              192
+            ]
+          },
+          {
+            "id": 98,
+            "name": "object--traffic-sign--temporary-front",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              220,
+              220,
+              0
+            ]
+          },
+          {
+            "id": 99,
+            "name": "object--trash-can",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              140,
+              140,
+              20
+            ]
+          },
+          {
+            "id": 100,
+            "name": "object--vehicle--bicycle",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              119,
+              11,
+              32
+            ]
+          },
+          {
+            "id": 101,
+            "name": "object--vehicle--boat",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              150,
+              0,
+              255
+            ]
+          },
+          {
+            "id": 102,
+            "name": "object--vehicle--bus",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              60,
+              100
+            ]
+          },
+          {
+            "id": 103,
+            "name": "object--vehicle--car",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              142
+            ]
+          },
+          {
+            "id": 104,
+            "name": "object--vehicle--caravan",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              90
+            ]
+          },
+          {
+            "id": 105,
+            "name": "object--vehicle--motorcycle",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              230
+            ]
+          },
+          {
+            "id": 106,
+            "name": "object--vehicle--on-rails",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              80,
+              100
+            ]
+          },
+          {
+            "id": 107,
+            "name": "object--vehicle--other-vehicle",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              128,
+              64,
+              64
+            ]
+          },
+          {
+            "id": 108,
+            "name": "object--vehicle--trailer",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              110
+            ]
+          },
+          {
+            "id": 109,
+            "name": "object--vehicle--truck",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              70
+            ]
+          },
+          {
+            "id": 110,
+            "name": "object--vehicle--wheeled-slow",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              0,
+              0,
+              192
+            ]
+          },
+          {
+            "id": 111,
+            "name": "object--water-valve",
+            "supercategory": "object",
+            "isthing": 1,
+            "color": [
+              170,
+              170,
+              170
+            ]
+          },
+          {
+            "id": 112,
+            "name": "void--car-mount",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              32,
+              32,
+              32
+            ]
+          },
+          {
+            "id": 113,
+            "name": "void--dynamic",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              111,
+              74,
+              0
+            ]
+          },
+          {
+            "id": 114,
+            "name": "void--ego-vehicle",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              120,
+              10,
+              10
+            ]
+          },
+          {
+            "id": 115,
+            "name": "void--ground",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              81,
+              0,
+              81
+            ]
+          },
+          {
+            "id": 116,
+            "name": "void--static",
+            "supercategory": "void",
+            "isthing": 0,
+            "color": [
+              111,
+              111,
+              0
+            ]
+          }
+        ],
+        "counts_by_category": {
+          "animal--bird": 287,
+          "animal--ground-animal": 49,
+          "construction--barrier--concrete-block": 428,
+          "construction--barrier--curb": 6675,
+          "construction--barrier--fence": 2627,
+          "construction--barrier--guard-rail": 618,
+          "construction--barrier--other-barrier": 2,
+          "construction--barrier--road-median": 27,
+          "construction--barrier--road-side": 54,
+          "construction--barrier--separator": 327,
+          "construction--barrier--temporary": 513,
+          "construction--barrier--wall": 1812,
+          "construction--flat--bike-lane": 191,
+          "construction--flat--crosswalk-plain": 397,
+          "construction--flat--curb-cut": 1941,
+          "construction--flat--driveway": 385,
+          "construction--flat--parking": 368,
+          "construction--flat--parking-aisle": 29,
+          "construction--flat--pedestrian-area": 80,
+          "construction--flat--rail-track": 104,
+          "construction--flat--road": 2035,
+          "construction--flat--road-shoulder": 225,
+          "construction--flat--service-lane": 166,
+          "construction--flat--sidewalk": 3367,
+          "construction--flat--traffic-island": 1077,
+          "construction--structure--bridge": 398,
+          "construction--structure--building": 3123,
+          "construction--structure--garage": 9,
+          "construction--structure--tunnel": 19,
+          "human--person--individual": 6039,
+          "human--rider--bicyclist": 351,
+          "human--rider--motorcyclist": 442,
+          "human--rider--other-rider": 23,
+          "marking--continuous--dashed": 3293,
+          "marking--continuous--solid": 4436,
+          "marking--continuous--zigzag": 25,
+          "marking--discrete--arrow--left": 240,
+          "marking--discrete--arrow--other": 148,
+          "marking--discrete--arrow--right": 151,
+          "marking--discrete--arrow--split-left-or-straight": 36,
+          "marking--discrete--arrow--split-right-or-straight": 71,
+          "marking--discrete--arrow--straight": 369,
+          "marking--discrete--crosswalk-zebra": 1162,
+          "marking--discrete--give-way-row": 26,
+          "marking--discrete--give-way-single": 16,
+          "marking--discrete--hatched--chevron": 69,
+          "marking--discrete--hatched--diagonal": 224,
+          "marking--discrete--other-marking": 1327,
+          "marking--discrete--stop-line": 935,
+          "marking--discrete--symbol--bicycle": 190,
+          "marking--discrete--symbol--other": 52,
+          "marking--discrete--text": 363,
+          "marking-only--continuous--dashed": 45,
+          "marking-only--discrete--crosswalk-zebra": 136,
+          "marking-only--discrete--other-marking": 24,
+          "marking-only--discrete--text": 13,
+          "nature--mountain": 276,
+          "nature--sand": 41,
+          "nature--sky": 2009,
+          "nature--snow": 359,
+          "nature--terrain": 2338,
+          "nature--vegetation": 7365,
+          "nature--water": 68,
+          "object--banner": 1016,
+          "object--bench": 224,
+          "object--bike-rack": 120,
+          "object--catch-basin": 781,
+          "object--cctv-camera": 532,
+          "object--fire-hydrant": 213,
+          "object--junction-box": 637,
+          "object--mailbox": 99,
+          "object--manhole": 1111,
+          "object--parking-meter": 95,
+          "object--phone-booth": 45,
+          "object--pothole": 86,
+          "object--sign--advertisement": 3862,
+          "object--sign--back": 167,
+          "object--sign--information": 218,
+          "object--sign--other": 113,
+          "object--sign--store": 3039,
+          "object--street-light": 13451,
+          "object--support--pole": 31723,
+          "object--support--traffic-sign-frame": 339,
+          "object--support--utility-pole": 6788,
+          "object--traffic-cone": 625,
+          "object--traffic-light--cyclists": 71,
+          "object--traffic-light--general-horizontal": 442,
+          "object--traffic-light--general-single": 102,
+          "object--traffic-light--general-upright": 4778,
+          "object--traffic-light--other": 359,
+          "object--traffic-light--pedestrians": 1874,
+          "object--traffic-sign--back": 3634,
+          "object--traffic-sign--direction-back": 631,
+          "object--traffic-sign--direction-front": 2708,
+          "object--traffic-sign--front": 9280,
+          "object--traffic-sign--information-parking": 340,
+          "object--traffic-sign--temporary-back": 17,
+          "object--traffic-sign--temporary-front": 104,
+          "object--trash-can": 783,
+          "object--vehicle--bicycle": 705,
+          "object--vehicle--boat": 72,
+          "object--vehicle--bus": 452,
+          "object--vehicle--car": 14578,
+          "object--vehicle--caravan": 14,
+          "object--vehicle--motorcycle": 657,
+          "object--vehicle--on-rails": 40,
+          "object--vehicle--other-vehicle": 170,
+          "object--vehicle--trailer": 30,
+          "object--vehicle--truck": 775,
+          "object--vehicle--wheeled-slow": 101,
+          "object--water-valve": 150,
+          "void--car-mount": 127,
+          "void--dynamic": 2087,
+          "void--ego-vehicle": 590,
+          "void--ground": 1229,
+          "void--static": 10386
+        },
+        "instance_counts": {
+          "animal--bird": 287,
+          "animal--ground-animal": 49,
+          "construction--barrier--temporary": 513,
+          "construction--flat--crosswalk-plain": 397,
+          "construction--flat--driveway": 385,
+          "human--person--individual": 6039,
+          "human--rider--bicyclist": 351,
+          "human--rider--motorcyclist": 442,
+          "human--rider--other-rider": 23,
+          "marking--discrete--arrow--left": 240,
+          "marking--discrete--arrow--other": 148,
+          "marking--discrete--arrow--right": 151,
+          "marking--discrete--arrow--split-left-or-straight": 36,
+          "marking--discrete--arrow--split-right-or-straight": 71,
+          "marking--discrete--arrow--straight": 369,
+          "marking--discrete--crosswalk-zebra": 1162,
+          "marking--discrete--give-way-row": 26,
+          "marking--discrete--give-way-single": 16,
+          "marking--discrete--other-marking": 1327,
+          "marking--discrete--stop-line": 935,
+          "marking--discrete--symbol--bicycle": 190,
+          "marking--discrete--symbol--other": 52,
+          "marking--discrete--text": 363,
+          "object--banner": 1016,
+          "object--bench": 224,
+          "object--bike-rack": 120,
+          "object--catch-basin": 781,
+          "object--cctv-camera": 532,
+          "object--fire-hydrant": 213,
+          "object--junction-box": 637,
+          "object--mailbox": 99,
+          "object--manhole": 1111,
+          "object--parking-meter": 95,
+          "object--phone-booth": 45,
+          "object--sign--advertisement": 3862,
+          "object--sign--back": 167,
+          "object--sign--information": 218,
+          "object--sign--other": 113,
+          "object--sign--store": 3039,
+          "object--street-light": 13451,
+          "object--support--pole": 31723,
+          "object--support--traffic-sign-frame": 339,
+          "object--support--utility-pole": 6788,
+          "object--traffic-cone": 625,
+          "object--traffic-light--cyclists": 71,
+          "object--traffic-light--general-horizontal": 442,
+          "object--traffic-light--general-single": 102,
+          "object--traffic-light--general-upright": 4778,
+          "object--traffic-light--other": 359,
+          "object--traffic-light--pedestrians": 1874,
+          "object--traffic-sign--back": 3634,
+          "object--traffic-sign--direction-back": 631,
+          "object--traffic-sign--direction-front": 2708,
+          "object--traffic-sign--front": 9280,
+          "object--traffic-sign--information-parking": 340,
+          "object--traffic-sign--temporary-back": 17,
+          "object--traffic-sign--temporary-front": 104,
+          "object--trash-can": 783,
+          "object--vehicle--bicycle": 705,
+          "object--vehicle--boat": 72,
+          "object--vehicle--bus": 452,
+          "object--vehicle--car": 14578,
+          "object--vehicle--caravan": 14,
+          "object--vehicle--motorcycle": 657,
+          "object--vehicle--on-rails": 40,
+          "object--vehicle--other-vehicle": 170,
+          "object--vehicle--trailer": 30,
+          "object--vehicle--truck": 775,
+          "object--vehicle--wheeled-slow": 101,
+          "object--water-valve": 150
+        },
+        "semantic_region_counts": {
+          "construction--barrier--concrete-block": 428,
+          "construction--barrier--curb": 6675,
+          "construction--barrier--fence": 2627,
+          "construction--barrier--guard-rail": 618,
+          "construction--barrier--other-barrier": 2,
+          "construction--barrier--road-median": 27,
+          "construction--barrier--road-side": 54,
+          "construction--barrier--separator": 327,
+          "construction--barrier--wall": 1812,
+          "construction--flat--bike-lane": 191,
+          "construction--flat--curb-cut": 1941,
+          "construction--flat--parking": 368,
+          "construction--flat--parking-aisle": 29,
+          "construction--flat--pedestrian-area": 80,
+          "construction--flat--rail-track": 104,
+          "construction--flat--road": 2035,
+          "construction--flat--road-shoulder": 225,
+          "construction--flat--service-lane": 166,
+          "construction--flat--sidewalk": 3367,
+          "construction--flat--traffic-island": 1077,
+          "construction--structure--bridge": 398,
+          "construction--structure--building": 3123,
+          "construction--structure--garage": 9,
+          "construction--structure--tunnel": 19,
+          "marking--continuous--dashed": 3293,
+          "marking--continuous--solid": 4436,
+          "marking--continuous--zigzag": 25,
+          "marking--discrete--hatched--chevron": 69,
+          "marking--discrete--hatched--diagonal": 224,
+          "marking-only--continuous--dashed": 45,
+          "marking-only--discrete--crosswalk-zebra": 136,
+          "marking-only--discrete--other-marking": 24,
+          "marking-only--discrete--text": 13,
+          "nature--mountain": 276,
+          "nature--sand": 41,
+          "nature--sky": 2009,
+          "nature--snow": 359,
+          "nature--terrain": 2338,
+          "nature--vegetation": 7365,
+          "nature--water": 68,
+          "object--pothole": 86,
+          "void--car-mount": 127,
+          "void--dynamic": 2087,
+          "void--ego-vehicle": 590,
+          "void--ground": 1229,
+          "void--static": 10386
+        },
+        "integrity_scope": "File names and annotation geometry; no full image decoding or all-image duplicate audit.",
+        "missing_panoptic_masks": 0
+      },
+      "version": "2.0",
+      "license_file": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\Mapillary\\mapillarydataset\\LICENSE",
+      "license_sha256": "a44d7f32780c5467d5678afd31277da2a417ee987e834005d28dc823092be47d",
+      "config_sha256": "cff69fd60f247ff2bed2bc3d8052fd3f3e145a77a131b9e7e94849dc4b20a0a6"
+    },
+    "BDD100K": {
+      "image_counts": {
+        "train": 70000,
+        "val": 10000,
+        "test": 20000
+      },
+      "splits": {
+        "train": {
+          "annotation_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\BDD100K\\bdd100k_labels\\100k\\train",
+          "annotation_files": 70000,
+          "layout": "per-image",
+          "release": "Labels per-image (frames/objects); exact release not inferred from archive name",
+          "fingerprint_sha256": "0c163f92e4526fdb920db37ed4d5a30a63a28d3014788b651b056143718566da",
+          "fingerprint_method": "SHA256 of sorted basename + NUL + SHA256(file bytes), concatenated",
+          "images": 70000,
+          "images_with_box_annotations": 70000,
+          "missing_images": 0,
+          "missing_examples": [],
+          "images_without_record": 0,
+          "duplicate_image_records": 0,
+          "counts_by_category": {
+            "bike": 7227,
+            "bus": 11688,
+            "car": 714121,
+            "motor": 3002,
+            "person": 91435,
+            "rider": 4522,
+            "traffic light": 186301,
+            "traffic sign": 239961,
+            "train": 136,
+            "truck": 30012
+          },
+          "invalid_boxes": 395,
+          "boxes_requiring_clipping": 0,
+          "non_box_objects": 654799,
+          "invalid_files": 0,
+          "invalid_file_examples": [],
+          "image_attributes": {
+            "weather": {
+              "clear": 37412,
+              "foggy": 130,
+              "overcast": 8784,
+              "partly cloudy": 4886,
+              "rainy": 5083,
+              "snowy": 5571,
+              "undefined": 8134
+            },
+            "scene": {
+              "city street": 43581,
+              "gas stations": 27,
+              "highway": 17414,
+              "parking lot": 378,
+              "residential": 8105,
+              "tunnel": 129,
+              "undefined": 366
+            },
+            "timeofday": {
+              "dawn/dusk": 5033,
+              "daytime": 36800,
+              "night": 28028,
+              "undefined": 139
+            }
+          },
+          "sampled_image_dimensions": 15,
+          "dimension_mismatches": [],
+          "geometry_note": "1280x720 geometry, with deterministic header samples; not all images decoded."
+        },
+        "val": {
+          "annotation_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\BDD100K\\bdd100k_labels\\100k\\val",
+          "annotation_files": 10000,
+          "layout": "per-image",
+          "release": "Labels per-image (frames/objects); exact release not inferred from archive name",
+          "fingerprint_sha256": "8a5f19a01b8226779ca3f4f295f4f1e729fa1a84761e8ad8ef38216828b341c5",
+          "fingerprint_method": "SHA256 of sorted basename + NUL + SHA256(file bytes), concatenated",
+          "images": 10000,
+          "images_with_box_annotations": 10000,
+          "missing_images": 0,
+          "missing_examples": [],
+          "images_without_record": 0,
+          "duplicate_image_records": 0,
+          "counts_by_category": {
+            "bike": 1007,
+            "bus": 1597,
+            "car": 102540,
+            "motor": 452,
+            "person": 13265,
+            "rider": 649,
+            "traffic light": 26891,
+            "traffic sign": 34915,
+            "train": 15,
+            "truck": 4247
+          },
+          "invalid_boxes": 52,
+          "boxes_requiring_clipping": 0,
+          "non_box_objects": 93711,
+          "invalid_files": 0,
+          "invalid_file_examples": [],
+          "image_attributes": {
+            "weather": {
+              "clear": 5346,
+              "foggy": 13,
+              "overcast": 1239,
+              "partly cloudy": 738,
+              "rainy": 738,
+              "snowy": 769,
+              "undefined": 1157
+            },
+            "scene": {
+              "city street": 6112,
+              "gas stations": 7,
+              "highway": 2499,
+              "parking lot": 49,
+              "residential": 1253,
+              "tunnel": 27,
+              "undefined": 53
+            },
+            "timeofday": {
+              "dawn/dusk": 778,
+              "daytime": 5258,
+              "night": 3929,
+              "undefined": 35
+            }
+          },
+          "sampled_image_dimensions": 3,
+          "dimension_mismatches": [],
+          "geometry_note": "1280x720 geometry, with deterministic header samples; not all images decoded."
+        }
+      },
+      "ready": true,
+      "test_policy": "Only count test filenames; do not read test annotations or use them for training decisions.",
+      "reserved_test_annotation_files": 20000,
+      "downloaded_det20_zip": {
+        "file": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\BDD100K\\bdd100k_det_20_labels.zip",
+        "bytes": 231196019,
+        "jpeg_files": 2000,
+        "json_files": 0
+      }
+    }
+  },
+  "class_coverage": [
+    {
+      "class": "person",
+      "coco_train": 262465,
+      "mapillary_instances_train": 60361,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 95957,
+      "coco_val": 11004,
+      "mapillary_instances_val": 6855,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 13914,
+      "note": ""
+    },
+    {
+      "class": "vehicle",
+      "coco_train": 80318,
+      "mapillary_instances_train": 160538,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 766186,
+      "coco_val": 3509,
+      "mapillary_instances_val": 17522,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 109858,
+      "note": ""
+    },
+    {
+      "class": "sidewalk",
+      "coco_train": 0,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 29342,
+      "bdd_train": 0,
+      "coco_val": 0,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 3367,
+      "bdd_val": 0,
+      "note": "Walkable context, not an obstacle instance."
+    },
+    {
+      "class": "post",
+      "coco_train": 0,
+      "mapillary_instances_train": 346811,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 0,
+      "mapillary_instances_val": 38511,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": ""
+    },
+    {
+      "class": "cone",
+      "coco_train": 0,
+      "mapillary_instances_train": 5232,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 0,
+      "mapillary_instances_val": 625,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": ""
+    },
+    {
+      "class": "pothole",
+      "coco_train": 0,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 612,
+      "bdd_train": 0,
+      "coco_val": 0,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 86,
+      "bdd_val": 0,
+      "note": "Semantic regions; not guaranteed individual pothole boxes."
+    },
+    {
+      "class": "traffic-light",
+      "coco_train": 12884,
+      "mapillary_instances_train": 71882,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 186301,
+      "coco_val": 637,
+      "mapillary_instances_val": 7626,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 26891,
+      "note": ""
+    },
+    {
+      "class": "traffic-sign",
+      "coco_train": 1983,
+      "mapillary_instances_train": 151257,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 239961,
+      "coco_val": 75,
+      "mapillary_instances_val": 16714,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 34915,
+      "note": ""
+    },
+    {
+      "class": "barrier",
+      "coco_train": 0,
+      "mapillary_instances_train": 4568,
+      "mapillary_semantic_regions_train": 34525,
+      "bdd_train": 0,
+      "coco_val": 0,
+      "mapillary_instances_val": 513,
+      "mapillary_semantic_regions_val": 3673,
+      "bdd_val": 0,
+      "note": "Use instance annotations for detector; review semantic barriers separately."
+    },
+    {
+      "class": "chair",
+      "coco_train": 38491,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 1791,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": ""
+    },
+    {
+      "class": "table",
+      "coco_train": 15714,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 697,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": ""
+    },
+    {
+      "class": "sofa",
+      "coco_train": 5779,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 261,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": ""
+    },
+    {
+      "class": "door",
+      "coco_train": 0,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 0,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": "No mapped door annotation in these sources."
+    },
+    {
+      "class": "bed",
+      "coco_train": 4192,
+      "mapillary_instances_train": 0,
+      "mapillary_semantic_regions_train": 0,
+      "bdd_train": 0,
+      "coco_val": 163,
+      "mapillary_instances_val": 0,
+      "mapillary_semantic_regions_val": 0,
+      "bdd_val": 0,
+      "note": ""
+    }
+  ],
+  "ready_for_training": false,
+  "remaining_steps": [
+    "Confirm a single BDD annotation layout and review the correspondence audit.",
+    "Confirm detection classes and separate sidewalk context/semantic regions.",
+    "Prepare representative subsets, validate label coverage across sources, deduplicate and reserve a held-out split.",
+    "Visually review converted labels and establish a CPU pilot before full training."
+  ]
+}

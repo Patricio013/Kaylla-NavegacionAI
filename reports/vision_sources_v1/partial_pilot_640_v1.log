@@ -1,0 +1,122 @@
+{"mode": "pilot", "ready_for_partial_training": true, "fully_annotated_dataset": false, "test_used": false, "counts": {"COCO/train": 32, "Mapillary/train": 32, "BDD100K/train": 32, "COCO/val": 8, "Mapillary/val": 8, "BDD100K/val": 8}, "manifest_sha256": "65e9730da946d9b76f355c2dba80f416b363b662641bebf56097c7a5a28fbdf8", "selected_content_sha256": "266b8732e5f018015782fd9b17201fdd5e0277a52729bcdbd3c5c7872afb2f68", "root": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\datasets\\navigation_candidate_v1"}
+Ultralytics 8.3.253  Python-3.13.5 torch-2.13.0+cpu CPU (Intel Core i5-14600KF)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=False, augment=False, auto_augment=randaugment, batch=2, bgr=0.0, box=7.5, cache=False, cfg=None, classes=None, close_mosaic=0, cls=0.5, compile=False, conf=None, copy_paste=0, copy_paste_mode=flip, cos_lr=False, cutmix=0, data=C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\datasets\partial_experiments\partial_pilot_640_v1\data.yaml, degrees=0.0, deterministic=True, device=cpu, dfl=1.5, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=1, erasing=0.4, exist_ok=False, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, half=False, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, int8=False, iou=0.7, keras=False, kobj=1.0, line_width=None, lr0=0.001, lrf=0.01, mask_ratio=4, max_det=300, mixup=0, mode=train, model=C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\yolov8n.pt, momentum=0.937, mosaic=0, multi_scale=False, name=partial_pilot_640_v1, nbs=2, nms=False, opset=None, optimize=False, optimizer=AdamW, overlap_mask=True, patience=10, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\runs\partial, rect=False, resume=False, retina_masks=False, save=True, save_conf=False, save_crop=False, save_dir=C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\runs\partial\partial_pilot_640_v1, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=42, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=botsort.yaml, translate=0.1, val=True, verbose=False, vid_stride=1, visualize=False, warmup_bias_lr=0.1, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=0, workspace=None
+Overriding model.yaml nc=80 with nc=11
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1       464  ultralytics.nn.modules.conv.Conv             [3, 16, 3, 2]                 
+  1                  -1  1      4672  ultralytics.nn.modules.conv.Conv             [16, 32, 3, 2]                
+  2                  -1  1      7360  ultralytics.nn.modules.block.C2f             [32, 32, 1, True]             
+  3                  -1  1     18560  ultralytics.nn.modules.conv.Conv             [32, 64, 3, 2]                
+  4                  -1  2     49664  ultralytics.nn.modules.block.C2f             [64, 64, 2, True]             
+  5                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  6                  -1  2    197632  ultralytics.nn.modules.block.C2f             [128, 128, 2, True]           
+  7                  -1  1    295424  ultralytics.nn.modules.conv.Conv             [128, 256, 3, 2]              
+  8                  -1  1    460288  ultralytics.nn.modules.block.C2f             [256, 256, 1, True]           
+  9                  -1  1    164608  ultralytics.nn.modules.block.SPPF            [256, 256, 5]                 
+ 10                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 11             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 12                  -1  1    148224  ultralytics.nn.modules.block.C2f             [384, 128, 1]                 
+ 13                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 14             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 15                  -1  1     37248  ultralytics.nn.modules.block.C2f             [192, 64, 1]                  
+ 16                  -1  1     36992  ultralytics.nn.modules.conv.Conv             [64, 64, 3, 2]                
+ 17            [-1, 12]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 18                  -1  1    123648  ultralytics.nn.modules.block.C2f             [192, 128, 1]                 
+ 19                  -1  1    147712  ultralytics.nn.modules.conv.Conv             [128, 128, 3, 2]              
+ 20             [-1, 9]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 21                  -1  1    493056  ultralytics.nn.modules.block.C2f             [384, 256, 1]                 
+ 22        [15, 18, 21]  1    753457  ultralytics.nn.modules.head.Detect           [11, [64, 128, 256]]          
+Model summary: 129 layers, 3,012,993 parameters, 3,012,977 gradients, 8.2 GFLOPs
+
+Transferred 319/355 items from pretrained weights
+Freezing layer 'model.22.dfl.conv.weight'
+[34m[1mtrain: [0mFast image access  (ping: 0.10.0 ms, read: 263.768.3 MB/s, size: 59.2 KB)
+
+[K[34m[1mtrain: [0mScanning C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\datasets\navigation_candidate_v1\labels\train.cache... 96 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 96/96 21.2Mit/s 0.0s
+[34m[1mval: [0mFast image access  (ping: 0.10.0 ms, read: 315.545.2 MB/s, size: 67.4 KB)
+
+[K[34m[1mval: [0mScanning C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\datasets\navigation_candidate_v1\labels\val.cache... 24 images, 0 backgrounds, 0 corrupt: 100% ━━━━━━━━━━━━ 24/24 6.7Mit/s 0.0s
+[34m[1moptimizer:[0m AdamW(lr=0.001, momentum=0.937) with parameter groups 57 weight(decay=0.0), 64 weight(decay=0.0005), 63 bias(decay=0.0)
+Image sizes 640 train, 640 val
+Using 0 dataloader workers
+Logging results to [1mC:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\runs\partial\partial_pilot_640_v1[0m
+Starting training for 1 epochs...
+
+      Epoch    GPU_mem   box_loss   cls_loss   dfl_loss  Instances       Size
+
+[K        1/1         0G       1.78       4.16      1.213         51        640: 0% ──────────── 0/48  0.7s
+[K        1/1         0G      1.927      4.259       1.35         41        640: 2% ──────────── 1/48 2.1s/it 1.3s<1:37
+[K        1/1         0G      1.719      4.718      1.283          5        640: 4% ──────────── 2/48 1.2s/it 1.9s<55.7s
+[K        1/1         0G      1.825      4.575      1.286         76        640: 6% ╸─────────── 3/48 1.0it/s 2.6s<43.7s
+[K        1/1         0G      1.925       4.51      1.325         95        640: 8% ━─────────── 4/48 1.2it/s 3.3s<37.2s
+[K        1/1         0G      1.949      4.423      1.317         51        640: 10% ━─────────── 5/48 1.3it/s 3.9s<32.5s
+[K        1/1         0G      2.021      4.373      1.361         85        640: 12% ━─────────── 6/48 1.4it/s 4.5s<30.1s
+[K        1/1         0G      2.042      4.327      1.354         59        640: 15% ━╸────────── 7/48 1.5it/s 5.1s<27.9s
+[K        1/1         0G      2.025      4.267      1.332         39        640: 17% ━━────────── 8/48 1.5it/s 5.8s<26.6s
+[K        1/1         0G      2.021      4.201      1.315         57        640: 19% ━━────────── 9/48 1.5it/s 6.4s<25.5s
+[K        1/1         0G      2.022       4.19      1.331         72        640: 21% ━━────────── 10/48 1.5it/s 7.0s<24.7s
+[K        1/1         0G      1.994      4.178      1.351         11        640: 23% ━━╸───────── 11/48 1.6it/s 7.6s<23.6s
+[K        1/1         0G       2.02      4.127      1.353         59        640: 25% ━━━───────── 12/48 1.6it/s 8.3s<22.9s
+[K        1/1         0G      2.041       4.05      1.356         83        640: 27% ━━━───────── 13/48 1.6it/s 8.9s<22.2s
+[K        1/1         0G      2.042      4.014      1.364         39        640: 29% ━━━───────── 14/48 1.6it/s 9.5s<20.9s
+[K        1/1         0G      2.038      3.951      1.379         32        640: 31% ━━━╸──────── 15/48 1.6it/s 10.1s<20.2s
+[K        1/1         0G      2.035      3.894      1.368         30        640: 33% ━━━━──────── 16/48 1.7it/s 10.7s<19.3s
+[K        1/1         0G      2.034      3.846      1.359         46        640: 35% ━━━━──────── 17/48 1.6it/s 11.3s<19.1s
+[K        1/1         0G      2.044       3.88      1.375         40        640: 38% ━━━━──────── 18/48 1.6it/s 11.9s<18.4s
+[K        1/1         0G      2.044       3.85      1.374         23        640: 40% ━━━━╸─────── 19/48 1.6it/s 12.5s<17.7s
+[K        1/1         0G      2.041      3.809      1.375         28        640: 42% ━━━━━─────── 20/48 1.7it/s 13.1s<16.8s
+[K        1/1         0G      2.041      3.754      1.372         63        640: 44% ━━━━━─────── 21/48 1.6it/s 13.7s<16.4s
+[K        1/1         0G      2.031      3.711      1.362         64        640: 46% ━━━━━─────── 22/48 1.6it/s 14.3s<15.9s
+[K        1/1         0G      2.064      3.713      1.371         85        640: 48% ━━━━━╸────── 23/48 1.6it/s 15.0s<15.7s
+[K        1/1         0G      2.071      3.682       1.37         50        640: 50% ━━━━━━────── 24/48 1.6it/s 15.7s<15.2s
+[K        1/1         0G      2.085      3.666      1.376         44        640: 52% ━━━━━━────── 25/48 1.6it/s 16.3s<14.5s
+[K        1/1         0G      2.087      3.626      1.376         41        640: 54% ━━━━━━────── 26/48 1.6it/s 16.9s<13.7s
+[K        1/1         0G      2.122      3.625      1.385         33        640: 56% ━━━━━━╸───── 27/48 1.6it/s 17.5s<12.9s
+[K        1/1         0G      2.122      3.584      1.383         68        640: 58% ━━━━━━━───── 28/48 1.6it/s 18.1s<12.3s
+[K        1/1         0G      2.152      3.586      1.402         41        640: 60% ━━━━━━━───── 29/48 1.6it/s 18.7s<11.6s
+[K        1/1         0G      2.155      3.543      1.397         31        640: 62% ━━━━━━━───── 30/48 1.6it/s 19.3s<11.0s
+[K        1/1         0G      2.179      3.563      1.457          8        640: 65% ━━━━━━━╸──── 31/48 1.6it/s 19.9s<10.5s
+[K        1/1         0G      2.198      3.554      1.465        137        640: 67% ━━━━━━━━──── 32/48 1.6it/s 20.6s<10.1s
+[K        1/1         0G      2.196      3.548      1.471         36        640: 69% ━━━━━━━━──── 33/48 1.6it/s 21.2s<9.5s
+[K        1/1         0G      2.186       3.53      1.479         12        640: 71% ━━━━━━━━──── 34/48 1.6it/s 21.8s<8.7s
+[K        1/1         0G      2.178      3.504      1.475         30        640: 73% ━━━━━━━━╸─── 35/48 1.6it/s 22.5s<8.0s
+[K        1/1         0G      2.199      3.521      1.485         29        640: 75% ━━━━━━━━━─── 36/48 1.6it/s 23.1s<7.4s
+[K        1/1         0G      2.202      3.518      1.486         48        640: 77% ━━━━━━━━━─── 37/48 1.6it/s 23.7s<6.8s
+[K        1/1         0G      2.205      3.511      1.492         46        640: 79% ━━━━━━━━━─── 38/48 1.6it/s 24.3s<6.2s
+[K        1/1         0G       2.21      3.515       1.52         12        640: 81% ━━━━━━━━━╸── 39/48 1.6it/s 24.9s<5.6s
+[K        1/1         0G      2.207      3.543       1.53         10        640: 83% ━━━━━━━━━━── 40/48 1.6it/s 25.6s<5.0s
+[K        1/1         0G      2.203      3.522       1.53         22        640: 85% ━━━━━━━━━━── 41/48 1.6it/s 26.2s<4.3s
+[K        1/1         0G      2.199      3.497      1.528         56        640: 88% ━━━━━━━━━━── 42/48 1.6it/s 26.8s<3.7s
+[K        1/1         0G      2.202       3.49      1.533         32        640: 90% ━━━━━━━━━━╸─ 43/48 1.6it/s 27.4s<3.1s
+[K        1/1         0G      2.211      3.475      1.541         21        640: 92% ━━━━━━━━━━━─ 44/48 1.6it/s 28.0s<2.5s
+[K        1/1         0G       2.21      3.456      1.541         46        640: 94% ━━━━━━━━━━━─ 45/48 1.6it/s 28.6s<1.8s
+[K        1/1         0G      2.202      3.441      1.545          8        640: 96% ━━━━━━━━━━━─ 46/48 1.6it/s 29.2s<1.2s
+[K        1/1         0G       2.22      3.442      1.553         77        640: 98% ━━━━━━━━━━━╸ 47/48 1.6it/s 29.9s<0.6s
+[K        1/1         0G       2.22      3.442      1.553         77        640: 100% ━━━━━━━━━━━━ 48/48 1.6it/s 29.9s
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 1/6 1.2it/s 0.3s<4.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 2/6 2.0it/s 0.5s<2.0s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 3/6 2.2it/s 0.9s<1.3s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 4/6 2.5it/s 1.2s<0.8s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 5/6 2.4it/s 1.6s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 3.0it/s 2.0s
+                   all         24        805    0.00648      0.133     0.0223    0.00906
+
+1 epochs completed in 0.009 hours.
+Optimizer stripped from C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\runs\partial\partial_pilot_640_v1\weights\last.pt, 6.2MB
+Optimizer stripped from C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\runs\partial\partial_pilot_640_v1\weights\best.pt, 6.2MB
+
+Validating C:\Users\Pato\Documents\Tesis\Kaylla\NavegacionAI\runs\partial\partial_pilot_640_v1\weights\best.pt...
+Ultralytics 8.3.253  Python-3.13.5 torch-2.13.0+cpu CPU (Intel Core i5-14600KF)
+Model summary (fused): 72 layers, 3,007,793 parameters, 0 gradients, 8.1 GFLOPs
+
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 17% ━━────────── 1/6 1.9it/s 0.2s<2.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 33% ━━━━──────── 2/6 3.8it/s 0.3s<1.1s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 50% ━━━━━━────── 3/6 4.7it/s 0.4s<0.6s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 67% ━━━━━━━━──── 4/6 4.7it/s 0.6s<0.4s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 83% ━━━━━━━━━━── 5/6 4.7it/s 0.8s<0.2s
+[K                 Class     Images  Instances      Box(P          R      mAP50  mAP50-95): 100% ━━━━━━━━━━━━ 6/6 5.5it/s 1.1s
+                   all         24        805    0.00652      0.133     0.0223    0.00907
+Speed: 0.7ms preprocess, 36.7ms inference, 0.0ms loss, 3.1ms postprocess per image
+{"phase": "complete", "mode": "pilot", "initial_weights_sha256": "f59b3d833e2ff32e194b5bb8e08d211dc7c5bdf144b90d2c8412c47ccfc83b36", "transfer_learning": true, "test_used": false, "active_app_model_modified": false, "epochs": 1, "imgsz": 640, "batch": 2, "threads": 4, "policy_version": "kaylla-partial-v1", "pid": 15776, "started_at_utc": "2026-10-18T21:48:22.549294+00:00", "completed_epochs": 1, "elapsed_seconds": 34.69, "updated_at_utc": "2026-10-18T21:48:57.069880+00:00", "metrics": {"metrics/precision(B)": 0.006519155831593765, "metrics/recall(B)": 0.13295398274127715, "metrics/mAP50(B)": 0.022312281043811874, "metrics/mAP50-95(B)": 0.009066865710385001, "fitness": 0.009066865710385001}, "run_directory": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\NavegacionAI\\runs\\partial\\partial_pilot_640_v1", "interpretation": "Pilot verifies execution only; full results are limited to source-covered categories."}

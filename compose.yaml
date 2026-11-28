@@ -1,0 +1,17 @@
+name: kaylla-navigation
+services:
+  navigation:
+    build: .
+    restart: unless-stopped
+    init: true
+    ports:
+      - "127.0.0.1:5000:5000"
+    volumes:
+      - navigation-models:/models
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+volumes:
+  navigation-models:

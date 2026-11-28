@@ -1,0 +1,2198 @@
+{
+  "scope": "Qualitative own-scene detection, no source class filtering or ground truth metrics.",
+  "weights_sha256": "3083331c9a9af2e871ea829e2f3484a7d1de26ee5fa158ed8eb40dfe4045eaf8",
+  "confidence": 0.25,
+  "imgsz": 640,
+  "test_dataset_used": false,
+  "distance_tested": false,
+  "app_modified": false,
+  "sampled_files": 12,
+  "sampled_frames": 89,
+  "results": [
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.41.56.jpeg",
+      "sample_time_seconds": null,
+      "output": "0000_WhatsApp Image 2026-10-19 at 09.41.56.jpg",
+      "detections": [
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.4291870594024658,
+          "xyxy": [
+            0.0,
+            139.859619140625,
+            1200.0,
+            1600.0
+          ]
+        }
+      ],
+      "inference_ms": 35.14400002313778
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.06.jpeg",
+      "sample_time_seconds": null,
+      "output": "0001_WhatsApp Image 2026-10-19 at 09.42.06.jpg",
+      "detections": [
+        {
+          "class_id": 10,
+          "class": "bed",
+          "confidence": 0.554459273815155,
+          "xyxy": [
+            456.63848876953125,
+            1156.112548828125,
+            1112.372314453125,
+            1579.0980224609375
+          ]
+        },
+        {
+          "class_id": 7,
+          "class": "chair",
+          "confidence": 0.5289828777313232,
+          "xyxy": [
+            219.6770477294922,
+            1034.3829345703125,
+            654.4364624023438,
+            1504.840087890625
+          ]
+        }
+      ],
+      "inference_ms": 22.284300008323044
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07 (1).jpeg",
+      "sample_time_seconds": null,
+      "output": "0002_WhatsApp Image 2026-10-19 at 09.42.07 (1).jpg",
+      "detections": [],
+      "inference_ms": 34.4263999722898
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07 (2).jpeg",
+      "sample_time_seconds": null,
+      "output": "0003_WhatsApp Image 2026-10-19 at 09.42.07 (2).jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7712805867195129,
+          "xyxy": [
+            51.4167594909668,
+            665.7366333007812,
+            175.39434814453125,
+            787.4398193359375
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.7488904595375061,
+          "xyxy": [
+            672.8042602539062,
+            734.5708618164062,
+            855.9152221679688,
+            995.564208984375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.446379691362381,
+          "xyxy": [
+            213.6596221923828,
+            666.652587890625,
+            354.2590637207031,
+            882.1004638671875
+          ]
+        },
+        {
+          "class_id": 2,
+          "class": "post",
+          "confidence": 0.40718773007392883,
+          "xyxy": [
+            374.77203369140625,
+            1073.4056396484375,
+            415.1887512207031,
+            1223.878173828125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3923279941082001,
+          "xyxy": [
+            216.87876892089844,
+            666.3941650390625,
+            354.0100402832031,
+            805.4566650390625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3813556134700775,
+          "xyxy": [
+            226.59454345703125,
+            671.0216674804688,
+            347.3247375488281,
+            772.4271240234375
+          ]
+        }
+      ],
+      "inference_ms": 26.202499982900918
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07 (3).jpeg",
+      "sample_time_seconds": null,
+      "output": "0004_WhatsApp Image 2026-10-19 at 09.42.07 (3).jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6717845797538757,
+          "xyxy": [
+            378.1419677734375,
+            672.8966674804688,
+            485.0893859863281,
+            948.2681884765625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5084185600280762,
+          "xyxy": [
+            438.1017150878906,
+            670.2225952148438,
+            597.7950439453125,
+            1132.564697265625
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.3977177143096924,
+          "xyxy": [
+            953.7937622070312,
+            540.5924072265625,
+            1198.8917236328125,
+            673.9384155273438
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.36817583441734314,
+          "xyxy": [
+            220.4790802001953,
+            717.730712890625,
+            283.9331359863281,
+            842.7532958984375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3491327166557312,
+          "xyxy": [
+            168.19590759277344,
+            685.6304931640625,
+            238.49871826171875,
+            849.0206909179688
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.33626335859298706,
+          "xyxy": [
+            197.78396606445312,
+            683.7684326171875,
+            265.4101867675781,
+            846.992919921875
+          ]
+        }
+      ],
+      "inference_ms": 23.15590000944212
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.07.jpeg",
+      "sample_time_seconds": null,
+      "output": "0005_WhatsApp Image 2026-10-19 at 09.42.07.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.9012495279312134,
+          "xyxy": [
+            275.91619873046875,
+            641.5118408203125,
+            521.7077026367188,
+            784.9308471679688
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.5060917735099792,
+          "xyxy": [
+            770.2926635742188,
+            661.9682006835938,
+            804.4290161132812,
+            690.5009155273438
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.4134003818035126,
+          "xyxy": [
+            777.5855102539062,
+            534.787841796875,
+            869.6375122070312,
+            565.7564697265625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.30035918951034546,
+          "xyxy": [
+            767.266845703125,
+            651.9259033203125,
+            803.4547119140625,
+            690.4229125976562
+          ]
+        }
+      ],
+      "inference_ms": 22.33639999758452
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.08 (1).jpeg",
+      "sample_time_seconds": null,
+      "output": "0006_WhatsApp Image 2026-10-19 at 09.42.08 (1).jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.8171036243438721,
+          "xyxy": [
+            155.7891387939453,
+            540.6884765625,
+            267.4169921875,
+            637.02490234375
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.4660922586917877,
+          "xyxy": [
+            3.076789379119873,
+            411.8244934082031,
+            28.77345085144043,
+            453.0195617675781
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.4381897449493408,
+          "xyxy": [
+            167.9154510498047,
+            248.9409637451172,
+            231.9578094482422,
+            331.6803283691406
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.4014725685119629,
+          "xyxy": [
+            807.7413940429688,
+            487.7247619628906,
+            872.4432373046875,
+            530.4193115234375
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.3671090602874756,
+          "xyxy": [
+            693.87646484375,
+            497.97637939453125,
+            760.0834350585938,
+            544.6363525390625
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.3653157949447632,
+          "xyxy": [
+            0.6908369064331055,
+            476.3590087890625,
+            35.43608093261719,
+            502.2991027832031
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.26827067136764526,
+          "xyxy": [
+            757.5918579101562,
+            493.3923034667969,
+            814.3937377929688,
+            537.6094360351562
+          ]
+        },
+        {
+          "class_id": 2,
+          "class": "post",
+          "confidence": 0.267998069524765,
+          "xyxy": [
+            291.2913513183594,
+            131.53968811035156,
+            348.52874755859375,
+            899.2932739257812
+          ]
+        }
+      ],
+      "inference_ms": 24.5977999875322
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.08 (2).jpeg",
+      "sample_time_seconds": null,
+      "output": "0007_WhatsApp Image 2026-10-19 at 09.42.08 (2).jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2994263172149658,
+          "xyxy": [
+            0.0,
+            693.1824951171875,
+            380.84918212890625,
+            1278.1722412109375
+          ]
+        }
+      ],
+      "inference_ms": 21.24329999787733
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.42.08.jpeg",
+      "sample_time_seconds": null,
+      "output": "0008_WhatsApp Image 2026-10-19 at 09.42.08.jpg",
+      "detections": [
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.39082759618759155,
+          "xyxy": [
+            509.83001708984375,
+            740.3857421875,
+            1116.82177734375,
+            1573.552734375
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.2774771749973297,
+          "xyxy": [
+            221.32728576660156,
+            36.016693115234375,
+            1048.1826171875,
+            1589.340087890625
+          ]
+        }
+      ],
+      "inference_ms": 20.612799969967455
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 0,
+      "output": "0009_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [
+        {
+          "class_id": 9,
+          "class": "sofa",
+          "confidence": 0.2907125651836395,
+          "xyxy": [
+            162.7062530517578,
+            255.957275390625,
+            357.02130126953125,
+            476.4454650878906
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.2548666000366211,
+          "xyxy": [
+            37.78237533569336,
+            161.0225830078125,
+            478.0,
+            842.9630737304688
+          ]
+        }
+      ],
+      "inference_ms": 17.868499970063567
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 2,
+      "output": "0010_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.298500010743737
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 4,
+      "output": "0011_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 16.98050001868978
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 6,
+      "output": "0012_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 20.124199974816293
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 8,
+      "output": "0013_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 27.82309998292476
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 10,
+      "output": "0014_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 18.644800002221018
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 12,
+      "output": "0015_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.2948971688747406,
+          "xyxy": [
+            4.29520845413208,
+            103.5571060180664,
+            478.0,
+            850.0
+          ]
+        }
+      ],
+      "inference_ms": 18.90250004362315
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 14,
+      "output": "0016_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.07000001706183
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 16,
+      "output": "0017_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 19.95290000922978
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 18,
+      "output": "0018_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 28.251599986106157
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 20,
+      "output": "0019_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 19.51420004479587
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 22,
+      "output": "0020_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.807999990414828
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 24,
+      "output": "0021_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.317399964667857
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 26,
+      "output": "0022_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.4085911810398102,
+          "xyxy": [
+            1.9566822052001953,
+            132.08950805664062,
+            419.25567626953125,
+            838.2366943359375
+          ]
+        }
+      ],
+      "inference_ms": 17.60610000928864
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 28,
+      "output": "0023_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.27467474341392517,
+          "xyxy": [
+            3.292062282562256,
+            102.57001495361328,
+            478.0,
+            633.3488159179688
+          ]
+        }
+      ],
+      "inference_ms": 17.694300040602684
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 30,
+      "output": "0024_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.85680001275614
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 32,
+      "output": "0025_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 19.981899997219443
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 34,
+      "output": "0026_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.580100001301616
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 36,
+      "output": "0027_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.147199949249625
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 38,
+      "output": "0028_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 27.16400002827868
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 40,
+      "output": "0029_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 25.543600029777735
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 42,
+      "output": "0030_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.92459994694218
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 44,
+      "output": "0031_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.909600007347763
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 46,
+      "output": "0032_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 16.890899976715446
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 48,
+      "output": "0033_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 22.468799958005548
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 50,
+      "output": "0034_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.297199985478073
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 52,
+      "output": "0035_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 20.47889999812469
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 54,
+      "output": "0036_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 19.276500039268285
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 56,
+      "output": "0037_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.70540000870824
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 58,
+      "output": "0038_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.09310000296682
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 60,
+      "output": "0039_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 18.064700008835644
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 62,
+      "output": "0040_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 25.87210002820939
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 64,
+      "output": "0041_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.542499990668148
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 66,
+      "output": "0042_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 19.31589999003336
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 68,
+      "output": "0043_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 21.17789996555075
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 70,
+      "output": "0044_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.240500019397587
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 72,
+      "output": "0045_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 23.869700031355023
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 74,
+      "output": "0046_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 27.693199983332306
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 76,
+      "output": "0047_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 17.719399998895824
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57 (1).mp4",
+      "sample_time_seconds": 78,
+      "output": "0048_WhatsApp Video 2026-10-19 at 09.41.57 (1).jpg",
+      "detections": [],
+      "inference_ms": 22.633899992797524
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 0,
+      "output": "0049_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.80159991979599,
+          "xyxy": [
+            164.53890991210938,
+            146.822509765625,
+            222.5874786376953,
+            308.08331298828125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.744895339012146,
+          "xyxy": [
+            504.2964172363281,
+            147.9767608642578,
+            542.4224853515625,
+            239.18150329589844
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7068256139755249,
+          "xyxy": [
+            113.94933319091797,
+            161.0330047607422,
+            139.5143280029297,
+            243.76747131347656
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6949939727783203,
+          "xyxy": [
+            144.14752197265625,
+            161.9561767578125,
+            169.8421630859375,
+            234.2613983154297
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6524972915649414,
+          "xyxy": [
+            38.6449089050293,
+            167.03770446777344,
+            72.45919799804688,
+            255.17356872558594
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5673688054084778,
+          "xyxy": [
+            389.345947265625,
+            150.83859252929688,
+            422.718505859375,
+            240.480224609375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5276733040809631,
+          "xyxy": [
+            59.427520751953125,
+            164.03089904785156,
+            99.55470275878906,
+            252.5335235595703
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.4576537311077118,
+          "xyxy": [
+            719.473876953125,
+            142.9005584716797,
+            749.0550537109375,
+            224.150634765625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.427766889333725,
+          "xyxy": [
+            417.2350769042969,
+            161.69403076171875,
+            436.60748291015625,
+            226.5220184326172
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.36336472630500793,
+          "xyxy": [
+            408.5627746582031,
+            158.58978271484375,
+            435.94354248046875,
+            237.75816345214844
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.34552696347236633,
+          "xyxy": [
+            646.5429077148438,
+            151.51336669921875,
+            676.9790649414062,
+            221.5595703125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3084534704685211,
+          "xyxy": [
+            720.2107543945312,
+            141.81808471679688,
+            751.8263549804688,
+            261.2080383300781
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2846777141094208,
+          "xyxy": [
+            746.6962280273438,
+            136.59376525878906,
+            812.2960205078125,
+            281.168212890625
+          ]
+        }
+      ],
+      "inference_ms": 23.532900027930737
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 2,
+      "output": "0050_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.84841388463974,
+          "xyxy": [
+            52.498268127441406,
+            143.75421142578125,
+            121.62984466552734,
+            348.7884216308594
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7506045699119568,
+          "xyxy": [
+            199.16455078125,
+            161.1944122314453,
+            237.59059143066406,
+            254.10137939453125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7467985153198242,
+          "xyxy": [
+            709.0352783203125,
+            150.1046905517578,
+            770.8059692382812,
+            299.0852966308594
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7466772198677063,
+          "xyxy": [
+            392.6440734863281,
+            158.48043823242188,
+            424.48126220703125,
+            248.2745819091797
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7052775621414185,
+          "xyxy": [
+            421.138671875,
+            171.63812255859375,
+            449.18365478515625,
+            237.11138916015625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6727256178855896,
+          "xyxy": [
+            646.322265625,
+            166.3240966796875,
+            679.0647583007812,
+            234.86097717285156
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6666527986526489,
+          "xyxy": [
+            503.737548828125,
+            160.3436737060547,
+            545.195068359375,
+            245.91357421875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5508219599723816,
+          "xyxy": [
+            174.16580200195312,
+            177.15432739257812,
+            201.73573303222656,
+            241.4166717529297
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5329798460006714,
+          "xyxy": [
+            131.910400390625,
+            169.6412353515625,
+            170.40126037597656,
+            253.62225341796875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5062369704246521,
+          "xyxy": [
+            119.58412170410156,
+            173.68385314941406,
+            150.32862854003906,
+            256.87530517578125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.4552902579307556,
+          "xyxy": [
+            119.61772155761719,
+            170.01522827148438,
+            167.06314086914062,
+            256.1513977050781
+          ]
+        }
+      ],
+      "inference_ms": 17.317199963144958
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 4,
+      "output": "0051_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.8151286840438843,
+          "xyxy": [
+            342.24554443359375,
+            170.5655975341797,
+            381.7669982910156,
+            258.33392333984375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.8033891320228577,
+          "xyxy": [
+            429.98876953125,
+            161.9880828857422,
+            466.0879211425781,
+            258.0497741699219
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7719372510910034,
+          "xyxy": [
+            195.18069458007812,
+            141.65029907226562,
+            276.27783203125,
+            356.0691223144531
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7246811985969543,
+          "xyxy": [
+            561.5115356445312,
+            156.73817443847656,
+            603.6083374023438,
+            252.5770721435547
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7241361737251282,
+          "xyxy": [
+            684.1116333007812,
+            154.7769012451172,
+            717.3116455078125,
+            250.59835815429688
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7213119268417358,
+          "xyxy": [
+            734.2320556640625,
+            153.4875030517578,
+            768.3735961914062,
+            249.96810913085938
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6295220255851746,
+          "xyxy": [
+            265.3418884277344,
+            151.12281799316406,
+            315.2393493652344,
+            285.6599426269531
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.590056300163269,
+          "xyxy": [
+            165.0056610107422,
+            183.12188720703125,
+            193.9923858642578,
+            242.41029357910156
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.568427562713623,
+          "xyxy": [
+            519.1261596679688,
+            171.0695343017578,
+            550.3270874023438,
+            233.2495574951172
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.44546186923980713,
+          "xyxy": [
+            729.5502319335938,
+            174.00099182128906,
+            774.5905151367188,
+            261.7073059082031
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3429681956768036,
+          "xyxy": [
+            608.924560546875,
+            176.98785400390625,
+            645.339111328125,
+            238.72396850585938
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.31955406069755554,
+          "xyxy": [
+            522.3475341796875,
+            169.6114044189453,
+            541.1642456054688,
+            229.64488220214844
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.29732370376586914,
+          "xyxy": [
+            338.3634338378906,
+            202.07220458984375,
+            386.33441162109375,
+            264.62451171875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.27171406149864197,
+          "xyxy": [
+            613.2169189453125,
+            191.88917541503906,
+            650.7127685546875,
+            239.7489013671875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2650131285190582,
+          "xyxy": [
+            273.34942626953125,
+            168.8363037109375,
+            313.1052551269531,
+            284.4998474121094
+          ]
+        }
+      ],
+      "inference_ms": 17.895500001031905
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 6,
+      "output": "0052_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7849293947219849,
+          "xyxy": [
+            252.4937286376953,
+            127.09722137451172,
+            336.3067626953125,
+            336.6830139160156
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6951972842216492,
+          "xyxy": [
+            703.7564697265625,
+            156.79811096191406,
+            734.1246948242188,
+            227.74366760253906
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6867489218711853,
+          "xyxy": [
+            659.271728515625,
+            155.56251525878906,
+            692.9677124023438,
+            238.04290771484375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6744175553321838,
+          "xyxy": [
+            492.150146484375,
+            159.0107879638672,
+            522.7161865234375,
+            231.60501098632812
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6727933883666992,
+          "xyxy": [
+            490.3167419433594,
+            158.40216064453125,
+            533.3312377929688,
+            239.84088134765625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6588183045387268,
+          "xyxy": [
+            496.0365295410156,
+            157.70423889160156,
+            521.3731079101562,
+            219.64910888671875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6443349719047546,
+          "xyxy": [
+            532.930419921875,
+            162.8626251220703,
+            570.6185302734375,
+            238.23837280273438
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6077665090560913,
+          "xyxy": [
+            387.0362243652344,
+            169.93460083007812,
+            417.33355712890625,
+            229.28326416015625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5919498801231384,
+          "xyxy": [
+            577.9638671875,
+            149.19525146484375,
+            602.3380737304688,
+            229.3514862060547
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5850946307182312,
+          "xyxy": [
+            430.77734375,
+            163.8004913330078,
+            452.9117431640625,
+            219.30711364746094
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5580703616142273,
+          "xyxy": [
+            426.36920166015625,
+            164.32168579101562,
+            442.63555908203125,
+            213.79112243652344
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5002214908599854,
+          "xyxy": [
+            32.51836013793945,
+            161.01022338867188,
+            99.75336456298828,
+            262.9468994140625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.48770466446876526,
+          "xyxy": [
+            426.8871154785156,
+            162.06826782226562,
+            449.3970642089844,
+            214.1014404296875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.4648653268814087,
+          "xyxy": [
+            572.5996704101562,
+            149.13487243652344,
+            605.1660766601562,
+            235.76333618164062
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.450896680355072,
+          "xyxy": [
+            539.1514282226562,
+            161.39605712890625,
+            563.0821533203125,
+            222.32583618164062
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.42917120456695557,
+          "xyxy": [
+            705.6406860351562,
+            156.8512725830078,
+            729.9862670898438,
+            217.68150329589844
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.3042897582054138,
+          "xyxy": [
+            0.0,
+            198.60377502441406,
+            105.58409881591797,
+            266.7803039550781
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.29684263467788696,
+          "xyxy": [
+            662.3504028320312,
+            156.45443725585938,
+            686.3624267578125,
+            227.33567810058594
+          ]
+        }
+      ],
+      "inference_ms": 22.629700019024312
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 8,
+      "output": "0053_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7885392308235168,
+          "xyxy": [
+            0.11408958584070206,
+            63.16082763671875,
+            98.60360717773438,
+            362.7830505371094
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7584943771362305,
+          "xyxy": [
+            607.22607421875,
+            113.60279846191406,
+            640.8011474609375,
+            193.548828125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7391241192817688,
+          "xyxy": [
+            452.7173767089844,
+            112.54962921142578,
+            510.8819885253906,
+            257.6934509277344
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7016621232032776,
+          "xyxy": [
+            115.6004638671875,
+            95.47020721435547,
+            181.3485565185547,
+            264.21221923828125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6502423882484436,
+          "xyxy": [
+            579.0877685546875,
+            114.2519302368164,
+            608.4692993164062,
+            189.82395935058594
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6441777944564819,
+          "xyxy": [
+            90.757568359375,
+            111.17198181152344,
+            121.6888427734375,
+            184.2440185546875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6366615295410156,
+          "xyxy": [
+            222.623291015625,
+            119.57613372802734,
+            246.55003356933594,
+            173.1251220703125
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6241697669029236,
+          "xyxy": [
+            331.6080017089844,
+            111.60763549804688,
+            359.49737548828125,
+            188.25772094726562
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5836886167526245,
+          "xyxy": [
+            330.29736328125,
+            114.06808471679688,
+            367.7764892578125,
+            195.74569702148438
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3494934141635895,
+          "xyxy": [
+            415.3105773925781,
+            113.03050994873047,
+            446.0947570800781,
+            186.33236694335938
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3183416724205017,
+          "xyxy": [
+            0.0,
+            66.83922576904297,
+            85.95140838623047,
+            288.5506896972656
+          ]
+        }
+      ],
+      "inference_ms": 23.513899999670684
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 10,
+      "output": "0054_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7790899276733398,
+          "xyxy": [
+            574.2280883789062,
+            71.45624542236328,
+            607.4473876953125,
+            167.8273162841797
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7302877306938171,
+          "xyxy": [
+            115.23560333251953,
+            74.1100082397461,
+            145.7734375,
+            166.78929138183594
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7245898246765137,
+          "xyxy": [
+            425.27227783203125,
+            84.98384857177734,
+            449.10333251953125,
+            146.1160125732422
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6749693155288696,
+          "xyxy": [
+            213.7078857421875,
+            49.213077545166016,
+            307.70172119140625,
+            273.9909362792969
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.5931795239448547,
+          "xyxy": [
+            321.9884338378906,
+            84.79943084716797,
+            359.2613220214844,
+            167.46377563476562
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3289351761341095,
+          "xyxy": [
+            117.92499542236328,
+            96.79747772216797,
+            144.2196807861328,
+            167.7868194580078
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.31239017844200134,
+          "xyxy": [
+            321.520751953125,
+            87.94713592529297,
+            367.34637451171875,
+            181.9158477783203
+          ]
+        }
+      ],
+      "inference_ms": 17.526399984490126
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 12,
+      "output": "0055_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7036427855491638,
+          "xyxy": [
+            145.50775146484375,
+            97.45803833007812,
+            189.24932861328125,
+            199.9989013671875
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6593377590179443,
+          "xyxy": [
+            17.736412048339844,
+            97.45741271972656,
+            50.622989654541016,
+            168.53721618652344
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6086645126342773,
+          "xyxy": [
+            416.96868896484375,
+            118.06481170654297,
+            472.741943359375,
+            276.086181640625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.4666738510131836,
+          "xyxy": [
+            298.4249572753906,
+            102.32653045654297,
+            430.74371337890625,
+            341.07513427734375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.3409147262573242,
+          "xyxy": [
+            417.6136169433594,
+            118.07914733886719,
+            509.35577392578125,
+            278.4939880371094
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.30403071641921997,
+          "xyxy": [
+            147.25672912597656,
+            139.3997344970703,
+            190.19100952148438,
+            203.16636657714844
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2656901180744171,
+          "xyxy": [
+            297.0140686035156,
+            103.1058349609375,
+            437.56353759765625,
+            276.52734375
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2617162764072418,
+          "xyxy": [
+            484.3436584472656,
+            120.93971252441406,
+            576.8231201171875,
+            233.7481231689453
+          ]
+        }
+      ],
+      "inference_ms": 27.277699962724
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 14,
+      "output": "0056_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6944959759712219,
+          "xyxy": [
+            277.9035949707031,
+            126.69126892089844,
+            324.0290222167969,
+            233.5628204345703
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6068307757377625,
+          "xyxy": [
+            504.0022888183594,
+            140.42611694335938,
+            543.697509765625,
+            239.6589813232422
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6023204922676086,
+          "xyxy": [
+            422.4519348144531,
+            142.75477600097656,
+            457.1524963378906,
+            217.4449462890625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.5384528040885925,
+          "xyxy": [
+            281.21337890625,
+            177.42921447753906,
+            321.0133361816406,
+            245.1175994873047
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.39445993304252625,
+          "xyxy": [
+            502.52105712890625,
+            139.92027282714844,
+            543.9528198242188,
+            211.3313446044922
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.37428268790245056,
+          "xyxy": [
+            574.2872924804688,
+            140.2034454345703,
+            598.2346801757812,
+            207.7682647705078
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2809448838233948,
+          "xyxy": [
+            577.0082397460938,
+            150.67726135253906,
+            599.5592651367188,
+            197.51303100585938
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2624373733997345,
+          "xyxy": [
+            424.3790283203125,
+            145.5042266845703,
+            466.84954833984375,
+            228.7641143798828
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.26213768124580383,
+          "xyxy": [
+            426.1657409667969,
+            158.74777221679688,
+            467.6976623535156,
+            231.63475036621094
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.2537711560726166,
+          "xyxy": [
+            508.8262023925781,
+            154.38951110839844,
+            540.197265625,
+            238.43109130859375
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.25160008668899536,
+          "xyxy": [
+            283.4999084472656,
+            189.2449951171875,
+            317.1731872558594,
+            244.44264221191406
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.25090086460113525,
+          "xyxy": [
+            428.2487487792969,
+            182.17681884765625,
+            466.5704650878906,
+            232.14486694335938
+          ]
+        }
+      ],
+      "inference_ms": 20.90389997465536
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.41.57.mp4",
+      "sample_time_seconds": 16,
+      "output": "0057_WhatsApp Video 2026-10-19 at 09.41.57.jpg",
+      "detections": [
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7422608137130737,
+          "xyxy": [
+            281.2523193359375,
+            151.83966064453125,
+            310.9854736328125,
+            232.7799072265625
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7413691282272339,
+          "xyxy": [
+            474.71649169921875,
+            162.68011474609375,
+            499.20758056640625,
+            225.2992706298828
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.7234942317008972,
+          "xyxy": [
+            511.25872802734375,
+            161.03311157226562,
+            530.4280395507812,
+            219.73365783691406
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6460356116294861,
+          "xyxy": [
+            645.4885864257812,
+            140.38201904296875,
+            690.1854858398438,
+            275.9547424316406
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.6360419988632202,
+          "xyxy": [
+            245.38870239257812,
+            157.6329803466797,
+            269.37322998046875,
+            213.69664001464844
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.4680693447589874,
+          "xyxy": [
+            315.1228332519531,
+            155.20639038085938,
+            337.70806884765625,
+            214.19444274902344
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.4392189383506775,
+          "xyxy": [
+            651.6129150390625,
+            160.25767517089844,
+            687.7481079101562,
+            273.7594909667969
+          ]
+        },
+        {
+          "class_id": 0,
+          "class": "person",
+          "confidence": 0.42216476798057556,
+          "xyxy": [
+            442.70745849609375,
+            176.35073852539062,
+            467.904296875,
+            221.30841064453125
+          ]
+        }
+      ],
+      "inference_ms": 18.26959999743849
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 0,
+      "output": "0058_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 21.43749996321276
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 2,
+      "output": "0059_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.594799981452525
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 4,
+      "output": "0060_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.289000002667308
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 6,
+      "output": "0061_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.312799987848848
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 8,
+      "output": "0062_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 16.74950000597164
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 10,
+      "output": "0063_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.935599978547543
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 12,
+      "output": "0064_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.67990001058206
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 14,
+      "output": "0065_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.381000015418977
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 16,
+      "output": "0066_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.994200028013438
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 18,
+      "output": "0067_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.761500002350658
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 20,
+      "output": "0068_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.085200022440404
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 22,
+      "output": "0069_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.46540004387498
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 24,
+      "output": "0070_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.907299974467605
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 26,
+      "output": "0071_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.638100052252412
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 28,
+      "output": "0072_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 18.77810002770275
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 30,
+      "output": "0073_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.42490000044927
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 32,
+      "output": "0074_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.542699966114014
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 34,
+      "output": "0075_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 13.82940000621602
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 36,
+      "output": "0076_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 22.71900000050664
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 38,
+      "output": "0077_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.07069997023791
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 40,
+      "output": "0078_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 14.420900028198957
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 42,
+      "output": "0079_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.37185540795326233,
+          "xyxy": [
+            0.0,
+            187.65574645996094,
+            381.48077392578125,
+            860.9122924804688
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.2686014175415039,
+          "xyxy": [
+            0.0,
+            43.480812072753906,
+            381.9091491699219,
+            686.9862060546875
+          ]
+        }
+      ],
+      "inference_ms": 15.167600009590387
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 44,
+      "output": "0080_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.108800006099045
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 46,
+      "output": "0081_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 22.909099992830306
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 48,
+      "output": "0082_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.346000029239804
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 50,
+      "output": "0083_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 13.526600028853863
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 52,
+      "output": "0084_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 15.117799979634583
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 54,
+      "output": "0085_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 23.789400001987815
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 56,
+      "output": "0086_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.8031999967061
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 58,
+      "output": "0087_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 17.925499996636063
+    },
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Video 2026-10-19 at 09.42.06.mp4",
+      "sample_time_seconds": 60,
+      "output": "0088_WhatsApp Video 2026-10-19 at 09.42.06.jpg",
+      "detections": [],
+      "inference_ms": 13.832799973897636
+    }
+  ]
+}

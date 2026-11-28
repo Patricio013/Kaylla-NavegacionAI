@@ -1,0 +1,183 @@
+{
+  "scope": "Qualitative own-scene detection, no source class filtering or ground truth metrics.",
+  "weights_sha256": "46ae9bce0d9943a3468393b0b92ab114f3c2effe12a63a899b7a14b6d1e6e370",
+  "confidence": 0.45,
+  "imgsz": 640,
+  "test_dataset_used": false,
+  "distance_tested": false,
+  "app_modified": false,
+  "video_sampling": "Unique in-range frame indices spanning each clip; times estimated from reported average FPS, not exact variable-frame-rate timestamps.",
+  "sampled_files": 1,
+  "sampled_frames": 1,
+  "input_files": [
+    {
+      "path": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.41.56.jpeg",
+      "sha256": "1a96e10ccaf4c97c281fae7770c454372b8208b880accdf17e1c182c281e0d2d"
+    }
+  ],
+  "results": [
+    {
+      "source": "C:\\Users\\Pato\\Documents\\Tesis\\Kaylla\\visiondataset\\cositas\\WhatsApp Image 2026-10-19 at 09.41.56.jpeg",
+      "sample_time_seconds": null,
+      "frame_index": null,
+      "output": "0000_WhatsApp Image 2026-10-19 at 09.41.56.jpg",
+      "detections": [
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.8451688885688782,
+          "xyxy": [
+            721.2947998046875,
+            0.0,
+            1200.0,
+            575.412841796875
+          ]
+        },
+        {
+          "class_id": 5,
+          "class": "traffic-sign",
+          "confidence": 0.830295205116272,
+          "xyxy": [
+            104.01868438720703,
+            614.0162353515625,
+            247.16673278808594,
+            746.7071533203125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.786812424659729,
+          "xyxy": [
+            244.11697387695312,
+            788.6505126953125,
+            1200.0,
+            1574.6998291015625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.7089187502861023,
+          "xyxy": [
+            389.2756652832031,
+            347.52081298828125,
+            1127.9619140625,
+            1065.599853515625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.6949090361595154,
+          "xyxy": [
+            0.0,
+            0.0,
+            322.7010803222656,
+            633.5568237304688
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.6838167309761047,
+          "xyxy": [
+            554.4077758789062,
+            187.87269592285156,
+            1131.897216796875,
+            994.2159423828125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.6707736253738403,
+          "xyxy": [
+            0.0,
+            0.0,
+            495.182373046875,
+            578.8857421875
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.6251549124717712,
+          "xyxy": [
+            108.26431274414062,
+            393.6250915527344,
+            1108.9849853515625,
+            1205.316650390625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.6122443079948425,
+          "xyxy": [
+            118.45497131347656,
+            198.36952209472656,
+            1139.074951171875,
+            971.2152709960938
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.601047694683075,
+          "xyxy": [
+            0.0,
+            57.183837890625,
+            1200.0,
+            906.2888793945312
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.6009032726287842,
+          "xyxy": [
+            722.8585815429688,
+            761.4401245117188,
+            1194.7127685546875,
+            1580.2862548828125
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.567986249923706,
+          "xyxy": [
+            611.6553344726562,
+            371.3627624511719,
+            1123.173828125,
+            1104.6815185546875
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.5069155693054199,
+          "xyxy": [
+            9.105539321899414,
+            90.33721923828125,
+            318.88983154296875,
+            737.3160400390625
+          ]
+        },
+        {
+          "class_id": 1,
+          "class": "vehicle",
+          "confidence": 0.5039645433425903,
+          "xyxy": [
+            379.9310302734375,
+            0.0,
+            1200.0,
+            779.4804077148438
+          ]
+        }
+      ],
+      "inference_ms": 61.862199974711984
+    }
+  ]
+}

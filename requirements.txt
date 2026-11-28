@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+tensorflow
+roboflow
+transformers>=5.0,<6
+sentencepiece>=0.2.0
+sacremoses>=0.1.1

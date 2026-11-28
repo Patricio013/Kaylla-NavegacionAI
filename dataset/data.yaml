@@ -1,0 +1,19 @@
+names:
+- person
+- vehicle
+- sidewalk
+- post
+- cone
+- pothole
+- traffic-light
+- traffic-sign
+- barrier
+- chair
+- table
+- sofa
+- door
+- bed
+nc: 14
+path: C:/Users/Pato/Documents/Tesis/Kaylla/NavegacionAI/dataset
+train: train/images
+val: val/images
